@@ -1,0 +1,83 @@
+{
+  "instance_id": "open-quantum-safe__liboqs-2175",
+  "experimental": true,
+  "scope": "Diagnostic full corpus; not the official benchmark score.",
+  "checked_at": "2026-11-16T02:12:30.790337+00:00",
+  "implementation_modified": false,
+  "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+  "image": "pqc-bench/open-quantum-safe__liboqs-2175:v0",
+  "image_id": "sha256:55dc4ae77c48bed60e5e86fc26a1a2dbd6057031688cbc9ec1e452cdb9956641",
+  "gold_patch_sha256": "b674ffc9e61efd15d8a2b94cb5d5f853a5ff7c61fd88998dba4533571d056e60",
+  "modification_patches": [],
+  "injected_drivers": {
+    "open-quantum-safe/liboqs/sig_helper.c": "656969cca9078ffaa03bc552eefd2d2f94192c580ec9c89333204c24935ab7d3",
+    "open-quantum-safe/liboqs/slh_dsa_acvp.py": "6cd9eaed7c9f88165f031705a717a57bc7e0de900cef1eee8ad455aad92b22f6"
+  },
+  "driver_overrides": {},
+  "runner_sha256": "30141a1572ab021dbe04fb6ecb832773aef0627263c01fcea408ac39ca246c0b",
+  "experiment_script_sha256": "320cb3128a6a66619113d5e695cd2c20ec350749c32495eafa487e931a55864c",
+  "control_runner_sha256": {
+    "internal_api.py": "4a06ff3b236c83a59755068361723b963996f448241bef125b7fc8102e49ee18",
+    "external_mu.py": "db023e56808624b429dc2a9e5719343ed38ff2c4a3dff55a500b2207f958bd99"
+  },
+  "vectors_commits": {
+    "SLH-DSA-keyGen-FIPS205": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "SLH-DSA-sigGen-FIPS205": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "SLH-DSA-sigVer-FIPS205": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "SLH-DSA-keyGen-FIPS205": {
+      "published": 120,
+      "executed": 120,
+      "passed": 120,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 120,
+      "registered_passed": 120
+    },
+    "SLH-DSA-sigGen-FIPS205": {
+      "published": 624,
+      "executed": 624,
+      "passed": 624,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 456,
+      "registered_passed": 456
+    },
+    "SLH-DSA-sigVer-FIPS205": {
+      "published": 504,
+      "executed": 504,
+      "passed": 504,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 336,
+      "registered_passed": 336
+    }
+  },
+  "failures": [],
+  "expected_failure_counts": {},
+  "unexpected_failure_sets": [],
+  "controls": {
+    "changed_message_sigGen": {
+      "total": 456,
+      "passed": 456
+    },
+    "empty_message_sigGen": {
+      "total": 456,
+      "passed": 456
+    },
+    "changed_message_sigVer": {
+      "total": 48,
+      "passed": 48
+    },
+    "empty_message_sigVer": {
+      "total": 48,
+      "passed": 48
+    },
+    "damaged_signature_sigVer": {
+      "total": 48,
+      "passed": 48
+    }
+  },
+  "control_failures": []
+}

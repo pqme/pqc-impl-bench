@@ -1,0 +1,5 @@
+{
+  "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen": "PASSED",
+  "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen": "PASSED",
+  "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver": "PASSED"
+}

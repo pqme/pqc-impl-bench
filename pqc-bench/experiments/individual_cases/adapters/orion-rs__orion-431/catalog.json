@@ -1,0 +1,3364 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "orion-rs__orion-431",
+  "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+  "test_patch_sha256": "8214c93b0ded19b957398f36155c41ebb3dee7c3437725641d957096d620bdad",
+  "adapter_revision": "workshop-pr-cases-v1",
+  "adapter": "events",
+  "adapter_patch_sha256": "11743c3d8b44cd1fccdeff7d4b5f23a0d537ef3a34ca602051929b1d28735744",
+  "source_files": {
+    "tests/kem/mlkem/nist_encap_decap.rs": "099a7278df2e93cf593656927ccee5ab98e9ebada7b1fc9c828ef1a05c50dbc0",
+    "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json": "1e9508626e3f36f7878dc5924153e721934bb567129cee9363d7923805987c2b",
+    "tests/kem/mlkem/nist_keygen.rs": "1e5db9a20909f16c29f416805eddf651c28a9f568a6e2bef4562e4193dc726d0",
+    "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json": "3fc239bdc5e08e3413f1e0ada4b48e43fd7bc6e71a4744e80c718c8c73480d49"
+  },
+  "selection_command": "cargo test --test mod 'kem::mlkem::nist_' -- --test-threads=1",
+  "cases": [
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_1",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f8d71c7d067967f72a11ca29b51042d4e110c5f0431283d8491c850432d54c1",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 1
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_10",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7971707116ef1db1781eb2fbae3a0f03f78c6346cde67656092cf346c2f51567",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 10
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_11",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3d7bdf90d4d638fc7665e20ba49f60737ccc619eaac50fbb1dcd0501ef3b1026",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 11
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_12",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8259de6d2b20f2c41e51867777c53e03cdfecbac1d25f003406f79214602444c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 12
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_13",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1d2510a79e8c78c3d3b95b547444c9b368df79846c1a9d484893d915250db84f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 13
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_14",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "78048e3f1c6ea60face342f4a4ecbe9bcf1ae7333aa67b3529b00650f0e69f03",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 14
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_15",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7c1fc24030b5b1cd87ac8c139f4f590dbb220cd03d2a47856324b9c3de4ce7d6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 15
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_16",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1f54f10cb31436831c25aa6fee4b7611bcbb69cb9dccd5967343ddc9ce4d86b6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 16
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_17",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "79efbc79572cd768d68e11fcfdcf235e4b52700494e49f6a280fa49618b1aa5d",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 17
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_18",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9cf7b292a6d471463097d6a7dd1c88aaac4ae0a19958e3c00090e6e0088fcf86",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 18
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_19",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d350f6663728310cade76372ed9ff764908667b77025a77731a691fa1f33e394",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 19
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_2",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "63380b377e0be44903c5e0c08bf8ebc2172faeac265a0ebb77ac709c0f4214ed",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 2
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_20",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "72db02eec6be6911ddebe40ac971a8cdab3cfc607c36d7466e80669cce18176a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 20
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_21",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e59bbb5115d1f2cb489268f16ea55bcaeeb36c6fc8b7d0fc4cb62ba190898d1c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 21
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_22",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f78447e3982b554a5d361a8a1f1c9c5e8c1a6b2351a65e29cf4095a447526bee",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 22
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_23",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1b2fee3e7d61ee69094e61ded15f893c467f73d77e7dd1a7d71c5cb292e322fb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 23
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_24",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7729cf53f10237e92a23a81184b200b11507c66a1596e8437ca5b496df458adb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 24
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_25",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fceb6ea0e700a55421648ea18721f06f2aaeeaaa06fea953bc5a7192b6e7a42a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 25
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_3",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fe937d36eace0e780bbaf6b19874decab3631892cce6f6f4a63939129de3a47f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 3
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_4",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e386a27fdf20b8e1dd068c49975470f0f5f3425a62731b5cdd22399285654b9e",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 4
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_5",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e667329ba3812061726f67c84a5b097f3115689ecb53dea9208ce340ad6a7be7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 5
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_6",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "57ad5e71dbfafc84533d87de0a90d09a50ed6716f1bdf38b1608f57791501458",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 6
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_7",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b808356f96a2f2c5826cbc0033515e6ed4247514440bdcf849a6126301bd4485",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 7
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_8",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b37a78f9ad69d16583126004e6d0689d68cec95d1f02f5016691615669504e88",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 8
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_1/TcID_9",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0b4c7f3d0a0362ff53564f6750f131e88bee83f3a098f47ed1666f7eeb3c0e41",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 9
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_26",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "094da4263b8658bfd6d8e0d85d367a8014d75605fdb55301b6d8a5f26bd4cf7f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 26
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_27",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a628da24bb2fa6ca976c6956dd38d3513732198144be4ca340ab706893983bb8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 27
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_28",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4920195da89e9e5e1389953fa86354b89bfcd0754347b0f7001fd4881a94628a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 28
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_29",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "96e2541ead0255f7746cf488b8a8ce8dcaf8833878f3bcdae187331b60458c80",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 29
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_30",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "907f77277a21a3483c31271c14c5cba3f315183a057faad858a010dfba58b595",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 30
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_31",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ad716ed66c5e7f40ad40a01ae726d6310fd6beaf9fcd78611b521053c335bf2f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 31
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_32",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d241e785147b47833c37c2ee0ef1a7e1616e3649949957377af720d7c74c8e57",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 32
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_33",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d47e626c8ad9df186e14200eecb1ced15821b52d2f4f3352dfb1ee0a3f1ab932",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 33
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_34",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "361cc45c7cc9db615990dcc7d07bab24ea8529090051cb8f2ab4d40d8da16b5f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 34
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_35",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "69c429bc1cb7f781795f53daa380fef3de1eae6e2ee813272d2f402777747bcb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 35
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_36",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f29250c6ae165bbc4474993eb040af22d7a23d4a89a0867d753bab18379bd25b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 36
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_37",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9ac50b7497eeb32c4ad88d0784fa37a3f9348f2ff67fd9d16b7a345f0cf5182b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 37
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_38",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c84a4eb2769657f4846aaca7a96393ff0461731033a173b01f5f4312892df765",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 38
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_39",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "db27beac5dcdd098e215b5616972a54e756d191c02c3972cc8839852d66cf1b9",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 39
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_40",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2df976cb5bf50de11a7d939aaf69c9e5bb8b387724abc28cf5e8fd0293745b4a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 40
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_41",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ffc784e963c181006be0aa3e94c9a96c616ccdeafc434ed6ae0b063396065548",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 41
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_42",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4095dd6a92fb78e2a5944b38d84f6902d1d124597a21d5de20ff09bd7fd7915e",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 42
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_43",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "29acdd69b9ca31da7c752f15e602f8cd12f0ce3822ec7cfb11e0c1ce6e0c204a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 43
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_44",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2e999aa32ccb9987c7d49d2ed19504f0852d25532bcdbebfe155955861675c3b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 44
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_45",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "51e6488116f4e483ea98be066e033b56307f1b6357e48924ec789a0e3e5901fb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 45
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_46",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8cc11cb4d899343e37dbf16239c686bf5ec59b4d07a01b062f6143a8d126db71",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 46
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_47",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "21d2df535a6d940cdb6d87451c29e9c801a889af7bc5f3755e8b8d4dac413461",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 47
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_48",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "537a165c7ee6f92d3e67b890b32f67c25aaa26a66e6defb7ba438d6956553ecb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 48
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_49",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ccea907fa4aa4d34c2aa531e76eed4ae4cf608a4a795c865d3ec4e5efabafa63",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 49
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_2/TcID_50",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "80c7d45127dc661b2b318db1f06d55d2ebbf38eb8e6732416d64bd8ddbe9824b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 50
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_51",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "50217c66dc7f0e23ac889f65551389f1e4b8f9308d6fa4948d82472bcf154845",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 51
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_52",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a91811c14004d4f56b49bf0b922c83cebb74a616ff90a1a2a0de18becaf525a8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 52
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_53",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4fd4426a0b788acc86deca375f3b4424f2d89d7437467ecff57a36c525f6668c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 53
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_54",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "aa82469df1215af0b2a334ab327d945c76c745df6533d61f5ad99084ea81c278",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 54
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_55",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c94fb1eb17bd0793583f7e7cdaeb0fbf1571a316a0b49243aabd90a4b182290f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 55
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_56",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "942374d273d669af66521a05374b19f60fb63650dfe3d6d1e210d9748351fda8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 56
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_57",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5f803108a46c1534a385c926ef19dc1596a764bde7c5a848add872be31161387",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 57
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_58",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b6eaac5311ffde65aaf90a1947725b6b71f40da2ed66290b7460dddc21d6f18d",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 58
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_59",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d321982cd0a5fa9851d17a3f1513a0626408dc249b8e43015ccfc7e9f080caef",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 59
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_60",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1c39311e957eefa4dba88d871dd89bdbce7dee8d1b3323702c70eb6bbefbf294",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 60
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_61",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "65a01f1854cb15d129c6f39f23d369b7f2c99d1164e475de6fda7dee3b30c101",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 61
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_62",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "743fa735bdeca11da73977ff569e27adf1f100de20fde6141ccd445e17b831b1",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 62
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_63",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7605933bd422b0fbde6d02cc2b5bd8c8cf86bdc4d43e5abde53c5e509c4f12d4",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 63
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_64",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1db28a152da04c68be5b710758e08817df6b8df6bfb82a1265fe0794ba803881",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 64
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_65",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9239ca85b6cfa56c932a9d37d00bfc53f6601cdeefdff6eb09fecfb9c78f12c5",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 65
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_66",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "16f012306184c655dc7a18a5189fcd8f76abeab66e9a89e85ce7b0ad17de8b37",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 66
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_67",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e6be8fcb713f8bf0beeba964b9c26ce17c5d265a89fd142cdfe801b401dec61b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 67
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_68",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "67d9243843a15454171cce09485913699c8277f65b84e5e453d5587efef3275a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 68
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_69",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "da1511e5dd48cf8eb0b8b69a4fbc9ad0b5035366ad330e7e0ceb0e2501f1576f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 69
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_70",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7ebf567e5d5b1e5c09fdd0ad33070477db070fadf461cf80d1fec29dbed23fd6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 70
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_71",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6b998f32d4fd4187dd2bafa8efd00944aa8f32a2cb430883376c9368d83ccc76",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 71
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_72",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "82d06991c2d0fb2835b573e3741f48f2fd9b96a3a85bcb515253c11a7e407691",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 72
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_73",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a14b9c96ce35bf88f0600e06c93e46b6232a619e632433bada42bc4323cb3214",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 73
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_74",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "302f9de990b7c0dc5c07ae80ed4d2b34497854a4eea23cdd33b500ba33a105ca",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 74
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_3/TcID_75",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a9c627018b7d33a08ac14c9a1ec81d0313e4265fd9f24f13f7ea7551713d77a7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 75
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_76",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a1b2c84eb14920d3ebc540d86ebe7b07d70cbe9ad85131b0ad2de4b4657b42b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 76
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_77",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5d5487967b71a7467d845e3d282b470062a48c283be6d8534dbf7929c24c8e62",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 77
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_78",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "971d06971232e08708bdcd1046b3fe69068022e276960637c0f9c39565d02d70",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 78
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_79",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8670563e5177fb70772dbf8610f569b556a37030ad390d2ce08c4a4a97b7952a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 79
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_80",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "66302e29425084043942cd8eee840458001746d419ac60669de7a0a381eb4cc7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 80
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_81",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9c1e4e4fe3d1790c46e6b99d9a77c1aef7235ce42e0c5d7c1ec30e9fafd32db7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 81
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_82",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ff10f5c8b8cedd860f6df720e0ef4ab5e3d13a84b07a442a80767b3b5bdd4e05",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 82
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_83",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d7ab3ad54a70a937af435b59cba7c65ef786e529896f3faafce42f7f86dc01b7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 83
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_84",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "766a0546946e577d2d07d94d00896091e715d8988332a4f0614b344ab5d0b1f5",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 84
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_4/TcID_85",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b0860b29020a5e61b8b133cbe1316d47753133d36b82f32d9b615e90a7ebd0ba",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 85
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_86",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c1086ef2c4388b46d3577a81aa6f282c9f7fdd000eed886544536e5ccb1778f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 86
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_87",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ae0361fa6ee1409d6ef0ae398877ff6f0a91dd92d8774cb84a193339fd97822b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 87
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_88",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6f711c99c069d94bacab5b77755fb098399b3f36522ddf43654d50c2c6909ed6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 88
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_89",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "606627d04aa57372ef10c698b72d70351697bdfea38e1aa925fe5fbdc86b1257",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 89
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_90",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fdb6b8b5a974cc84b85ffc209a0912e9fb0441455a62d661158be689e179c864",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 90
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_91",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4af54bde6b3164d4772584af3c3be8e5a1ece6aa865481e248c230752cf116ef",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 91
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_92",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c62ffcb6922eec2f2b2057145566ec9748ac8bc58b8afacee1b1d0c556363d61",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 92
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_93",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1ca654409dc0468c867f65b458d0b91289bdf96d532a56c2a47f8d49dca98a0c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 93
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_94",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "11e349ddb9f18ee0a74e764f67da6bbb64e4e68d77e6123d725808be41718d3a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 94
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_5/TcID_95",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "73ab808598b081c47263550fe1d482010cf4247c0fcfc236df25395473cc658a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 95
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_100",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6cfa0dec7fb8b03bb891e7898aaf3f71b1e471a24dcdf879a143e12dccf87ea4",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 100
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_101",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "584a4251e58a4054e6f62ae3c24d2cfdb6afb7b2369bf328a95b1eb0d11e5139",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 101
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_102",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9c836a585f8db3a80bbdd155323cdfb51a642649c30b57f3fee4ab4b9d975eb6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 102
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_103",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6a15c547a65f491e6be9c81a97eccc907f0f54ec2f06941020fa08e91f064347",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 103
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_104",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "947a0c188539d80eda034ea4b33093382b5df876c850d1cf857a4883ab65c411",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 104
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_105",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "259f9c2b4eb8dacd08f18bda6b77386017a21d88fef40c0648fd6a492f017bce",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 105
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_96",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "db217c20f94185adc18c549281c52fe2654623f4ccb5297d0a5aa70a5409d808",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 96
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_97",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "26afabce0afb54a74d3928d29e3c4df0907681148b5a6a2f065f42d527e2a5f8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 97
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_98",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bd2e9d013ba6a7854549b0e694541230664e6bf29e3f470403e12aad6241cee0",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 98
+    },
+    {
+      "id": "orion-rs__orion-431::encapDecap/TgID_6/TcID_99",
+      "parent_id": "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7c74f9bfb97ab9ca9aea4b66fc3d0c5a59a19ed8394ba0845796219b30337d7b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 99
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_1",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f76acf2d0f03e0f57355521a6c129080e62b665058949ddd55ef451a279905e8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 1
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_10",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7812ffc3922337d52c72b836a45e4fe333c007d0e1f7d390021a20079104b5b4",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 10
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_11",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "14266b57be74f18ea028e4823c24e49e487b477df14da99ed4c51494b54b8abe",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 11
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_12",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f293d8874f06f29e3a108e1a384c5657aa8bc348798b5ed94b262ad033c973d1",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 12
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_13",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "af3ef929e9e9f6c697ac095da167c2df94ecfb77a3d0a07504bc6986cb21ecf8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 13
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_14",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2f4b92dd395e8401612c37ec98c12f5e128890232eb982893a015979414bcec5",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 14
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_15",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a883a7383271be4b3342da97c88e9cfd7fb5190601f7f627dcf01118ad445a1f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 15
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_16",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "40820fa2876c1b05936d2d82b14673b11eb5380033713f11f1e5201dfd31479e",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 16
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_17",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "de42a2e5bcf6deb8f76e7f6b7a2853dc23deb47ce821d8d583f6d5bb314d5728",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 17
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_18",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8121e35366b4c5ebc47658a1a464fcbe17eda561951a1e347e3985765778add6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 18
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_19",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "28dc39cecadbe725884a41d750b9df6d812fc2eb094403830158e853e9b78346",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 19
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_2",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9ba8e87dc42ffd5585747e911d8ce1f90f487127a4cc8b196bd61884c0d8c980",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 2
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_20",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e5ea196b0315015b8c0d3960bf1bdf80ce238db73f86fcde5c7a598186731624",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 20
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_21",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "302002c6455da36398474f73fdf945c9bd4cbb3c25e3e24c058eb8d74c7b1654",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 21
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_22",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "261c48b27d09cefb7a98efaed208c4b19ba0e5791b7a39704f6f910e864c9f70",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 22
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_23",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "58df6d81516de7b266ec1780baa0adff2f5ab546a1482e8010625d2b3a84841b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 23
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_24",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fc6a337d34f1cccfb9e3f8dd4102b81000e6f9132d7348c64fc6d6e895df0fcc",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 24
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_25",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fbdbeb3de0fa6f24955e09cdefd8e8be48e7f14af3dbb5f4e0d5dbe591a60d6c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 25
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_3",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "12ff077f61175aeae5c42bac5ad58b634b506b4c638f01370d58039db443610b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 3
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_4",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d786be013a8662a64748dd636e2c540528351e908aa97c2cd678ef6e2bcd547a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 4
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_5",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "358acd70f8a72128d4b6634cbc46122fc5c036e4ef4f3abfa6ffd50e09d9b515",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 5
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_6",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3e16af42c659d75b18b09b74421dcc63b6ca5e13d1de7c5a8de178472bd2a7e",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 6
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_7",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e37e0883d6df05b2ce337f59f869fa1ca10fbbfbb3cb22591c3185882ed0679f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 7
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_8",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "20ce14fbddb7155700a2641068b53ab2fe871047ab2be9afd56cd7b1067e2ceb",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 8
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_1/TcID_9",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5de1e2543f45b4f785a7b250ef0e7457d4418232dc6f04eebad06774c69e876b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 9
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_26",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "30618c96ea951d8cd5d046a154df18cd83434e0bca77f8b4997596833f78205d",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 26
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_27",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2740102d59720d4e3d73f7cc00bf2909c69f7115a4d113781a177c3700f821b7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 27
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_28",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b5b13cbb100b09bb09534cee1090fbec3907cb1f8c918cb1c1cae467068b9c89",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 28
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_29",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "11195b9489ebc8fa315e961156a7289fe5318f302412ff9e4e91985cd2c94f8c",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 29
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_30",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "33637cc36ab4b72fb3e9d49622407e0752925d70707928fb9d45bf6f459dec02",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 30
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_31",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a3bca3976bee41316b3a61314f86e233b9197e592c5746796c33a6ce8f747f12",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 31
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_32",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b061e75b892cc83beccea0d30e68fb0d99042460d18c665f08e32d49ec1b910a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 32
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_33",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f23418fafc9c9d6d1c30c63a6a21a196dd930830fbb8627a32c635f59f2a1fe",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 33
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_34",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d43a9c711c38e16b2ed67f6a4663716a674742f0a8318cd6c0ed8bbcb4f45ab9",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 34
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_35",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0a0c4436eb85b28749c4b1ad1419f01079ac3fadfd2736c24a475784c52e6da4",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 35
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_36",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "574172c01f3fb4d5dc88ae79b365cf6f2f64c340ea40cbcf461798f9e15a4bac",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 36
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_37",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7ac9809e915262ac71aeb8963c7d82cb4a3d2b783af8933aece5efdb3710d3f1",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 37
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_38",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "96a31ed6026dc5842c313097b89f491dd05b63e85d418280049fbfbb0eaa5c06",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 38
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_39",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0e3f0a2bff7be86571120bd0c23c834b6a583a12fc850b5ac6bd3b073e077c84",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 39
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_40",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "91212691ae677cf1f72bacc9707239f125a916988635252a72ba7f6eaf45d806",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 40
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_41",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9a5562924271bd814d8f646e83d97542737304b618193ed5b42194c921e6a5c7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 41
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_42",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b57e4dd4576cb45981e5bdd76d1e0fc9b15b7cd949c9ca40671f165f8454baaa",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 42
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_43",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "aa88998502eaba1d0f49836775260f3b1d0c015b4eaf8c06ffad060ef4d775b6",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 43
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_44",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d9b161d9c3ef84e2a69470d54c35d3b846bd3d3bb4b79ec9c596d36247f8a480",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 44
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_45",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "39724cf34f5a06a6b6d30f8dae93a8d690954c4b64064ffb0f719436df3a3cb3",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 45
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_46",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "840359a781b048a9d2bab0203cdd7236cf7c56902a0636b011a1a14ab840bffd",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 46
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_47",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c28fe9b102882555d1ddbfde9fcadca1536c2e628a6304893c60944a1d101191",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 47
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_48",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5a42976411c71a37bb2fc2270322f283e909b68b48cf3add677b7e849144c9a7",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 48
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_49",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0426d87383e5ca89d50889fea0484228532fc925079589cd49ed479133b4b85f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 49
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_2/TcID_50",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1130534e8bfe1a2f29802227993360591326148da47a035f0e382c8cd41e8b96",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 50
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_51",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a23e708b3c145c7dbb1c0503be7ba9638dbcf870840a78ba0ec3bbe57bc22aa3",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 51
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_52",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f0c3315733833c6880ee33e84930b02c8617159934abdb817455817b9d5ee132",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 52
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_53",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e7b89025e65c6984df957a6af23b0cc59e400018513e19965dac7f0b444547ce",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 53
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_54",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f94c6b06ed074da032877a53545aa4ba0501a9487f5b0aae876a2ab470cbddec",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 54
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_55",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f2f71db3b66e20a7a653831895b614e9f7876bd68dd2fa9b42838f6d37703566",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 55
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_56",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5c9a98ba1d9318c333d56c16dd92b7d0275a670f25325fd40246ed9c6781240b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 56
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_57",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ca74a1ab005379c0acfec059e95d17ee2f1d7dbb77f436195aea719956dde1f4",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 57
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_58",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2927a33566662ba9935b04ace279063d7b6f49fa74c36455c5c468b9b997a506",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 58
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_59",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1428066e7b18037669f8803973bdb2b723c059422f9780f0733158df29eae0d5",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 59
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_60",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9f7b4f409d35db94950fe5becdbe75836ee94b4929e042338d5bebf23bf7ab2e",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 60
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_61",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a4cbda16faec714b684505399c0e6a7ef4c7b9d1a872869a07505feaee898bf",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 61
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_62",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8c8e47073b2bfdd8e0df96a7ceef9642fcd012dab060b8478aed3e76091d9b75",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 62
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_63",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e400ed076e65329115e947f08d5cd25d3fb8156fc7bc2f5f3bfa76079f9df2ff",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 63
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_64",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2e309916c9451f9c01cfe2cbcbf9f20cb3e7767b4c457f94afab53beca13bf24",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 64
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_65",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "54d0eeaf111821d371fa7970a30ede8fd2f53f3ac8c4a245c2a95ae94d0f1ea2",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 65
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_66",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "575def57d19f73f191195d4146c9a327fde9cb65598289a625c3d3e2208875d5",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 66
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_67",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3799c5684c408f322539411bda9b41bc7c6a9ff82fab1656eab2518b7b5dab3d",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 67
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_68",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "03180fe52df5de30a313a5143d2ea09f40d5509fc632965e518b73a276e1bed2",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 68
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_69",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "303f1775512edb5961068a3176fc6a9bf15970c7f0fb05b746414b6b11e29350",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 69
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_70",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4b86f85a56dca276a8a2dad5d8f1779a2a23baf564c16700d2c3a6d679cf795f",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 70
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_71",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e8e14e16cd37dd4ff5badf3b16eded3c86fe5e298eddeee949efc04a60311681",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 71
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_72",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c1bde77f9f9cacfcbdc9a45176aac789199c5abe9433f74593b5bf8e26741c0b",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 72
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_73",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "da1395ab8948cee2677fd284896a9e5ec3bf6bd2f39bd1665b81b8c58b76f061",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 73
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_74",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e7b02aa5e1a596ffd575a849da7cd4dd68bd1214be6580ee0ad06445b0d996e8",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 74
+    },
+    {
+      "id": "orion-rs__orion-431::keyGen/TgID_3/TcID_75",
+      "parent_id": "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e421da0efc727a68637cf84425437e77c2075de3df5a9d426506dbdfa74ddd1a",
+      "fixture": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 75
+    }
+  ]
+}

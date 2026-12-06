@@ -1,0 +1,12 @@
+[
+  {
+    "path": "reference.tar.gz",
+    "bytes": 355658,
+    "sha256": "3817f77482a932c3049ee3a36ef051526e47acb03fc98b77fb15d351da9772d0"
+  },
+  {
+    "path": "candidate-controls.tar.gz",
+    "bytes": 534868,
+    "sha256": "1283e5b6b9422edec239f1686f1961ea4b3aa81e0db234e5ce0d2dd69f4bad4b"
+  }
+]

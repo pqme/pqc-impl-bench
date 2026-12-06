@@ -1,0 +1,93 @@
+{
+  "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:53:29+00:00",
+  "focused": {
+    "command": "./v -stats test vlib/x/crypto/mldsa/mldsa_test.v",
+    "phase_exit_codes": {
+      "r1_base": 1,
+      "r2_test_patch": 1,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 13,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "vlang__v-26711",
+      "number": 26711,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 13,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 13 \u2014 the target was unavailable or execution stopped before the test ran). The 13 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "vlang/v",
+      "scraper_FAIL_TO_PASS": [
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+        "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/vlang__v-26711/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:vlang__v-26711-1a6277d672d0-7efe9b5cc09a8983-aaai-20261110",
+  "image": {
+    "created": "2026-07-27T14:28:15.06078363-05:00",
+    "id": "sha256:60587c76bbeee591088bdecd6622fa0a668a743b002a05b26292045eaa85e8c1",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:4a2050d56823b4671e71c746ebfa4196f18c5a92fcacdcfc6b0a01d8f98040f4"
+    ],
+    "size": 765333659
+  },
+  "instance_id": "vlang__v-26711",
+  "local_image": "pqc-bench/vlang__v-26711:v0",
+  "recipe_digest": "sha256:7efe9b5cc09a8983",
+  "started_at": "2026-11-11T00:53:23+00:00",
+  "status": "complete",
+  "targets_match": true
+}

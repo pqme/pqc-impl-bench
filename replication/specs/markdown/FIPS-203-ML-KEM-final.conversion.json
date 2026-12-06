@@ -1,0 +1,13 @@
+{
+  "source_file": "FIPS-203-ML-KEM-final.pdf",
+  "source_sha256": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+  "markdown_file": "FIPS-203-ML-KEM-final.md",
+  "markdown_sha256": "066eed707351f8b3f418628a5e68bf483e178fb72a88ae5a6ebeba66e55bfef5",
+  "marker_version": "2.0.0",
+  "torch_version": "2.13.0+cu130",
+  "torch_cuda_version": "13.0",
+  "device": "cuda",
+  "gpu_name": "NVIDIA A100 80GB PCIe",
+  "elapsed_seconds": 232.967,
+  "converted_at": "2026-08-04T16:31:04.960110+00:00"
+}

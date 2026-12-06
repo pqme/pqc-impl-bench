@@ -1,0 +1,70 @@
+{
+  "instance_id": "open-quantum-safe__liboqs-1919",
+  "experimental": true,
+  "scope": "Modified build with external-mu entry points; NOT frozen gold conformance.",
+  "checked_at": "2026-11-03T00:31:59.541382+00:00",
+  "image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+  "image_id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+  "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+  "gold_patch_sha256": "2c69d1d0cb5551fa5c7ddea9dbbf5c0ae4e3767b22a358a4d495b63c2fd8b3bf",
+  "acvp_patch": "acvp/patches/open-quantum-safe__liboqs-1919/external-mu.patch",
+  "patch_sha256": "c9a4b1ab44c8da17371c6a5b7ce08d33de64e4072a43aedc1cb192bb3ab76c1f",
+  "injected_drivers": {
+    "open-quantum-safe/liboqs/ml_dsa_internal_helper.c": "003baf3448e920cefcdaba49d539657709edb3b76cf1c940a5b91e526ecac4fe",
+    "open-quantum-safe/liboqs/ml_dsa_acvp.py": "fd6c7075bde4fd0093c1cc6ac5da86c9e1f32a9d1572f9ab982caf180f28c3a3"
+  },
+  "runner_sha256": "db023e56808624b429dc2a9e5719343ed38ff2c4a3dff55a500b2207f958bd99",
+  "experiment_script_sha256": "a0f1272fe81c8845b93b5a3942bdce642e791a6ee83daf2beda4987cc6cd5121",
+  "vectors_commits": {
+    "ML-DSA-keyGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigVer-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "changed_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "changed_mu_sigVer": {
+      "total": 9,
+      "passed": 9
+    },
+    "empty_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "empty_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "external_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "external_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "registered_scope_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "registered_scope_sigGen": {
+      "total": 270,
+      "passed": 270
+    },
+    "registered_scope_sigVer": {
+      "total": 135,
+      "passed": 135
+    },
+    "short_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "short_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    }
+  },
+  "failures": []
+}

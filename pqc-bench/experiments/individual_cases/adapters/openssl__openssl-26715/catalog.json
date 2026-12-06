@@ -1,0 +1,1020 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "openssl__openssl-26715",
+  "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+  "test_patch_sha256": "c9046eba9202d9946fc39f0f7633576e3b5a1544e8a41d26983e9e26d2040495",
+  "adapter_revision": "workshop-pr-cases-fixed-inputs-v1",
+  "adapter": "events",
+  "adapter_patch_sha256": "f86876d79af6ecbd2738f4b06dcaa47ff62ff70c3762ed7d1581840a7c1b171c",
+  "source_files": {
+    "test/ml_dsa_test.c": "1db378b2f9fcd4303ecbfdb50927fe3cd58582b180033c12d22043fd96eb84d4",
+    "test/ml_dsa.inc": "1b0fcdcd7d6ef352cfa29cdb155443bce6a8271c939a1cc19bba3473b633918c",
+    "test/ml_kem_internal_test.c": "bbcc20a58ed44a9a8eeb33e2c03fe4f8fcc11f6fb22c2d924b2107c3055e36f4",
+    "test/ml_kem_evp_extra_test.c": "c72203e529a1528d53ff61798258b37455f69167e07e720ed510368ab9ba71dc"
+  },
+  "selection_command": "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem test_ml_dsa'",
+  "cases": [
+    {
+      "id": "openssl__openssl-26715::from_data_bad_input_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b8880dfaa735ac52f7298ee9ee702a5a7ef441192deb7cba2680cd69f6a664c6",
+      "algorithm": "ML-DSA",
+      "operation": "from_data_bad_input_test",
+      "group": {
+        "test": "from_data_bad_input_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::from_data_invalid_public_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "eeb6d3d8661ca653bf67e7754737a0e2057093bfccc06fa78bf42098ac81db8a",
+      "algorithm": "ML-DSA",
+      "operation": "from_data_invalid_public_test",
+      "group": {
+        "test": "from_data_invalid_public_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "ef0e67f18e7ca2361b5ec75aa5a0cb76040b02ef1cb98a0e1b3cbbc972bc7c00",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_1",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "afbfd32fc7b112278e9f5b03f5bcd22f9566ddb38112f07e5877f8c446705c5b",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_10",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "70ad68e50affdcf701a0dab05fa9703536ac3b7df2388566bd15c8014d2ca9fd",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_11",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "f03066f836c8f4859f4c03b80843727087ee5768c3c8e691876d500498ecb019",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_2",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "1dfd51fbcc7f0b4cc1580f4ba74ecdedefe88b9532e4464c6dde7c97c483b694",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_3",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "09014255ed38b850e2c4ae19d5c05378697976d3f36074546fb1cb478c91f741",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_4",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "be37c554a5d47585932c8fe9f15f624bc5a324217ce673dfc6000b73b52fa1fd",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_5",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "9b1804563807be0e84e846bf733a6fcde848e4a89008235f94e88e9725fcdb05",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_6",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "3bfeb8ae09e3696397be8d161dec697d9ffd21e0a0ae14a7e5c1b324541973fe",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_7",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "acac25d334d1632a941e182a424a149e156690f0dbc9485e2e0275f9659489dd",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_8",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "7fe08931e2d3daeba9f1308ed02d08bba1440ec605837f190a3ba2dcd4d8d960",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_44_sign_verify_test/Case_9",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "ef2702f18a57d00669c245c909597089c3baf9569be3d3c531d331044f0312ca",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_44_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_44_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "189c93424f72dfc6c4eefe174d99b2eca640ea1182c0eb3f2fbe357cd1e65e7b",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_1",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "6d67d6253f76f993cf95983f52c48ead9ae37e8e003b1eb66e46d10016e0e574",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_10",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "05e4d689080ce52b2b223df136252f0b773a929b40d13b1df2a1ce9211472f1e",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_11",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "ee21f926feaed8bbf30108a72a46619a660c3ee9f32e23abb27d146be0945c63",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_2",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "93e51092d0f91704cb6605c3dc07ebcefafea442609079e4699ee653e0adf02f",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_3",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "1a936cce8cf780cec9ef011e4aa43b1f79f50e173aa1bc81bb34b44cbd9ac61a",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_4",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "f49b68ffc12376c252edc0e98833c523e1f6c8a81875580adf86f9b8c18d7cf9",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_5",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "253b9f2a7d40b8356ac230319ef13819b6a98c2fa67c6d7ca072fca4f8007942",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_6",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "7c289b6f6678bf6f2892e12df04dcd64ffc974e711bc2078a7e5b6082e4d2a95",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_7",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "76b5299a714b77186ff000a04e957b1c8e0fa479a17dc054bf69c5eb892d3b80",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_8",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "3994f069accffa7b492deb5b30d47b5f66f933195290110bb3fe1eef7bf162fb",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_65_sign_verify_test/Case_9",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "d63f504dbbc0fa95b3257f15145690af1d13ce46a1a05672a25ef45910bbc8d6",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_65_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_65_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "f51557f7a1fad7231ac5a7860fd3110c7e5246f7ddeaffd5182e0527568a085e",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_1",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "8fa6ef63930eb1154558ee52d6d9a4944ce1d202539704d5d1e9582b62ca9fe0",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_10",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "a67fa3c09480f82ecd53122d1d64c156bda991898735a52424fe875af02743c1",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_11",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "d079d2af7fc47e50b6dfddf4731b204045535f796dfb957afa3ad845cdbc3725",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_2",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "ca09fd856203b431ca411cfad68ac64c03f25504559d4a4d4e84ad401c8e4212",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_3",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "29ceb66bc4fc46dea00453ed05e1c2eb80dc27c6a33da025731fd500a6b4009a",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_4",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "9d60797ff0bedcf3b34db40a5141daf15ac34a95dcdd9dbd06bd14fdec0a5c9e",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_5",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "e7aeccb07c24b4281e3955cf6eb6fe6e1def9dcda39f1a8c451bfdd31aff7171",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_6",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "bbd4b81809351611ce409586a2f2887fa52a700f26ff65374ec738faa6cadaab",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_7",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "cba90808dcd15d56c8c0a6f2fa4877bd75389a5d5c1a5262402dcccb1a4c2b3f",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_8",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "433d33fc7b6111fcb1f69997750eeacd4b9f9b0659e7976d9c961f7f57221285",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_87_sign_verify_test/Case_9",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "e62ac40d3d77d35427100f30f9d10920791355639da28085a37cf9a2c3f1b421",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_87_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_87_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_digest_sign_verify_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "eee341984da3c009bde29254613177f1a3063b6e8a8b3487d3486b16e679b07d",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_digest_sign_verify_test",
+      "group": {
+        "test": "ml_dsa_digest_sign_verify_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_key_dup_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "53f2eaa96f87d1edfd2f142f3d2ce2b9753566b2ed74a8b96e0ae7918a1d3b23",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_key_dup_test",
+      "group": {
+        "test": "ml_dsa_key_dup_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_key_internal_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a9313b62f87e004e893257232de7fe340dd13989073518bde7b0db27c0d5a81c",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_key_internal_test",
+      "group": {
+        "test": "ml_dsa_key_internal_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_keygen_drbg_test",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "b097bbe2a1440129f779a0a1283d6d70231a9c4a1c872bdbd168d28bfdad8c81",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_keygen_drbg_test",
+      "group": {
+        "test": "ml_dsa_keygen_drbg_test"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_keygen_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6a0e8f7d749e9b17e2d49a2bbb21f0ed5f0816d982d2fd9a1b3396635fb521a1",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_keygen_test",
+      "group": {
+        "test": "ml_dsa_keygen_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_keygen_test/Case_1",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b539dc5370e16393976a4325197c22d28785b3cc1feadf1647eddee983d2f86c",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_keygen_test",
+      "group": {
+        "test": "ml_dsa_keygen_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_siggen_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "889c4bfa456b58a2f186c5facbb16d4049f62d12c24a3434b695f006355c3bed",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_siggen_test",
+      "group": {
+        "test": "ml_dsa_siggen_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_siggen_test/Case_1",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a71e8eaed9b041eb221af7566e4007360de64d24239a0895f8f7061400a06225",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_siggen_test",
+      "group": {
+        "test": "ml_dsa_siggen_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::ml_dsa_sigver_test/Case_0",
+      "parent_id": "test_ml_dsa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fa60e72e993e44d43d685f026d57a931e6254140256154958db5c9f1a5bb78c6",
+      "algorithm": "ML-DSA",
+      "operation": "ml_dsa_sigver_test",
+      "group": {
+        "test": "ml_dsa_sigver_test"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::sanity_test/Parameter_0",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ba4b749d271804b9dd705838bb333fafa455e1b9ec863cbe1dfc8118027a71cc",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::sanity_test/Parameter_1",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "986b9fa1dc75f0d255cb5f93c44085ac90ed63dfc783ddbcc4e21e798fa67e98",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::sanity_test/Parameter_2",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a1ac1c713b38414a0da5038fd2cd5f7178489e36b3d85456c54e726c4b04a7b8",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::test_ml_kem",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "a327fa063d0c85fd1b675f120b7ee4526c70d49b88bfb36398ca71a006703e4a",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "test": "test_ml_kem"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715::test_non_derandomised_ml_kem/Parameter_0",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f2c3fba23f879a4d00ef6ae8ef313455903a520431edaab2dbcd5223841b3d15",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::test_non_derandomised_ml_kem/Parameter_1",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "758084c428b595610e47f5e87b1109c0e84f0a1cf6950b785ed1e4450558151c",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715::test_non_derandomised_ml_kem/Parameter_2",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f3b4c5174bc0d30c9871d85fb0e289879655deac4180349928ae523331b4fe7d",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      }
+    }
+  ],
+  "random_inputs": {
+    "revision": "pr-fixed-inputs-v1",
+    "seed": "pqc-bench/workshop/pr-randomness/v1",
+    "generator": "SHAKE256(seed NUL instance_id NUL domain)",
+    "bytes_per_stream": 4096,
+    "streams": {
+      "ml_dsa_44_sign_verify_test/Case_0/keygen_0/private": "7f2b58d46d7512eece24ccb2a9332b408c86a9fa7cbfb9838ce998531e95b3a4",
+      "ml_dsa_44_sign_verify_test/Case_0/keygen_0/public": "ec9045545bdcf13890f99daedafaa66a6a22e9e357170a8b7e0234a4d3f1bdd0",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_query/private": "2e9bf98b8f0326712f9acdd1cebb9d0f8b65652714d17af361a6f41c86147927",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_query/public": "bf1869282dfb1a28f437c409592907e16d46ea2027cf581294b79c9a8ab8f34b",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_short/private": "14b162f451a29a158010b8b24aa78c015397c13b24cce5f0e6f6999b934cd3c5",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_short/public": "7473351c2c8c9fe61cc9bc93d6b43ee4f5d629c4a682385c6b22acf9de3d7729",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_valid/private": "4db6f339150fa633b13c03d08d7b274fceab774a9e1ff0252d9962024f403ce8",
+      "ml_dsa_44_sign_verify_test/Case_0/sign_valid/public": "69502143f25b2f57fab52f11d80e9e567cd880b3d0df52cfdf01bba4d5aef6aa",
+      "ml_dsa_44_sign_verify_test/Case_1/keygen_0/private": "9cc28289e53c8253ceb0c7280e34b83cf6ecd39f848c5c99b9ad6237d6b78fbc",
+      "ml_dsa_44_sign_verify_test/Case_1/keygen_0/public": "49c1354bd6a7e5e9bac32f7281496e6a722e5b9f0f0d18fe1b6b8825baca8ec9",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_query/private": "f559d68b4517ab3db2974fb0e694908dfa7c3bdc6a28333d27f3e62a427980dd",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_query/public": "ff758c08fb37926f9993d863942691dcef9413231deb5764c510f4bfcb5e8f87",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_short/private": "4cd35e3bcbed24b9b7dd9b67215e07466ca53b37e95b4883cca0f744580036ed",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_short/public": "681c48047b0e3921114a0d85d88a66699e047fedc45f226b3746673fc7bc658a",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_valid/private": "71cee4a861e3d47a7bc1e1e83de11a83a13931892e7f40373d53d24968dd86fa",
+      "ml_dsa_44_sign_verify_test/Case_1/sign_valid/public": "01133aa26de9f7c649016551e5dc51966e07ded59adf0498f0dbf12bedc5ba24",
+      "ml_dsa_44_sign_verify_test/Case_10/keygen_0/private": "0a10865ffb5ccd5af80ac0094ee54682223107564104074af0c6d11847264987",
+      "ml_dsa_44_sign_verify_test/Case_10/keygen_0/public": "2b2befacd63678e2d29bc4e3fd60d66da844b00015766ca5d2ca8f04e92094e3",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_query/private": "c3eac27aad4ae9b93335271649683847012edccc61ad19edf10b3850058f2586",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_query/public": "4a8fed815317b871a8648983c3ff801b345e6e89f1dab79c8306443ef2adbd12",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_short/private": "7cc9b5b5b435d129b9d3cd146f6c63bce6d5722113b3d1ab2aae506a6bd7c571",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_short/public": "fed5ba8f0893fba22823fa741e84ddf5affa9ff40e008deccabfe89f9ce182be",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_valid/private": "e4c514bef65bff27ea75960653286de78a981970bd849d5c7d26785224936a86",
+      "ml_dsa_44_sign_verify_test/Case_10/sign_valid/public": "9664a4f5b0efe5a1e787a9ebeb7060da626d84bf21cc5322414ce2f50673bf85",
+      "ml_dsa_44_sign_verify_test/Case_11/keygen_0/private": "43b1b14c163e8d62af38a554282a6fc5a90a7d3d614c93e573bd2b607742b890",
+      "ml_dsa_44_sign_verify_test/Case_11/keygen_0/public": "2827c951ea3814705146577d5d460a5e68b61c2ddebe0d71edf1dd65c817c222",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_query/private": "e79ccbe4ad1f88e43f4a79babbc7f2cad3ab89427b2b89c71cb7366870de201e",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_query/public": "dce26402c1f92dc87aaf1f2caa8d8372f8e25cdd998bbe824a4a4b4b5c058d4c",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_short/private": "fa7746e37647347dcbc45b56f2edab62d8f7027f095da862872165cd9e3b4ea8",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_short/public": "610cd4cdc2b25371fda0c663a3b7e295fe62713aa113921ed48fb05f6e9f1030",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_valid/private": "38e3dca85064056d6f5546fdd72e089920671cbff5f151dfcdc8079192815171",
+      "ml_dsa_44_sign_verify_test/Case_11/sign_valid/public": "07d3021004e1d5239cbd274f6db2531a51aec704d9a6e20788ecd5875e6add6a",
+      "ml_dsa_44_sign_verify_test/Case_2/keygen_0/private": "025a06181ba19feb82531855d03a428d1eeaac8e0cf3b67b63c60a2d77f7da98",
+      "ml_dsa_44_sign_verify_test/Case_2/keygen_0/public": "add9601603f43b4e097e98cca8bafc10e02a21c22b1c9e15bb8177d65a80f2a8",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_query/private": "33fd473e75f52f6507dbaefbf56c7834f42b401b95cfebb7d8667d1d8b7bb55b",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_query/public": "02d869b4e7d21a6c287ab9ef4e1dcdde2926906461cfa06a79313a853f74cb46",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_short/private": "e401ee059074a0964dab7806f364426840634685d9c4619201e186c6c0c94c19",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_short/public": "a3b67daf55958e9c5f9a2f66e15e2d11973371d098dcc435aba61929fa8ce93b",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_valid/private": "03829da39e21cebbef83518aadfc795770dcb5917a3e578b29a5deee79acf3e7",
+      "ml_dsa_44_sign_verify_test/Case_2/sign_valid/public": "2af09739713fcba57101daec81f6409d0392ee781444c0d71088be97d2c33cc1",
+      "ml_dsa_44_sign_verify_test/Case_3/keygen_0/private": "73ec924bb92f2c5dd9f2bcfc2ea230999316a69084f829ab631728d452a824ff",
+      "ml_dsa_44_sign_verify_test/Case_3/keygen_0/public": "5d304c01313586d86ad7b979e9b34cd612227e003fb168b85cff8bdb7369b3c7",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_query/private": "65a36ba2317ecf59466ef98f44af3e4651b47fbe0d8a75483bea1e189d6e092d",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_query/public": "2d1a927eb8941c11024fda52d0a53756df208f9aa2704dc2be08620cb97573d3",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_short/private": "dc25a29f1b17369fce07454b72f37efc1613ab4916e6285b608a5f44c63630ee",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_short/public": "5abc74b4943ef2da16621187cab6e622665be6c00a2ba42228494c6feaabe833",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_valid/private": "1ceedf53ec441c6acc75c0ba3ad6ee08052c84272772aaca8f27e2f860d9b5ee",
+      "ml_dsa_44_sign_verify_test/Case_3/sign_valid/public": "dbd38315959948b2ddbf356d366cfc83e35d1e75547ccc2e069d325f1806bb02",
+      "ml_dsa_44_sign_verify_test/Case_4/keygen_0/private": "cf3f4023a2034f86748930ce03412ca527add0ab30a09d65b91712836c043e7c",
+      "ml_dsa_44_sign_verify_test/Case_4/keygen_0/public": "f6aac1e09945c15ee0cf2bdd454cdf0a9a3b2c06e1219e2cc8cdda9bbd34e35d",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_query/private": "5c41bf1d480b16d23341a0cba1cd65bbc1874af769ca6a0effc3eb2fb3026d4e",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_query/public": "6702dae3b7673cedd2557b6eafdfd4af8173ff7fd5f7b07ef931ea1c19ffc6b8",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_short/private": "3a0ebe1bb600d5a90c18ef123eebc0cb56465acf0eaee3830d12eb6a33f90204",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_short/public": "fd592bd5b2365075e47c31286f8a29f8cf76d3cc58cfb841cafbcdf033eda251",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_valid/private": "8859f4a36dcc7059b2ee590ae6cc0418fbc3b83188d8ccc5ca0277a9cebe6180",
+      "ml_dsa_44_sign_verify_test/Case_4/sign_valid/public": "9a2723cdf8a5297cc72bc1a2a2db66cc8b830e7aa3aa2638458d37597cce844f",
+      "ml_dsa_44_sign_verify_test/Case_5/keygen_0/private": "9839274dee93002e3b25b4c4746c895a41f8c457af193a95b354413204af3fbb",
+      "ml_dsa_44_sign_verify_test/Case_5/keygen_0/public": "cb9d3e88962ad31688716bd70aa305538bed480608568dc283b3f57e60370f8a",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_query/private": "a8a48a3c27f0e772247ab7fa27d2f1502c85ffe187af178336a0907f7051217c",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_query/public": "62c1424095535dbe3e05c3f9ccb87028017f21d431199c1aa32581b11319c23a",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_short/private": "15318d03180f10bdf35a501f9911ef399a86cc04cafc8b168dda9444577d9e40",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_short/public": "0497fd599adb7a9f9bb4de59cffd11a8f9b6762429f1d2767387ef3a9d6f63ae",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_valid/private": "31f1899376e8e62f721064e54c79ca32a1f24f3a2b7a599482039d2120a6619c",
+      "ml_dsa_44_sign_verify_test/Case_5/sign_valid/public": "2ecb30f81e3e4df3fb44f3cc4e71edf616c1b7f2061beed512b0347412ee8cf9",
+      "ml_dsa_44_sign_verify_test/Case_6/keygen_0/private": "a0bd207bea97d35a39e9269b845e6c270ae9ee9417298625eb23639340aed550",
+      "ml_dsa_44_sign_verify_test/Case_6/keygen_0/public": "6997cf90484840d1661d94c221ac5b53bdc7d200c8811ca697a22fabb9ca17bc",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_query/private": "12441ff41104d36f7b7227113cfa769a1fe7481d167ac4c3ac9a350c05b50d21",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_query/public": "cf5c38b69d32862c064608deb96120bfa049a26583f24e742f138f57d7acecf0",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_short/private": "ef7191f52fe80a754ee2f56592f708ab9009ad247eb83fb4518732a8fa680ddb",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_short/public": "e101024599e488194bcb843c98ecf463b07b35c704eac42a382e85c9840654f6",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_valid/private": "1584550ee7ea3e78f10c1e5c75818053e402ee4af5cb2e1773f3779820dc5407",
+      "ml_dsa_44_sign_verify_test/Case_6/sign_valid/public": "ec02b8e95d48548e0d172ccf0682a420cebe40226475d5955709f3f28a882ef2",
+      "ml_dsa_44_sign_verify_test/Case_7/keygen_0/private": "cb0b3cbc9f8f5e12ffbbc1ca98b02aee95ee363ed162d7e9af7c9e0c60f157b7",
+      "ml_dsa_44_sign_verify_test/Case_7/keygen_0/public": "0f71b86566566d8fb367630ff8ecf3aa7e293e4b1864309ec4fa85d3b769af92",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_query/private": "1389aa183d121005fd2994a62085633644c28d37b27684cbcfc1c32f2d279071",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_query/public": "98d34db913029d9da17d981157f379dad2817b21e4355c911daeb6b9a80ca45e",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_short/private": "06390e48ef0ff4dc71f21165de583b27bb3069b810cccc71e35dac1ec61e32b0",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_short/public": "c10f6cfc19c2938e1c64d8159e515f81a9f44c4a47f3cb24815f47ab3b0020dd",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_valid/private": "069dbca504663d4eba23e0fee04ee636c2a2e8cf6d84a107cfc2823390c09d79",
+      "ml_dsa_44_sign_verify_test/Case_7/sign_valid/public": "f86279e590cb40ed774704ced1633bfee760f90dea0e0a236ae9a67752c43daa",
+      "ml_dsa_44_sign_verify_test/Case_8/keygen_0/private": "f142a8ff2af1b259d08e8310c91ce228982eeb68ab278698d496d7e1ba22d3d8",
+      "ml_dsa_44_sign_verify_test/Case_8/keygen_0/public": "b47c42b31048908fc4b519f9dcebaf5016904ead85d697fe84df15f5a86a82c4",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_query/private": "b2d231d32cee67d50590a92f1e38260a359b4926c5635b05154296fbf18589ab",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_query/public": "56d61579be0987d78b56175305014c43b3d475c2997e70d8b1117755da66ec43",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_short/private": "19f4f845defa1e06de20dbb7b9ebb22d10a15c0107b2a5ff77ab9018168836aa",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_short/public": "d6258d17c16e79bc89412a70538c34d9e17e72ec5ea190f0c9423ce38b7d030a",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_valid/private": "0ff1927cb301ea95ecbc8d826d082681738b2a548de68e8622bfbe079afb8ed5",
+      "ml_dsa_44_sign_verify_test/Case_8/sign_valid/public": "768cec7dca619b66f700da2b717216719dadc39861db57ae806a012820f57c4c",
+      "ml_dsa_44_sign_verify_test/Case_9/keygen_0/private": "db31bfe4f683cb2a367d68d8b73298d0f8fe4063a721ccc7ef0f62572fdc5fa9",
+      "ml_dsa_44_sign_verify_test/Case_9/keygen_0/public": "45f292986940d3887dea72ddc0e369bd46cd1772c9cb16995941f980a48c5066",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_query/private": "5d6b2109880bc28488b418f70eaa67003ee60a19f77377d1550a78574cdc932b",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_query/public": "5c0160e330e00340a68e8c846d1dc92379c42f9815e2786f6b5803f5e92a172e",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_short/private": "f5dcac76f3bd67af942e48fefeae1a68a88b421422ffe8fb6690722283dffd0e",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_short/public": "b030d71d01ee52586b3f2f43984bb5b3e67b269823e86a538189e357b54fd658",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_valid/private": "9bd37d894a50c5da3ff8b60155a71dbfef7dd50826f866b856b0c6e00f0d1b99",
+      "ml_dsa_44_sign_verify_test/Case_9/sign_valid/public": "6b414646dbd517f2d15a4806243f71e8e613adf0ec9c555234a41b35c18955b8",
+      "ml_dsa_65_sign_verify_test/Case_0/keygen_0/private": "9c4b54e80fed9b09f947c5ee707d3d4249a83296a88ae753e9a2e785dc6a094e",
+      "ml_dsa_65_sign_verify_test/Case_0/keygen_0/public": "35432ffb27df219aa4ea12cac572c89a78cf5696221819e9bdecd6a8dd5bb6f9",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_query/private": "efa098aa6c87f2e3ae1e67a2776a02abe3ab3617ced2bb635c15ee912bb3f254",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_query/public": "cdc10d6666422f3b4c86477494d87b1f91e225073dd1cbf10c8b31d246d9cfef",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_short/private": "782c63474221339ddf1288786f429d3e7acb569a6cf4cfec3800423c27ba7d21",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_short/public": "e050f63f2b5e239cfa8927987d07c368515ae9e67569ab067a7976a1ff70f5dc",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_valid/private": "9969c30d73efa54491f4c02610dd7caa3f58e3e16e43a864b4c8f5d8ffa56a6c",
+      "ml_dsa_65_sign_verify_test/Case_0/sign_valid/public": "8b0bbc342c2729a2be0c77da3680bc3a77c32eb62c7ca8e8f61b5342c098f023",
+      "ml_dsa_65_sign_verify_test/Case_1/keygen_0/private": "4e29727561e5d7becd3af4bb19a3d8ece0ef308241f3856a49487b8df2afcd26",
+      "ml_dsa_65_sign_verify_test/Case_1/keygen_0/public": "f1666024789a87daae5b860746754aa1f19458474ae2c66f5facc079bddb7f78",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_query/private": "343fddafc2f9657bb75c07c61ea8366f8b599d0d1e5f472824e446efeb98c981",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_query/public": "ab0c97399f67778275e30f8ba7ab0b23c48e7ee5c1a52a6fb5598b8b4bf29cb4",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_short/private": "d9003d5ff947cc36fde225e85ac562b02253ef2feb8c454796675286875d8b31",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_short/public": "daccca29e32f235a87c690d3895595b8cbfbba9c3f072679eb42ac80335d199f",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_valid/private": "d4da83455d897ea91cc72828a70aca81e3a976499645efd91c391f9d1c12b4e2",
+      "ml_dsa_65_sign_verify_test/Case_1/sign_valid/public": "dfbb62b0eea8643c4b681c879fa7e296dc392c930046661f07ecfa3c87292453",
+      "ml_dsa_65_sign_verify_test/Case_10/keygen_0/private": "b248dd2ba659e3a8ac2319f41498f7cf8e7cc704d381bca6d08908716204e88c",
+      "ml_dsa_65_sign_verify_test/Case_10/keygen_0/public": "5dc129be4ee66427e4c85574eb7758f433ee4000c25f60ec0895c3b2d27ddfaa",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_query/private": "429452ffa6f72257675877d24ff1abb5d70577d923cbe869b261722fdbb1eb72",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_query/public": "c6f798043ac0683c73823973e8e618987a11d446feb704ae7a1fe2afe3b76cbf",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_short/private": "14c074656054e02acbd45aed3d9752a09860fc259e50dc143011188bae7294ee",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_short/public": "072a6cc121f3e25f663f425257e4db55fcc9abd509f848eaffcc777bf6bfcf21",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_valid/private": "24b000146c73c18fc90555d4207b8d64fe5eff6593bbdd7bdc39f5c03b58ebb6",
+      "ml_dsa_65_sign_verify_test/Case_10/sign_valid/public": "07b792ab53dd6e8650a40d424d2f6db6e46e096dfed263a5996eeb810bfb1001",
+      "ml_dsa_65_sign_verify_test/Case_11/keygen_0/private": "f5516b38b318173572f0d60a67001f390d2001618f9f3c9370031df944c1e23c",
+      "ml_dsa_65_sign_verify_test/Case_11/keygen_0/public": "d85d2c6c5a950ba000a2566f72ee645e36f9542892799faa869e66ce84c1413f",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_query/private": "aedea331540a02e3e8582088033d75fa0b0cd7f3bc9bfa2a727499bedbab69e5",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_query/public": "9a257dbce237f4f52c2d5803a1f2278c9688ac43de453d9ba994a47e580d2547",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_short/private": "a57036f72f1f4ad8be5544293867de71b02220606bd5ee30011cf1e5c661bbfd",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_short/public": "d80360ad5c17947f2844d55a216c658d87c1eea6872b53d6ea981cc939326a28",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_valid/private": "e0be6ddc38c91bb1e8b6fc4fe6bf2ce2b944be67a2d49b707fe670fe36cc50c8",
+      "ml_dsa_65_sign_verify_test/Case_11/sign_valid/public": "3ec0ab646794260998bbec4dae06f0452506999289b79835792d6c34214e349c",
+      "ml_dsa_65_sign_verify_test/Case_2/keygen_0/private": "0718cebd03ac77cbfab835c5c27095c074a5642e6973b5e0c9bb88912e5f6c8b",
+      "ml_dsa_65_sign_verify_test/Case_2/keygen_0/public": "ef866a053d6e413cfaa9599df2e25e4bf0929b9a8d61928e1c03370bbe26c20f",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_query/private": "e19163b2842cdc6b4e0559a530df2a2d5547e5c165b714f639bb62843948b789",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_query/public": "3b7b7a3a96177a39319bd82ccff912bb9370a6f5291871e679a49b44cd2665f1",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_short/private": "f006f20717939374029ffd286adfb8c34e0eddc47ace5c65d9f2935b0a8526d1",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_short/public": "e04d7d7a1d28dd30c8f97997103668ea7a5d13322ac399b78dcbb782b7c56fdd",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_valid/private": "3c24425c255dbc28925896190da4335666b6d45d52a4498ed5b06f764397b1d1",
+      "ml_dsa_65_sign_verify_test/Case_2/sign_valid/public": "da96c9e1ea2aa8ad62c1df01b6b0ff516a7eaad4b2c0b07d257d236704892cba",
+      "ml_dsa_65_sign_verify_test/Case_3/keygen_0/private": "17ebe2a5bc14ce3acbd4727811f55ac43a6d137892decfa27dcd0a43341c22ef",
+      "ml_dsa_65_sign_verify_test/Case_3/keygen_0/public": "986c5acbe69380c6db8d5a1c110656c717f220a3d06f9df337f8b7bc786588a7",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_query/private": "0dd228dd66d7375e3741aeaebe8e7c719a2d9494284790e492f05f0d0dea214b",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_query/public": "b25a738e3bee9db2f2c600208d989664ae1f234a96ae36d63ae4bbdc36761bc1",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_short/private": "3aca7dcaca5055e12eea64a85b23801729eafb3f14d3aa8b0f58b75a032e7663",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_short/public": "484ad9f5d4549dcf7fc69b33914d93232842dcdee4f16b28fb977814b3a28a60",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_valid/private": "9e07e42a115038295c65814f1c7978b31d4b0acfb2de67e3fd58f435d2eb80f2",
+      "ml_dsa_65_sign_verify_test/Case_3/sign_valid/public": "287fa474a3178aa03a446fd539f56b97e7ee5d7dc0ec3b0abb1537df7e916c9c",
+      "ml_dsa_65_sign_verify_test/Case_4/keygen_0/private": "a8f369eaf5a94aa185138b158f3908af77bc2dd3a3048768abc9465da37b8c77",
+      "ml_dsa_65_sign_verify_test/Case_4/keygen_0/public": "470e331a2c37c3e15508eec131dee3beab4ab87a7b563dcda117132f58c9a63f",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_query/private": "3fd5964f114711dcce247e73d5a5e57ace5a17396bc31bc185703e44ab221cba",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_query/public": "9981e9d083e3c3b69386179e8ece5e2f4e6a7dbd5d87e6a56818290381f22d06",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_short/private": "74541b93c815b8f4dbb25e26e11b02615f29662f5f858187b4f5ae67b9c79342",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_short/public": "96afbb9759f4f1c18fa109239ee5cf1097c80a3332e8524a9019173cb3536a3c",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_valid/private": "9f9d9df85fb89dd37d0477a51b2fdc39e1104905eb12149f819757797bf25c96",
+      "ml_dsa_65_sign_verify_test/Case_4/sign_valid/public": "f4bc04a46812e9c14b417a390f31fbe462cef4600a0a95357b174ae456b3269d",
+      "ml_dsa_65_sign_verify_test/Case_5/keygen_0/private": "c962d9e576cfa35560ee58166838399760152b2178799408009953919aea2648",
+      "ml_dsa_65_sign_verify_test/Case_5/keygen_0/public": "9ab3ab932bc0b8c125ba43e0207ae4d007c6ce2a4457dbcac11ae21833d41c88",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_query/private": "24c8acab3ebc4361c2bb7184062ef5d2b8f6da7b4582afe1b929cbf48ee08d69",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_query/public": "60fec6aa45719e954a36db51f1578bad42a99c3448d7360a52178f5839dce260",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_short/private": "4ffcbe1fc919baacdeae029813048fcdac7687eaf7ac1ed596f67854512f061c",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_short/public": "5e751d67be2f90ff99ba5bd7cc5f054e19ed2114fe8df4c2f607b915fc76b35b",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_valid/private": "3aeb4da17d4707ceacd3a662c6a9e854ba4d091d93e21875a4c2a9a57be773c8",
+      "ml_dsa_65_sign_verify_test/Case_5/sign_valid/public": "6cae718cdf850fd05b379f9d4f1a9eee5321810e2bb2e2ccff93585732b925a9",
+      "ml_dsa_65_sign_verify_test/Case_6/keygen_0/private": "35e6ad17f27ab15d8af0462a226c84f73e9b0b13a2bf983713140c13bb978e69",
+      "ml_dsa_65_sign_verify_test/Case_6/keygen_0/public": "216cbdb2f709d328819f6a3f69c7d32cf0034b6d6c96b9ab01aaef4cce42c018",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_query/private": "0a44b9ae1f5b2c7872cdc1807bf2f5a72ca1e205cb0f2a9709676bd9e2f323bc",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_query/public": "4bfb2ccc51d8baa2afb929738652fe0567054fab6a2eda9234654b177a9e28fe",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_short/private": "47320e070711df07bae48e9746f43bd8879cecdf59af3280751caa0f3bed26c6",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_short/public": "e1cfee6ad84a0bc970869e39ac004000d8581af82424b372512c4eabbfdece57",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_valid/private": "65a79bf1105438079f69575825f6ce628a47708c1f4b752974135dffa64053ab",
+      "ml_dsa_65_sign_verify_test/Case_6/sign_valid/public": "4403271174b11fe81e8e191c2e0437284d6c1d7ccca5d8bfbebf8c0dfb3327bd",
+      "ml_dsa_65_sign_verify_test/Case_7/keygen_0/private": "45e8bbd47771cddafae3e5848bb2aa932f6846daff0cd2cf12fce189aa4c3917",
+      "ml_dsa_65_sign_verify_test/Case_7/keygen_0/public": "52d954729b5c9aedff5134414d02a3aa7cc6e177276f1a94bb7fd5cc1215657b",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_query/private": "33b319a088998ec29bf971f907e7298763fd1ec2e69ecfa4c6720cbed63ced55",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_query/public": "885b34c1741478497fc3d208e0408eb722cf37619563d7abf37d5594641c3b9d",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_short/private": "ee055d1fa4a6dc88434bf80bb5144a83e63975c0e9530820aeffba4c815c80c6",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_short/public": "2cb95aaf347a5cf9413afbc73b4d4d12ecea7f37e985643719880fc319e78ab8",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_valid/private": "250d7d8e4eba7266c3d5e78488d5b745aab279e49516b89986c6caa98fccb584",
+      "ml_dsa_65_sign_verify_test/Case_7/sign_valid/public": "36c8a38c2f897ff259037c9d6714d29c5c35bb980cfa443b030b2b838dbe835a",
+      "ml_dsa_65_sign_verify_test/Case_8/keygen_0/private": "39f6c15348bb7f819589ac1de0080a46a95746968a99dacf46c0ce0722e0f58e",
+      "ml_dsa_65_sign_verify_test/Case_8/keygen_0/public": "4d5a069491cfb52ff08ae926a3f06b0a8789a1d29aec286449c8a70b5f99020f",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_query/private": "5a3f5d694b35b94115e62d7aebddbb8bb48fb863c75ff8be5deb968980c5cf16",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_query/public": "08b6aa5594e17720477d3587e5e52874fc71d60802596b21731570c880b28dec",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_short/private": "a223017af5ab954f65bd1fb301f6b0eea594dfd8d92d796893baa6e8bd3c528c",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_short/public": "db546cbde792f2453f40d728b254b875a3caf1232c2686ebc80fec630e5f4765",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_valid/private": "320217f5a1059a7e7b05598d502f7d4641e88adc155092c70ab1c80ef606a2f4",
+      "ml_dsa_65_sign_verify_test/Case_8/sign_valid/public": "c08ed0fd59bb746f9d281d06bb5268b104b418c88b773aaf223e27e165cda229",
+      "ml_dsa_65_sign_verify_test/Case_9/keygen_0/private": "684f043e15f3538ad1bd073e8643c259b2d0fb40c70660416ab02bdcf22f2e2c",
+      "ml_dsa_65_sign_verify_test/Case_9/keygen_0/public": "586753066084feaf9299a1d5baad062751af79b73167586e335cac043ce0c859",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_query/private": "b487d53e9a9c4f4847b7b2d8ba53b22e0394da525d6e41c04a42f4e895a00e31",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_query/public": "80828ec2ac54fdd1de74f6ffccb18b1e7af484a79636507de26e830bdb0f69e9",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_short/private": "e599f8d2356be4347b4c02b7dd84ad5a1619e35f578dbdda30aaf79c90b66a90",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_short/public": "37bdc65e25878afad3e32fbdeeef75acef6d328f00f770e59266ca7e1f1b04b4",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_valid/private": "4ccac8b6a8e9fdddefa52749a25c67448b86424a80973d72aa108710379b14ff",
+      "ml_dsa_65_sign_verify_test/Case_9/sign_valid/public": "ebf4594b2b2e0d9c110fe5048ea164c590e1d4be6fab3d86a6102a4f3aa03e75",
+      "ml_dsa_87_sign_verify_test/Case_0/keygen_0/private": "4894969eb4454558075e207b883cb3fe76c2a91573f0553ed9842e68db93dd38",
+      "ml_dsa_87_sign_verify_test/Case_0/keygen_0/public": "8ebbb1d808239567d0fee6a4f3fe9c44666796219399216247e0216c59f13c1f",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_query/private": "5e573cfe793222bc93417c178a854051eb7cd91f26e9d4a97074a8f590687d7e",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_query/public": "cf2227cf688864118ffd9c12487081705377c970c6ac4392b00b068ed1bca333",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_short/private": "9ff46aafa4df119479d5c6b13d602673410e54bdd7311bdd0f17fa92cf43e207",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_short/public": "6b944b4faf3456c351d9918edff88d12d1d3835c12398b1f5bbc88542283dc47",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_valid/private": "4f355fa732a1a17ddb5c7641e65a94456e71f5d6fb97537f9b668498c2f5168c",
+      "ml_dsa_87_sign_verify_test/Case_0/sign_valid/public": "6cfeee1b49f010ab1d7a975ae970014f8aa9a17e157ce7b84654f7d703872557",
+      "ml_dsa_87_sign_verify_test/Case_1/keygen_0/private": "a8d7eb1dc4027dac0bc5864f4b9200f4ca485fdf77b8f3aba58a831e6fbe0cdf",
+      "ml_dsa_87_sign_verify_test/Case_1/keygen_0/public": "00061e07aa8c0945c9321d860385f7acc48c049395bd3b6993c11e9afd666b80",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_query/private": "5faa2c04a01f0dac1db2726800470c4d41e86e4b701e611ed844ef487fb31f3e",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_query/public": "7d45859d2e7b0b383282ba6a5194f618981f738abd5565c466d7b82fa910fc24",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_short/private": "1bea7c9af7a8c8e0784b599f4b12606de659592632458caed13a000d82174bd6",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_short/public": "21c2c6387e9ba2f2d7b982f7570ec4333ae7e6046336e76d33349494d2c2a8fc",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_valid/private": "dac1bb246b05f880968c452e8bc1b2a0ec39cd5d5a30cee451b3a68c0208645b",
+      "ml_dsa_87_sign_verify_test/Case_1/sign_valid/public": "88e61092c50c384b5e8ab655cbc267f6858fef8dae5258be52dc9616fa9b2623",
+      "ml_dsa_87_sign_verify_test/Case_10/keygen_0/private": "f958cb38558158c15654783b9275142ad2a7accd495838ad07aa2461fdd93681",
+      "ml_dsa_87_sign_verify_test/Case_10/keygen_0/public": "b97decda0ed466b0ef24a01f237e41d6dc6dc730934f929516942129a5f0d58f",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_query/private": "5edca4fd3dfcd4bb4176843af34f778bd8a738efe55140edfb337ff34cb8e386",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_query/public": "8a2b54e40040d2f194980c7779553248c88db18d0fe8831cdba1a7b6b85cffc9",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_short/private": "84131af4ae6715c7427cb7921bdeffb4d9985757221e7cdfa305f70928e6282f",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_short/public": "862c4d94bc58483d02cc86f20f20dac9c2a0b722047c4a419150465fd2cabce3",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_valid/private": "dc3a236b30a600885acdf3a1212eb69338f247622fed9770870800fd6a0cba42",
+      "ml_dsa_87_sign_verify_test/Case_10/sign_valid/public": "9cfc42cf2cc11f0c190bfcf5cfdd22917de0cc59d95814cba0eb4724eac8cd70",
+      "ml_dsa_87_sign_verify_test/Case_11/keygen_0/private": "a4e608ad95033a0e4ae4adccb5653b6daec5cddca128e34881b528141ad7e5f5",
+      "ml_dsa_87_sign_verify_test/Case_11/keygen_0/public": "a31f7495890fa155fe74078f58a8ee1c5cddaa6df364625e1d01f95cbdddce38",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_query/private": "f6d48066a8beb7c75e54a66eb385140ddc8339110f4bf726b0dedc54ac508be1",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_query/public": "5f4ad28d4ed85abee88faad9ae8991ffae6e5e212b62b7c38bdb07cefda4b056",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_short/private": "aedee497ea8ed77ec757bfd3da77f845888e6e023b11e4a52947982af36c8ab2",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_short/public": "222b801919c9c92c7579a17a2b44af1e7bbe3ae9a5489b775af86cd371a97ffe",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_valid/private": "79dd6399509dee5d29b6e88a5dcf94d9a6c3f483a2c8aea5c0933bb97a28afbc",
+      "ml_dsa_87_sign_verify_test/Case_11/sign_valid/public": "9582fcff691ecdfdfa90a7bc0c3e391b27e638d28325ef5a8eb6b5212ea17f4a",
+      "ml_dsa_87_sign_verify_test/Case_2/keygen_0/private": "c022c80afaf9a51e8416d84e171880cf1f39d436d1e2a5b29e71490d0c11ff76",
+      "ml_dsa_87_sign_verify_test/Case_2/keygen_0/public": "b8f77b36c5cbb0716ae11cf62584cb7d6b3f1f5f5c602dd72c3ce4b36faf0867",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_query/private": "b7098560d9b88f99334e0f400e4c423576ce6d6baabd41b2662d350f62e8fa1d",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_query/public": "20bbb93ee943f7fd409bd96200445ae0e65da6ee9e2ee5549d386307bfcd7661",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_short/private": "c950c87529fcd7f57e14986c39eb137fdcc2b5e63ddde3050a84837d1f388a0c",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_short/public": "121f715b15ec4e6b25f3f17eb5364a2df61fcef6f7ad2230dd66d41934e06fb4",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_valid/private": "915e2e2f1b12d9a2bfa9c335d99e99750d0a3d532fd595e1708ea7fdec807749",
+      "ml_dsa_87_sign_verify_test/Case_2/sign_valid/public": "bfe8cf0a8d9c22d85e73fa7c3b00dd623707c8d2a90956d242be4439b7e80f8c",
+      "ml_dsa_87_sign_verify_test/Case_3/keygen_0/private": "c0d49e6d9720db522f5b465230b609f840431f8c9c9f2617b652c07b5e9d108f",
+      "ml_dsa_87_sign_verify_test/Case_3/keygen_0/public": "d391b88d2fcb3838934800266b0cf8464a751559b383840f0778398f75b5dc1d",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_query/private": "398bf4c5666dd0bbf8fafd27ca670b26996f7a302896cf6f235c87b2d0f47366",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_query/public": "76dc570b66bde21d9599029909bd352d76a155eaf2744ae899e2e19f82f9785f",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_short/private": "528be66b97fa65d9588c4a364b95759113ef9bffe058b47fc4b3d789144c59ab",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_short/public": "095afe53cffcf1917d658f78093a7e2959b836d47aa6f7671eb9bd5b0425bc54",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_valid/private": "7b343aa195bb85a994c0d4f74e752d567009b4f8e866f759d33bb5e3bc4a6617",
+      "ml_dsa_87_sign_verify_test/Case_3/sign_valid/public": "2718eaf06cffda8097a7341bc23765d0dda17b2c9bcbb44e66724512831fb4ec",
+      "ml_dsa_87_sign_verify_test/Case_4/keygen_0/private": "d27088cc1e72e411e9568c7a8c20995e4e5a58da07d719903d893a2f9e2d33b9",
+      "ml_dsa_87_sign_verify_test/Case_4/keygen_0/public": "5bc6ada9f223de7ac3439d34068d1412b077e5e374fab4a93eaa6e5593862496",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_query/private": "a57c8a606f9cd003f4a9d584f2741bf48da285b2542f3beeff27fd258feba956",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_query/public": "43a95518b0121d8d6b02ed81b84ce65ec39d621cc201339e2e92e78b57ba77dc",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_short/private": "d089d368a871658df4403f8cf4209f1ff58ad08566545239b570291a9fd8d3dd",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_short/public": "bde5660d75f233a01c6dde2a99c6e4c588d7676c56493e522120f59d394884a3",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_valid/private": "b94686a5ae6d9b76d0fe2efe9adaa1da2e8f42c4386432c333a9817a16d791ce",
+      "ml_dsa_87_sign_verify_test/Case_4/sign_valid/public": "b8581cc5715d1f1e22cd02ece5bf61fb8b368d061d1075531b851f428d557c09",
+      "ml_dsa_87_sign_verify_test/Case_5/keygen_0/private": "4bb333a8afacfc8329686199ce422e9968cdaf7706c5829c5170a20471b024a6",
+      "ml_dsa_87_sign_verify_test/Case_5/keygen_0/public": "248ad7e085875d7056e0bbddba903c69f6f830e5707c3eb7cb69030d62712792",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_query/private": "42dbf6806035661489134789b90b9be45d07627dccbe9bfed802cfb498f08988",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_query/public": "2c03ae6298680283fd3316db431b7cdbab74cf832bbdc31e8cee7c8daa940060",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_short/private": "ad2433bada48e930f5d6b7f7d98cdaddea3d9ec957717b290cd0cf97a4990cf4",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_short/public": "e206c3e6ce3ae571ab6aefec31312b8fd1ed122bfe285b42a1a9263fd1312128",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_valid/private": "e21e35e42a14d2bfa6cba0deef0a941fc6e1b1e267b6dc8c4cf6ed6aa86fecea",
+      "ml_dsa_87_sign_verify_test/Case_5/sign_valid/public": "990796147ac40f1d0a5ab5b568547a754e887ca08a2d9f7c34cb9f7a78fc307c",
+      "ml_dsa_87_sign_verify_test/Case_6/keygen_0/private": "87be0fd1a29f4fea7a4d79ff83e903182f84c176818b136d8577533c0f715642",
+      "ml_dsa_87_sign_verify_test/Case_6/keygen_0/public": "d409855b3a932836a4820c163aca9bdb2aacf612c0ff952d2b95cad3a119fb54",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_query/private": "fd72e52455d8004c0362d95946d0ed70fe689109b28b1f3932f4e50f35d38e29",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_query/public": "ba6f596fc822caa9dd526c4d2757303248338efe76ae728faf0435c9450d15b9",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_short/private": "04e44ccf064281a0dc89470e1f13624883d0210bfb6d7919409836818a05b6c3",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_short/public": "2984937ed99e6456e44173e638e8d66f3d7b25a1b1a539a2f2b9f272e7c0ba75",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_valid/private": "6e4ac3ca97b54df41b5948b578bf96b3e4c4998be5f8f0e41df947cedc5a2da6",
+      "ml_dsa_87_sign_verify_test/Case_6/sign_valid/public": "28ffe688869d138946142483fed8199176de408920aa611522f0112d8b5c0913",
+      "ml_dsa_87_sign_verify_test/Case_7/keygen_0/private": "e5349149ea378e205449f37721fffad4f7ff4bffb14c21814f42b572002f7a4e",
+      "ml_dsa_87_sign_verify_test/Case_7/keygen_0/public": "3e1d0c324d1aa32e6c0b544d1de712a42f19df49f6cca6c1188c6dd0b51e45d7",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_query/private": "d8976f31fd9a8819ef98c0812c4ad9a31af601eac0a69b9de6106322c9ab8dd3",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_query/public": "0c86b3ceee07b4e1ff7284bcfe37f988a8b0dd5c3c4ab08241b6b0ebf9bc989a",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_short/private": "794ab737626bcd79f7d28a796d0bac2f40662a7c6c1ce915df0b8a40c29129ae",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_short/public": "ed8e96bff5363fa0da7a94e861886f4c39473dc0b5c48b6c38581641948a16fc",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_valid/private": "6fb62811750cf656aa84db7d01f93e5aa766c736e56d8af61ea51d4fecbd4555",
+      "ml_dsa_87_sign_verify_test/Case_7/sign_valid/public": "cc9d431181754a264261fc279ec4a8c2554b395788e01db5c0f65f34f557d5f1",
+      "ml_dsa_87_sign_verify_test/Case_8/keygen_0/private": "b485a932512599242a222d70558ee1f15f33c7cccd66c78ccf9710f1200941fd",
+      "ml_dsa_87_sign_verify_test/Case_8/keygen_0/public": "d9c2258c4a0a6533e845b5c9be5340ccce96b9465d9ff5010052a6682020afff",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_query/private": "ab43b68b3ada939fa456ebb0985a938452e72494674b32322bea4cff0b465dba",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_query/public": "35a9c440d49fd5534ad166b00278b536e9873eb4e9b553eb3550c184c45111ff",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_short/private": "4e4a76470151c3bf54e3521c41d6ddc4177c433ef03bfd1e13fae379baccf048",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_short/public": "4f1060173e33cf53793caf8ecbe255ecb5a13c0f5d6c68711b413aadf7e30c25",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_valid/private": "50aca6eda33060962d1818246d6e29240c20771a25fd08e2886ab80c2c22423c",
+      "ml_dsa_87_sign_verify_test/Case_8/sign_valid/public": "0af546f559c6d3df98bb3ac820735e0d2cbcc2f5bfa41b1aee18b33a90d8de54",
+      "ml_dsa_87_sign_verify_test/Case_9/keygen_0/private": "1663e24a964132691e9b0adfb403f73bce5be70055573859f9e4082359b6ac69",
+      "ml_dsa_87_sign_verify_test/Case_9/keygen_0/public": "ced92c45dcf2214035c10c69ed9d0912c87cdc5ae7d666b7adb96a730f86db97",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_query/private": "88f38c08c6e4988d31f925ed7fdf1fd35eb4629e22b8f9871362c01e05c3eda2",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_query/public": "d1841c3df99e2949440ba0858fb5ca63935fa849b5107d94ad14204fc62fc611",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_short/private": "05c6c34b9eb505405cd69e7a69850d216c1a7803a51eec24841cdc6d301a4b77",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_short/public": "d2b4dade62e10d1068b4e8ead1c9d6e3faa3491dce4c46eadb08588318b2508c",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_valid/private": "72187fee7133125fd53828c0f6706e8ace7ad914205375471a0bfe032bfc0753",
+      "ml_dsa_87_sign_verify_test/Case_9/sign_valid/public": "247576a58535863a9d151ab6e3f03cc5dcbbdff573ec0eebc98953936fb451d1",
+      "ml_dsa_digest_sign_verify_test/digest_query/private": "c3f7c3185304796732ea817eeb9d0f870f6cc98e0a7b92bdc8b043284cf2cae0",
+      "ml_dsa_digest_sign_verify_test/digest_query/public": "5620d93b2fec656c5a821c2f041f9524508c69b3ad915bbf9534299932108511",
+      "ml_dsa_digest_sign_verify_test/digest_short/private": "2efd84708fb66381c46b8778f7340e9760925258eb03699fe4cf43f28a7e6996",
+      "ml_dsa_digest_sign_verify_test/digest_short/public": "f87800c79f15651d320beeb6bea9862b061855398f3bde3566f637913cb9e2ff",
+      "ml_dsa_digest_sign_verify_test/digest_valid/private": "6d1a4f0dba21bcf63246f24b69239d297df5762d7c5b288dfca2c2381618f8ba",
+      "ml_dsa_digest_sign_verify_test/digest_valid/public": "8bbc31ba560122ef82ae9acebec11c067ce8ad982de4a35bf2caf7e43c435df4",
+      "ml_dsa_digest_sign_verify_test/keygen_0/private": "277cb5d96d2446fd6327f2f3f6bff071b98b8e9da7fc55095180675cf2d79827",
+      "ml_dsa_digest_sign_verify_test/keygen_0/public": "e4574ce56c3e692c152b049d76b7a6fb740ac2d00cac5a007be85bf8baea6b20",
+      "ml_dsa_keygen_drbg_test/keygen_0/private": "de30474c713f60a4218d7b9144ec187b33d8f84bd1c4ccd7a8fa877447503e7d",
+      "ml_dsa_keygen_drbg_test/keygen_0/public": "71d08c5e4381bda72e9627376232743cdb11c23530e0c160b78333d2dc0de964",
+      "ml_dsa_keygen_drbg_test/keygen_1/private": "091dfc7adccfd9ec67ecb263632f58cc887a4a56e9c6f66a0f0c1fd5df72df06",
+      "ml_dsa_keygen_drbg_test/keygen_1/public": "a4f9a5d46228f4ffdc782ec6e012296da1ef500a4435d14fb3cd55bc31d187b8",
+      "ml_dsa_keygen_drbg_test/keygen_2/private": "042a8a131f016a8ebb2f6f2f4331b84d446d59d94d55ffe850e5615344f33a9c",
+      "ml_dsa_keygen_drbg_test/keygen_2/public": "9dc956246eee918cba6a3dda27f9d8a009102fd953b1c23253f218c0e88192f8",
+      "test_ml_kem/encapsulate/private": "862109a2069ef09a57b3532f16256d2cbfcbd49e79d624206db60dbb65555f80",
+      "test_ml_kem/encapsulate/public": "2e2a26efd77a65171580543972ce2c5cc27138035cbbaca012cc71d5aba3691b",
+      "test_ml_kem/keygen/private": "9ad107c19bee8d486ca8f7ef2506a9644c9a169778d299a41952029edd0f428a",
+      "test_ml_kem/keygen/public": "373054b779fcfad4030c4e1ff98497b595856ad14a1331920498edeb1a8db0d7"
+    }
+  }
+}

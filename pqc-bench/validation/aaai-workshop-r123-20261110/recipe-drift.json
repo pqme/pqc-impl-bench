@@ -1,0 +1,11 @@
+{
+  "instance_id": "Xor-el__CryptoLib4Pascal-115",
+  "manifest_recipe_digest": "sha256:ba0e341fa4d27052",
+  "current_recipe_digest": "sha256:3ba96be8d1e7664c",
+  "historical_recipe_digest": "sha256:ba0e341fa4d27052",
+  "changed_fields": [
+    "full_test_command"
+  ],
+  "source_commit": "redacted-for-anonymous-review",
+  "note": "The historical change updated only full_test_command. This run uses the unchanged focused test_command; it does not run the broad suite."
+}

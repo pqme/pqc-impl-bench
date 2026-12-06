@@ -1,0 +1,53 @@
+# pqc-bench packaging and test configuration.
+#
+# The harness itself is deliberately stdlib-only: `[project]` declares no
+# dependencies, and nothing here is required to run it. `python3 run_instance.py`
+# and its siblings work from this directory with no install step, as they always
+# have. This file exists so that
+#
+#   * `pqc_bench` can be installed (`pip install -e pqc-bench`) by anything that
+#     wants to import it from elsewhere (editable/source checkouts only; runtime
+#     assets outside the Python package are not shipped in wheels), and
+#   * pytest has one declared root and test path, instead of relying on the
+#     working directory.
+#
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqc-bench"
+version = "0.1.0"
+description = "Post-quantum cryptography implementation benchmark harness"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+export = ["openpyxl>=3.1,<4"]
+
+[project.scripts]
+pqc-bench = "pqc_bench.cli:main"
+
+[tool.setuptools]
+packages = [
+  "pqc_bench",
+  "pqc_bench.acvp",
+  "pqc_bench.languages",
+  "pqc_bench.languages.rust",
+  "pqc_bench.dataset",
+  "pqc_bench.export",
+  "pqc_bench.parse",
+  "pqc_bench.suite",
+  "pqc_bench.taxonomy",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Catch broken bindings introduced by module moves without requiring a style
+# rewrite of the benchmark code. Runtime dependencies remain stdlib-only.
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["F821", "F822", "F823"]

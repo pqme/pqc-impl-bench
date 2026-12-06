@@ -1,0 +1,197 @@
+[
+  {
+    "repo": "RustCrypto/signatures",
+    "revision": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "files": [
+      {
+        "path": "replication/third_party/RustCrypto__signatures/LICENSE-APACHE",
+        "source": "https://raw.githubusercontent.com/RustCrypto/signatures/9265f5c2b6c04cd17da6b6769c605d7da83d34f2/ml-dsa/LICENSE-APACHE",
+        "sha256": "391a7404ef6f0ad2b21e5270dd0b95c69ed09dc03be45252442542c010c9a9f6"
+      },
+      {
+        "path": "replication/third_party/RustCrypto__signatures/LICENSE-MIT",
+        "source": "https://raw.githubusercontent.com/RustCrypto/signatures/9265f5c2b6c04cd17da6b6769c605d7da83d34f2/ml-dsa/LICENSE-MIT",
+        "sha256": "232a60e61d7d4f3022705d2ebf472478b579ce0e54ba62ff2fbfd9559cb0fe4e"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "Xor-el/CryptoLib4Pascal",
+    "revision": "05aa3fce992e48006bf5c1d975514b876070e18a",
+    "files": [
+      {
+        "path": "replication/third_party/Xor-el__CryptoLib4Pascal/LICENSE",
+        "source": "https://raw.githubusercontent.com/Xor-el/CryptoLib4Pascal/05aa3fce992e48006bf5c1d975514b876070e18a/LICENSE",
+        "sha256": "d82634fc3151ae9d3d24622859130bf131794cb7b8e66a3e8d55f0c9c39aa38e"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "cloudflare/circl",
+    "revision": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "files": [
+      {
+        "path": "replication/third_party/cloudflare__circl/LICENSE",
+        "source": "https://raw.githubusercontent.com/cloudflare/circl/0a61b66c046bde9375e74f5510c4dbd268e50436/LICENSE",
+        "sha256": "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "cloudflare/circl",
+    "revision": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+    "files": [
+      {
+        "path": "replication/third_party/cloudflare__circl/LICENSE",
+        "source": "https://raw.githubusercontent.com/cloudflare/circl/2ba992f251cc4d652ce08b2ed0d4c48312b74a09/LICENSE",
+        "sha256": "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "cloudflare/circl",
+    "revision": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+    "files": [
+      {
+        "path": "replication/third_party/cloudflare__circl/LICENSE",
+        "source": "https://raw.githubusercontent.com/cloudflare/circl/d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc/LICENSE",
+        "sha256": "b0da1764fe4d13d610b695536fc3f2ebc362482d053a1cd258e36975bc6b97a7"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "open-quantum-safe/liboqs",
+    "revision": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+    "files": [
+      {
+        "path": "replication/third_party/open-quantum-safe__liboqs/LICENSE.txt",
+        "source": "https://raw.githubusercontent.com/open-quantum-safe/liboqs/01de36c1ec5e8ca1aee324fd2af79a408727833e/LICENSE.txt",
+        "sha256": "12f2f1491b92248ad4d1c1042cdc72bc3391b1237c2829b031c0a44408d2cf77"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "open-quantum-safe/liboqs",
+    "revision": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+    "files": [
+      {
+        "path": "replication/third_party/open-quantum-safe__liboqs/LICENSE.txt",
+        "source": "https://raw.githubusercontent.com/open-quantum-safe/liboqs/25206cdcb89f170e4fc696d37c684b0927bb4d7a/LICENSE.txt",
+        "sha256": "12f2f1491b92248ad4d1c1042cdc72bc3391b1237c2829b031c0a44408d2cf77"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "openjdk/jdk",
+    "revision": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+    "files": [
+      {
+        "path": "replication/third_party/openjdk__jdk/ADDITIONAL_LICENSE_INFO",
+        "source": "https://raw.githubusercontent.com/openjdk/jdk/21e0fb8648d61f041a04d44ad6c46fc5efd86261/ADDITIONAL_LICENSE_INFO",
+        "sha256": "a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916"
+      },
+      {
+        "path": "replication/third_party/openjdk__jdk/LICENSE",
+        "source": "https://raw.githubusercontent.com/openjdk/jdk/21e0fb8648d61f041a04d44ad6c46fc5efd86261/LICENSE",
+        "sha256": "4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "openjdk/jdk",
+    "revision": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+    "files": [
+      {
+        "path": "replication/third_party/openjdk__jdk/ADDITIONAL_LICENSE_INFO",
+        "source": "https://raw.githubusercontent.com/openjdk/jdk/6d3becb486ab38c9c2d2a6fbc428bf794375317c/ADDITIONAL_LICENSE_INFO",
+        "sha256": "a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916"
+      },
+      {
+        "path": "replication/third_party/openjdk__jdk/LICENSE",
+        "source": "https://raw.githubusercontent.com/openjdk/jdk/6d3becb486ab38c9c2d2a6fbc428bf794375317c/LICENSE",
+        "sha256": "4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "openssl/openssl",
+    "revision": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+    "files": [
+      {
+        "path": "replication/third_party/openssl__openssl/LICENSE.txt",
+        "source": "https://raw.githubusercontent.com/openssl/openssl/1c2ac86c44e520114a884d33e1e7fbb0db7b7fba/LICENSE.txt",
+        "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "openssl/openssl",
+    "revision": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+    "files": [
+      {
+        "path": "replication/third_party/openssl__openssl/LICENSE.txt",
+        "source": "https://raw.githubusercontent.com/openssl/openssl/c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc/LICENSE.txt",
+        "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "orion-rs/orion",
+    "revision": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+    "files": [
+      {
+        "path": "replication/third_party/orion-rs__orion/LICENSE-a126c81f3dad",
+        "source": "https://raw.githubusercontent.com/orion-rs/orion/a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd/LICENSE",
+        "sha256": "5fe765246307b3e4c5100eb4077cfd415b4ad5212d2d2a4480fdd27d647e49e6"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "orion-rs/orion",
+    "revision": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+    "files": [
+      {
+        "path": "replication/third_party/orion-rs__orion/LICENSE-dd581c57e76a",
+        "source": "https://raw.githubusercontent.com/orion-rs/orion/dd581c57e76a7f64e3f728cbb9aee6a6da591660/LICENSE",
+        "sha256": "7e31887d8a7ed06856ef769c34f11bb0f6264bcb2f87a167fc82e18cb6d16abe"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "randombit/botan",
+    "revision": "4996790e966ea538defbe441470b5bcf892c1ddd",
+    "files": [
+      {
+        "path": "replication/third_party/randombit__botan/license.txt",
+        "source": "https://raw.githubusercontent.com/randombit/botan/4996790e966ea538defbe441470b5bcf892c1ddd/license.txt",
+        "sha256": "db9168bdccaaea26557094436652577cc9bf43164e8be078d88aef1342fe4fb6"
+      }
+    ],
+    "status": "collected"
+  },
+  {
+    "repo": "vlang/v",
+    "revision": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+    "files": [
+      {
+        "path": "replication/third_party/vlang__v/LICENSE",
+        "source": "https://raw.githubusercontent.com/vlang/v/1a6277d672d0ff32090ba356986ecfcea589f8b3/LICENSE",
+        "sha256": "62b06b52ec139d9ddaac00009a1c0192977d0544e64c8dba61b99014caf26c48"
+      }
+    ],
+    "status": "collected"
+  }
+]

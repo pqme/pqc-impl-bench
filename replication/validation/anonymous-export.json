@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "built_task_images": 15,
+  "validated_task_records": 15,
+  "grading_targets": 10991,
+  "scripted_agent": "passed",
+  "paid_model_api_calls": 0,
+  "fresh_export_calibrations": {
+    "cloudflare__circl-470": {
+      "source_image_id": "sha256:e6af5502cd6d863c2047d77f32be6b86bf107572ffc37d773bfc03ce0da7d581",
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed"
+    },
+    "RustCrypto__signatures-877": {
+      "source_image_id": "sha256:883b01f494c3383e8b50bf728659400941ff4c7f2afe2a700ffe5ffb041ab5b1",
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed"
+    }
+  },
+  "bytecode_disabled_during_checks": true
+}

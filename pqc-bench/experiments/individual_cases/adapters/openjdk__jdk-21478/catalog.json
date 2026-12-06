@@ -1,0 +1,3363 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "openjdk__jdk-21478",
+  "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+  "test_patch_sha256": "14cb29bf031bdf8b2ad2b4bf655f32553d75ff14abe242726d59a6d7f82497bf",
+  "adapter_revision": "workshop-pr-cases-v1",
+  "adapter": "events",
+  "adapter_patch_sha256": "186a9c3d00087c25a4d08a69ccdc409e7e601baa46d5d9e931f634d51394d20e",
+  "source_files": {
+    "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json": "4b5afd6c7075b1ffebc099a70dcf907b189daadd42921223127732e3ec83c333",
+    "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json": "0fdca41ed30f49c828af80c73a6424ece3accc1e3430ae14492363aaadeb0e48",
+    "test/jdk/sun/security/provider/acvp/ML_KEM_Test.java": "5bed234afb0728c60dae29e9ef4938d0f58a9bcf44544f6f5d0d1bf638649006"
+  },
+  "selection_command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-KEM'",
+  "cases": [
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_1",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "727c01a79bdf484de57ea04601d310787283b04c9385a23642a75411c78f0de8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 1
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_10",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "455d9eb6b7cf2dff818b1cabd38e89580c1139ef561af5e8cd7f5d4d48079a3f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 10
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_11",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a6c5fbf677a935be85cdad1a77d37d96fd10d2effc6ec514ad8f93a4696ceaa2",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 11
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_12",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1324de921af3d7bdb0edc3ca244e3d3a4dedb1f6bea45603ccd0d1dd28799ef3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 12
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_13",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a2ee5387634aa19f7b84cf010e126c738c93b02eca869f168ad77c4ada647b65",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 13
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_14",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "aa2bcf459849f96d99324106c21e9140337cb228389eb66a15fc3c1167816925",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 14
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_15",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8bb39d44c04cef446be54e85e0fdae21c1772e685f24ca8d22b62c4211bb43e5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 15
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_16",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5ab6ece963cfadf150c1fad622e811a5da8a6863a3e27d42b3357f28dc13248a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 16
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_17",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2a26e2d8e5a009e9300cb710460270c7fc4c6be4b7f8e485192de0e986220368",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 17
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_18",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "70021ef9d63ab7c5f8e8f6845369379266d4a31a4c4b5d7c9ce4003d81be1dc7",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 18
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_19",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3a9e9c233c5f7efeef40c7d4a7e19ae93736629fd0bb4f1f28b3632e2163f96e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 19
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_2",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a018b4abe3e307d5c9aee65bdd102af1879a37c4757116695c778ebf7ce8f885",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 2
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_20",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0cb20480a36b9f23b3bfdfe2dd7c5e13bc7ef23ddc7c5f60da08b396c70787d8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 20
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_21",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "aace880053be23f3761bca4a9a5fd401287296136b4b3d961f8851ceeca4b89f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 21
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_22",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "699bea4a6c4254f0822725a33ee5ccd4e00eac7929c2ffe66858829f2d5413da",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 22
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_23",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "983748419e074e36aedd9ae699c5e913be53fe2acb818ee698ffc0c0165c6e27",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 23
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_24",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "eca9e3bfb4a2b1287bc985611db641a1a910350055c7f22f093816a24d4b2de7",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 24
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_25",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "69c51f04a5e1092b43441a937fd7a6117b34226f1e8cfcac5cacdeeb7fb95022",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 25
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_3",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6ee92e44819705b6e05f4c0e3760a6248652ff07df1eab12335d68b44bb64bb4",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 3
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_4",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fcc01e064c2a2c6bbf6f6548d6aae6a87b96ad8c9424567c8dc4ff2cf82634d2",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 4
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_5",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0b7230548e1283817381362c9627cbd5dd4089e6eaadf3726fe103accd875209",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 5
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_6",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "07b7cac496c455f0f03c5281bdc9508ca63ae7d33f0240814927710bc144d665",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 6
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_7",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5219c68e3ec455d477e2921f915bb10f8808b9e0113402c314180567932c7f8b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 7
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_8",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5358657876c4bb5503b0d7c463ea49be68404086ba9cfce0db3f355c81b0a142",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 8
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_1/TcID_9",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b1bcfad4a7a1f05a4eb53b6c22a13f02a59a7d838b7b12057f74f0679aa58d4b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512",
+        "function": "encapsulation"
+      },
+      "tcId": 9
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_26",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fb7c55933ed9e9073a6931a9d9718574dcf45ffd5c7a86902d59b52e391d965e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 26
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_27",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a030c0d219a0d74e9d8c9f4b3d98ba33a35b1a39224f1654ab9a0b4462aedafe",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 27
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_28",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7532472a928f0de03bf695d5d6ac0669e616b4b248e4d6eb83ef7a25283cdbc9",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 28
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_29",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c19cf01cb1157f41d9958c00824c2a4c59e4982a324c2f537e5c9c23b1c0b7b4",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 29
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_30",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6698026c14c4ff136ccfeee3d601135b54f1dda0148e20a829ef007d23674349",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 30
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_31",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "77b21dbb2f69914c52f1eaab1d52eb6a8e421a3b55ccfaa68625b41161d381ae",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 31
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_32",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a0410c709728ed89b385e524063c73f563219c69cb908c8dd9403aaf2b00a2e3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 32
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_33",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "44a79234337e9854fe3211d1fef59bbea539571fd37059501edd56de70c3b203",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 33
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_34",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c2ad3bdc6cd34a0fe06b6baa3445291a1e80691f700045cfaa23a8d9bda2f35e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 34
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_35",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6672cd88bda9710c24569a6f859e68e0139541e3c8d1851ce8879994d1deab8c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 35
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_36",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ccc9dcc9aff45eedb6282799d15f421c4a541f5a4ca49442621f4e4186a70cbd",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 36
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_37",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9f01b4cf717381567f9ec6beb3f5c6926df2c426494940369b0480c183076697",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 37
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_38",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "88497cfd79a9d54eba04000f333af86043c6d1c80eed8ac159f2a070813d8361",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 38
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_39",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6a7d19b1b2c91f3b564de6f0bd7c19534bbf568ed8fb7a76e8cd4b3e92678fc6",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 39
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_40",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8850046c053c57e9613332b30695a11f30f8c3e8dd265309aeb62518b14907f6",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 40
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_41",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f6d542eed84ef397f7ab65746ce501715db9c924ee1572f027a205982c409bcd",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 41
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_42",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6cac9d26e48593cc3e85b67407e6e361f586e9b20a5051cddb5ec6d799574000",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 42
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_43",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "32f8ea8710a997abf4f6c8bbb3f7f66bf177499e7b8f579e69504aa6e556acd8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 43
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_44",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d8f63cfc91a0e3c4c91f289bd0d1e9bd421e1009ee35234adb61a3d485d80adb",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 44
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_45",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6ae37218fa6121782ddaff6c727c43884714079edd008fe8e5779515cbbb7632",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 45
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_46",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "44961d84ba46d2e25c9d677b0358f1b36bb56e2a826257ebfc167a20e92ac867",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 46
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_47",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a4ccb0de081526bc15a554937ced3752b8dc05e5290d8294a05999dc9b52597c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 47
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_48",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bfab9ed18885cd5d2232f56afb21c1c3f23365142f88ff487d59b6d553054793",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 48
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_49",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ff1ea3a15e94a07df227dd5ce5ef44a3091695d58cf80c67175ac53b152e5551",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 49
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_2/TcID_50",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cc6dd337a1a7c4501865cf83e264cee85fa1064f5464ff8be2532bcf1d59cf4a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768",
+        "function": "encapsulation"
+      },
+      "tcId": 50
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_51",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a2aa56e83529b50c17827ea40c566c1ebf41dbb9fd71568a6c77bcb181b84586",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 51
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_52",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d9f7619f694a822d38ecacb60735c0dd807077ea324134898606ec6b9d6a1be6",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 52
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_53",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fe5a990d24d57f9a344eaaf8815b50e7bc535a50cff0a6fab5d380954c279cda",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 53
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_54",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "183ae44f4913e6090d15bc5eba278a1f8424df549454e8c05e2c238508befa9a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 54
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_55",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3637af617e117435085f102512544c7c4d745e1df3799663641cfc1e073081c5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 55
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_56",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9c838bef69f4824176818c347e6819411343799a55bf8d52dc2fe765593b8a2e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 56
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_57",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "198e7b91672eaa0a911a28492acc4f56c3e931c0f7bcbd1ca749456f43f94f59",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 57
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_58",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "47586d7fcb22aee9b18093ced983a21d2006adc68d7b59e563d61064345bd058",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 58
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_59",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f6bc0e5f40af9aa696b18ee4442bfc9bb7d48d34765f06d2faa3a5a2426c335a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 59
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_60",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "44b9d07195a50fd66d6724eba214488ddfb2487c32984687e32159de35aef18c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 60
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_61",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a064d469dcb01354aea0908631e179f22d4a1a12ae16aef4030cbc3ccd62f19b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 61
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_62",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4eeb26f490b91012f2525ec6e90f2a915f51bdb52fce6ffabdf968576c9dfd86",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 62
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_63",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c86aac9023869bb2333e2b55e00220d904997e4f6fdf4b71ba18e134982b270c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 63
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_64",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bb688399f6a205a878c63408c5ed5a9005a8f03e0f120a356fdb1f86de27083f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 64
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_65",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f38cd8e721bf372d2e07d86d88b3d4204cad663ccd514fc05b7d8ce77cf915f9",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 65
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_66",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d0d1e0d9dcddc4063f175821a066996ed300f9cb15c76875a864771ed1a8b9dd",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 66
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_67",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5c741d85e22684240dd5dce436b2d896c34a2fd746ef085f53ae346d372ed85b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 67
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_68",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4bd3004aee617aee49a2cf60d20ab2c52d2aa6000d92e9325fadc6bce8aaabe1",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 68
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_69",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c56d37d893c540cce94f74ef7d103ccdd0da352617e36a35f94027c6728b4fd4",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 69
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_70",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cccea3a932eb666497c6a9c947cf62a0df4def5c776055c340bd5ba4ec0bbdb1",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 70
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_71",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "34d532bc31b2e47391575ea957a30cbdfc8381d0b5b8ebdcc629a30cbaff242c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 71
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_72",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1942db6dc3fcb20b914e2e201066d4628879ccbf015b2060337010d748c2fb85",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 72
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_73",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "59f0ca0d304a1c7a0ba0946965106cad17f96939d9be2f939ae1a2f8b1d93d62",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 73
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_74",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a3ad04cb4ac0444ce7e878cc088e8a940ddc2a33c96ae64997370452d9c265ad",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 74
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_3/TcID_75",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cd1a8c775de19d7d6fc51dde53082e8a7b3e6b976bf43ebb30ac8ca6bae30b2c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "encapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024",
+        "function": "encapsulation"
+      },
+      "tcId": 75
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_76",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "969b270e190d72237af8ad007ad2712258f257f396a290b0e5ec65324e68370d",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 76
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_77",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e03af8bb7179a2838f04c5ce4170aac44db318d18f7cb678116739736f5fc459",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 77
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_78",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b8ba825ba87c8aeae5846a725a00dc58a8cca2ec9df56cae62ca592768372cc8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 78
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_79",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9b6d2a2b13867a450dc1d529ad643920f9fc186881108a0c24d7deb363f028d9",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 79
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_80",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b8fe279dc58cf223e1553f97a9029402024d8cf84e2b03e367401a24f635e667",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 80
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_81",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "374d91fee61dc9287d25b212daba0748e46600f705ebae926e36a97d4ae9814c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 81
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_82",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9ee401899e27be417a02f2bf377c6790d254e43ab92d52db54afdf2230dd36df",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 82
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_83",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0648e98eeb25bf85fc3708c215840df621f1bd78943de3d348567689901075a8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 83
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_84",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1479ac1eb62383cd0d22f4f74d694ecb6c52f170a18752faf61281e18543a6b9",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 84
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_4/TcID_85",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2e15668bae57892168addb394ce566d99092671f78c364a2e1cd0c670b1e729d",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 4,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-512",
+        "function": "decapsulation"
+      },
+      "tcId": 85
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_86",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ca9e6570835d0a9adb227e684a7b41a94914a036c9cb76b22427554a82c77c77",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 86
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_87",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a27f98b35fe33ba9534ce2a34618dbd21f0465e74e0dd8f874aa63fcbeebc69e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 87
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_88",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8a4240ab38911ec656a7db0fc6e03ce58fa8319c0c8c590f1d0e1d41858a617c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 88
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_89",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e1a9a01b95b02e53a2bb2f7e41965b65dd88f51c387d85b93d0226698870cacc",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 89
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_90",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "848404d2831969c2637a60cd34ffa5989946f94043ae064fe5401a87916416ca",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 90
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_91",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8e7d3e5185864a2a2fe2eb07ef5ee5702ed0f0ed62b6c7e5e1445f4b6455e7ca",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 91
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_92",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1c75a748bc622f63734a7ff0b54dd18fbc643040cf0e0dd50d112ba267ddd1bd",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 92
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_93",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "74854b70302e6c9db4cef094c3da6d314dd4146fe9f5312368017208b17d33d8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 93
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_94",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "77d3024776059c03138092c32e124f94b9a086843ab3e2d7a6a63b67b20afea3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 94
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_5/TcID_95",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "23510749fe0dd5e7e0519acf0d96758fb420d8d7780624a9fb161a1a954f2b42",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 5,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-768",
+        "function": "decapsulation"
+      },
+      "tcId": 95
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_100",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "af5a8c6962eda13a10b754cb85c11920bc31ee2cbb25889fe068cf6e786603e8",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 100
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_101",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1ae68c1c3d6ecdb6240c8f08f1c6b7e2c6a21ef07c4972b0fe0600fe1778b46c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 101
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_102",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fdde755e931e9466361ca183fd17d705404003ea44e4bb76b10ef8a67e9ebae7",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 102
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_103",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0338bb39291805e32b9ba5e0281d3a8ff3f9ba5dc33a95abb6501b29c097f1ef",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 103
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_104",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "21b613b39542e8ce0c1a4756effae158c4ec9b1f8611a840eacb3f57b830996f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 104
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_105",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "63934cb92f1f0795cf9c32da1ad7fa2832e14f6d4d78ce3de6bfe7cf082a4fd5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 105
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_96",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dbef5175190c4fda8597078eedb43c0d5ad596b1ffc5922bc42312ef8aeb3fe5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 96
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_97",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "95c4321cba820dabeb73b2ec6fac7b65b4a757c1fb91be036276b2b6fdb89085",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 97
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_98",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f1f48225995f47dd9759e59eb4da20daaf9ee08047fbde468ad463a48f882d70",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 98
+    },
+    {
+      "id": "openjdk__jdk-21478::encapDecap/TgID_6/TcID_99",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c58e4f18bbedc4abc69f83cd8e5d67ad6f2b3973485d7cb16185c31cc63ee9e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "encapDecap",
+      "operation": "decapsulation",
+      "case_parameters": {},
+      "group": {
+        "tgId": 6,
+        "testType": "VAL",
+        "parameterSet": "ML-KEM-1024",
+        "function": "decapsulation"
+      },
+      "tcId": 99
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_1",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ff9689debe6ef9bb7e0090f17963618adc45c9b3ab1ee3c8efa7c38b6d35e57a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 1
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_10",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "04255491e7f20ae8f61fe5eef5023342da3f589e7dfe00bf1a6f1d962f67d73f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 10
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_11",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a49d67fc299535c581857eb585b5fb3d6501b51a4aa97b1429be7fa759731b2c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 11
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_12",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6455ee838ea25431a02396e4e0c23307966b56e22f14d8e69b8c3889578b21e3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 12
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_13",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d9d0e7b1fb7525ebf526029bc60f68f02bc5d84679be6e51f470f0a31c5d5081",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 13
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_14",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ea110937556c9146712f94538305c9df60706838187e37fe146f652d12ff9c9f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 14
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_15",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7cd3099072844ee22e0a59d2c5c6b3790d47e7c6e4deea0f5c7000d731fe5d28",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 15
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_16",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "815d2276bdb5ffb5fb44cc3f6f67e6524c13dae9b99e19bc02bcf77095e50102",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 16
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_17",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bdd617de825aa8ee129c42bd56f6255564d22ff1ed8f1db6501ee8383a191b33",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 17
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_18",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7f16236b8355abb386675fe5a94f45de6e6d915ae720d64fdbf1c0909f2f5ac2",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 18
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_19",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e80797786456bbcd539f495beb888804d24035fef5ef4ae03de27739057fa635",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 19
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_2",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e1f0b081307d3df9807d902a9b60cf203657a0464d2d5601296b55c3b48f3df0",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 2
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_20",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "59b176e34baf2bdc424ac851a89c94af09dbc526866334792a893cc4d5bd3be4",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 20
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_21",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "77d3fbdb409e2ff49cdf83429742eca8d4892b518e6bcb6190c288e25003551b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 21
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_22",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "00a3f87e8edc92b3c45167b0345d2627659eed5d683f8b5521e8589641100d6a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 22
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_23",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cbd1e0dad8c1741588ce00c5e6a71c5208f69e20c47776b06aa357dc4089d9f5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 23
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_24",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "07596e44f1b4be0c27e9e288e3545a5d22d6cc6ed1f2fc5b443105fde48e6bb3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 24
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_25",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c3c412562486134a395e0c578f946a87321fa93b820360a1d95bb1034e3e199e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 25
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_3",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d75f8f29ac104934f0360712c92a1b6bfd55d5e633792018e26edac0173013ce",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 3
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_4",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3064435079268bc95602a444a1a835f714eec573454da3769d1bf9e5cac0a1f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 4
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_5",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ee1e081baf0f9f0e94925764b53cca82d328285ab89630073a5e77445ba7864a",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 5
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_6",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9685d401930cd5188002b056e3041b4fafc8f0d6f34452128f4ee41751fe3687",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 6
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_7",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9e1ee8d6f139926b4c05eb7bcffdc76da2f0d540dcda07b2131497c19b798d76",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 7
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_8",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "17ea4fa86d0e004d4a462551d8a5b5e570a17267b4d2e526bbd94cdd74560d68",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 8
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_1/TcID_9",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "739601b21675f55ce4feee72ce0f8b01eba126b9f143c3603c87104e23a1f56b",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-512"
+      },
+      "tcId": 9
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_26",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "46362af738f65ec1c593ceaedd9a362c266c8755e60deccefe0e72a44a950750",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 26
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_27",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "22215b118ea2d585cdfe8f49aa8b32ce25afaf2f3a495f817d4cded724cc5137",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 27
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_28",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4148de2db028925c24ac134a16de1db587ccca0d5d0ac0fa18332bf67278b2bc",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 28
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_29",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9fa265f96c8df08cfbf7b6f0937c24c08884645f916387de5cf18ade99014261",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 29
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_30",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5d94968877e1a25f4b46032c1767642d3f955ea5f827156f9db2b4e12ac06eaa",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 30
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_31",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5bc05c962e584a6cae1d0f779be58733a76679b70fb2addcd2ab72adfeffcda7",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 31
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_32",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8b58e8c0d6de3bbd17c00030ec22429ee1f44495e43e74927da54419071ad4f3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 32
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_33",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a73faa29f6d65e94f1d31f8a37695d90dff8a7d85715b660ec30ae2e46755e6",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 33
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_34",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1c548f2d1f76d2a6bc436efd2e184501ee32e9b2bed5ed983973a0d848d28147",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 34
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_35",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c1b347903a6062aa50085f73b271539053912f0e72c0171f32996a09bbafc0fa",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 35
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_36",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ce6172cb79f26fd359fcc921766daefff5d602fa2770aa5456784ece181f63ba",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 36
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_37",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0dfc9682533bc8e11db21fdcb8809d3893a32fe44c7569359b49292bfe19d7da",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 37
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_38",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3c66ffe8a42c0e7f7592e822be745cd6c20c7cba72b3225cbc615a4c2e6bfbd0",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 38
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_39",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b9a47acfd7e6947ddc28f85318d9c59dfff0b0c9a625242f8c72f81eff9d70c4",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 39
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_40",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1b93a36b34de31110df6e82ac532092a13d8525613fd679c065d77337d0b9e41",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 40
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_41",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "745a413a8a7bac4af61ad8e8536466de92500309e6bb637b1e903445cb33fe1c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 41
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_42",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7db840d0e397210cf2c3481818081e8135577ad0d523d64398e69825a4e7ad0f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 42
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_43",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b87a425561bda9068bb8e9ae7cca87ab6b182e1209288ed1fd998398bcdd0798",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 43
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_44",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "74cbdb1744d162ef85337767e3ad992d2471e377a327cb69049f6430c93c480e",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 44
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_45",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "82e5857f5b10742c5270df35d4d7b23f9afea1617b3798a3b9bd0b18cb78e736",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 45
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_46",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4b942038f3071a5cf8c6869d8a7c757326dda1071fcc0193c88bafbb35189c07",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 46
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_47",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b82d717eaa93e8f9803b8b786cc0616d7fdd47ceff77e33931f6c73e62b4f304",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 47
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_48",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0789cae01affa8cb75046760f9dbf510a0b6bc2207e166545bb42cd94a2d8bf1",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 48
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_49",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "184506f3769b2d3d698e3a9bd7b3d4407d34ed7ddbad4a8da44b743c7ac82b7c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 49
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_2/TcID_50",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2ee7d0d82f28b859809c386e4a8e022585cfb3a0c11c753efbe4a052e7ba7e98",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-768"
+      },
+      "tcId": 50
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_51",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c2db1c64e0f13896ad944e7019135a7965db610992da460c9ce363e91eeef3f3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 51
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_52",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6e5d1b94b93db41c428f16016529ef38788466931970dbf0a007cf09bbfad7c5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 52
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_53",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0079c80e365e603598ed3801e33f6965482d15175b9f7d620897dee7c853596d",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 53
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_54",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b8c90212628a166a8249e816376adb77b05f37a667b26be0e51c066cd26aa5d1",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 54
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_55",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bb5e1ba00cef2617772a63c1d86a099b13aea696315183e86c2bc2d9d52c016c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 55
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_56",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9340d3e9b4366ebbec1e7195a2b070373e1d88606525a1c767df9b7bbcb9c2fe",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 56
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_57",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "829198069a7ce7cc5ee40886a25d75776a11f22c7707055f7ccc49dd49fcc02f",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 57
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_58",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e86b228b0b5ba23c024fa1d3bdfac4865ef1ba0aee506168125fd381065dabae",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 58
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_59",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "76f6d3394a52fb530e134e5842a9164e6ac444e9de7e1c86279ce7e234cc43f3",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 59
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_60",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "33d778b15d24a8b8e44ecd72cfeaf3a340df0f850ef5d69b61c6ac74e1e75007",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 60
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_61",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5b322252ffe5a9bbcd5dfa725dfb1ae4498e1e1620338f12c573740767c916d6",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 61
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_62",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "37876809254b468d77e9a31dc23b5997791f2ffebb8d39e5a2e791f21cba6064",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 62
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_63",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fb09e2b211626d2dec1f2bf7d6157129314046d23a9863b9d2de19a0dffe6a62",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 63
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_64",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "997a46c16a1cd9ab69bfc2f35a8719e5536eda21cac1ffb01d7a4a72d179325d",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 64
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_65",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9367fa2498072e7ae2918de3fe6904e886b0164d1d98dd34fa63b1f634ddc410",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 65
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_66",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "02910ed12cd1b83d210681dfbc8d713a0592af12c72aa04662ae8fddaeb0b2b2",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 66
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_67",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2cba0f45e73d9ac7e563530085cd6240b8c802168c761f834477aefdb9fab741",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 67
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_68",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "229e938826b50cf0a12dae81153bd80728ac856b35c48f90296d351fc98fc683",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 68
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_69",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8616eb270b446de2dccdfed6fa5e2144b023891d3b3f63194c45710bbb3ffa1c",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 69
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_70",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2dfe4a1c4c2a13ae95423ee93d9b1269e49230725bee77a91a535a6029c08978",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 70
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_71",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "86496b6ad02d575c6d424831596145001033653e3f0ac7f22e8bd3657f92e960",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 71
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_72",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "12481e920c725d20c70ab1d236d077ff98ef1959fbcfffc08f05652334b8f4aa",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 72
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_73",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4d6da2d5c681f7025d37f691819228a4a2503a05e094e2ea90ac8b35b47a039d",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 73
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_74",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "252ed423d86e0deb4096c4694ec37fe5bb89540b3f02e2ed997cd3bb0bc1d4a5",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 74
+    },
+    {
+      "id": "openjdk__jdk-21478::keyGen/TgID_3/TcID_75",
+      "parent_id": "test/jdk/sun/security/provider/acvp/Launcher.java",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9835274c5bc8326840bb2557b17042e43af90581ef3a389f1a7589d44c3717e2",
+      "fixture": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "algorithm": "ML-KEM",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "case_parameters": {},
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-KEM-1024"
+      },
+      "tcId": 75
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+=== ["git", "rev-parse", "HEAD"] ===
+9265f5c2b6c04cd17da6b6769c605d7da83d34f2
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+76db47d736cd7db4e7c2ea47a0f79dc1e19a0ccc1bc36192dcc90078572e5469  /tmp/test.patch
+8ca21d792f8231190b47d6cf5d1fe660bfd4e877071e21b5828e572c94bb9413  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/fix.patch"] ===
+
+=== ["sha256sum", "ml-dsa/tests/key-gen.rs"] ===
+615808c1e6c9005453396838fe4f7f2778bd0f6fef9fb82d6468d3e727491684  ml-dsa/tests/key-gen.rs
+
+=== ["sha256sum", "ml-dsa/tests/key-gen.json"] ===
+2313cda283d8e7ebd196c04a211c30fd9c471f99ae7e1af844e75683071a4043  ml-dsa/tests/key-gen.json
+
+=== ["sha256sum", "ml-dsa/tests/sig-gen.rs"] ===
+956656698eaaec27e39f665384f47fbf7eeb02c3b8a579ea21800a32ef4221bf  ml-dsa/tests/sig-gen.rs
+
+=== ["sha256sum", "ml-dsa/tests/sig-gen.json"] ===
+f4004278e7dcf0ddaaad3dcef06dd2445ec8b488e546cc376e1b9bcdfd9802de  ml-dsa/tests/sig-gen.json
+
+=== ["sha256sum", "ml-dsa/tests/sig-ver.rs"] ===
+01ec1c3acfa8d91af19d863f6039869b9db60fa3be9aa5cb87408fd6b040d467  ml-dsa/tests/sig-ver.rs
+
+=== ["sha256sum", "ml-dsa/tests/sig-ver.json"] ===
+033a8b8a5f45d7a9b158b493efa5502a1fa697b00ee66037e11d84d5a30ab93a  ml-dsa/tests/sig-ver.json
+
+=== ["git", "apply", "--check", "/tmp/pqc-reporting.patch"] ===
+
+=== ["git", "apply", "/tmp/pqc-reporting.patch"] ===
+
+=== ["cargo", "fetch"] ===
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded hybrid-array v0.2.3
+  Downloaded wasi v0.11.0+wasi-snapshot-preview1
+  Downloaded wasm-bindgen-macro v0.2.92
+  Downloaded keccak v0.1.5
+  Downloaded winapi-util v0.1.6
+  Downloaded block-buffer v0.10.4
+  Downloaded crypto-common v0.1.6
+  Downloaded version_check v0.9.5
+  Downloaded serde v1.0.215
+  Downloaded windows-targets v0.52.4
+  Downloaded hermit-abi v0.3.9
+  Downloaded num-iter v0.1.45
+  Downloaded generic-array v0.14.7
+  Downloaded num-integer v0.1.46
+  Downloaded bitflags v1.3.2
+  Downloaded crunchy v0.2.2
+  Downloaded redox_syscall v0.4.1
+  Downloaded serde_json v1.0.132
+  Downloaded num-bigint v0.4.6
+  Downloaded wasm-bindgen-backend v0.2.92
+  Downloaded wasm-bindgen-shared v0.2.92
+  Downloaded serdect v0.3.0-rc.0
+  Downloaded bumpalo v3.15.4
+  Downloaded serde_bytes v0.11.14
+  Downloaded digest v0.10.7
+  Downloaded wasm-bindgen-macro-support v0.2.92
+  Downloaded serde_derive v1.0.215
+  Downloaded js-sys v0.3.69
+  Downloaded syn v2.0.87
+  Downloaded wasm-bindgen v0.2.92
+  Downloaded windows_x86_64_gnullvm v0.52.4
+  Downloaded windows_aarch64_gnullvm v0.52.4
+  Downloaded web-sys v0.3.69
+  Downloaded windows_x86_64_msvc v0.52.4
+  Downloaded windows_x86_64_gnu v0.52.4
+  Downloaded windows_aarch64_msvc v0.52.4
+  Downloaded windows_i686_gnu v0.52.4
+  Downloaded sha3 v0.10.8
+  Downloaded windows_i686_msvc v0.52.4
+  Downloaded winapi v0.3.9
+  Downloaded windows-sys v0.52.0
+  Downloaded winapi-x86_64-pc-windows-gnu v0.4.0
+  Downloaded winapi-i686-pc-windows-gnu v0.4.0
+
+=== ["sha256sum", "Cargo.lock"] ===
+a2212d660c89f4be4f2232ead5484d20d96c90f0519f2b0226119e36e9a30750  Cargo.lock
+
+=== ["bash", "-c", "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast --no-run"] ===
+   Compiling proc-macro2 v1.0.86
+   Compiling version_check v0.9.5
+   Compiling serde v1.0.215
+   Compiling num-traits v0.2.19
+   Compiling serde_json v1.0.132
+   Compiling regex-syntax v0.8.3
+   Compiling keccak v0.1.5
+   Compiling rand_chacha v0.3.1
+   Compiling generic-array v0.14.7
+   Compiling signature v2.3.0-pre.4
+   Compiling hybrid-array v0.2.3
+   Compiling rand v0.8.5
+   Compiling quote v1.0.36
+   Compiling syn v2.0.87
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.6
+   Compiling digest v0.10.7
+   Compiling plotters v0.3.5
+   Compiling sha3 v0.10.8
+   Compiling regex-automata v0.4.6
+   Compiling ml-dsa v0.1.0-pre (/repo/ml-dsa)
+   Compiling serde_derive v1.0.215
+   Compiling regex v1.10.4
+   Compiling ciborium v0.2.2
+   Compiling hex v0.4.3
+   Compiling tinytemplate v1.2.1
+   Compiling criterion v0.5.1
+    Finished `test` profile [optimized + debuginfo] target(s) in 23.43s
+  Executable tests/key-gen.rs (target/debug/deps/key_gen-fb01bbc913811663)
+  Executable tests/sig-gen.rs (target/debug/deps/sig_gen-d790bdb0062d6b99)
+  Executable tests/sig-ver.rs (target/debug/deps/sig_ver-c1ca95992534c4c7)
+
+=== ["sh", "-c", ": > /tmp/pqc-individual.events"] ===
+
+=== ["bash", "-c", "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1"] ===
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.22s
+     Running tests/key-gen.rs (target/debug/deps/key_gen-fb01bbc913811663)
+
+running 1 test
+test acvp_key_gen ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/sig-gen.rs (target/debug/deps/sig_gen-d790bdb0062d6b99)
+
+running 1 test
+test acvp_sig_gen ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/sig-ver.rs (target/debug/deps/sig_ver-c1ca95992534c4c7)
+
+running 1 test
+test acvp_sig_ver ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+PQC_CASE_EVENT {"event": "run_start", "catalog_sha256": "2e1df64cf41c88aa6d892a98a4995b7432f277bff2c98f894a2b040749f1b6a8"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_1","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_1","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_2","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_2","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_3","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_3","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_4","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_4","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_5","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_5","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_6","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_6","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_7","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_7","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_8","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_8","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_9","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_9","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_10","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_10","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_11","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_11","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_12","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_12","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_13","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_13","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_14","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_14","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_15","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_15","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_16","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_16","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_17","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_17","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_18","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_18","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_19","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_19","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_20","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_20","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_21","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_21","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_22","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_22","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_23","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_23","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_24","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_24","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_25","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_1/TcID_25","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_26","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_26","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_27","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_27","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_28","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_28","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_29","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_29","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_30","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_30","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_31","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_31","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_32","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_32","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_33","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_33","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_34","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_34","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_35","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_35","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_36","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_36","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_37","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_37","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_38","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_38","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_39","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_39","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_40","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_40","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_41","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_41","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_42","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_42","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_43","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_43","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_44","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_44","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_45","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_45","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_46","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_46","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_47","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_47","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_48","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_48","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_49","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_49","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_50","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_2/TcID_50","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_51","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_51","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_52","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_52","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_53","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_53","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_54","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_54","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_55","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_55","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_56","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_56","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_57","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_57","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_58","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_58","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_59","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_59","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_60","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_60","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_61","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_61","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_62","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_62","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_63","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_63","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_64","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_64","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_65","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_65","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_66","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_66","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_67","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_67","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_68","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_68","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_69","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_69","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_70","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_70","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_71","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_71","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_72","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_72","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_73","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_73","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_74","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_74","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_75","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::keyGen/TgID_3/TcID_75","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_1","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_1","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_2","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_2","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_3","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_3","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_4","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_4","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_5","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_5","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_6","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_6","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_7","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_7","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_8","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_8","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_9","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_9","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_10","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_1/TcID_10","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_11","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_11","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_12","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_12","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_13","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_13","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_14","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_14","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_15","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_15","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_16","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_16","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_17","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_17","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_18","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_18","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_19","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_19","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_20","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_2/TcID_20","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_21","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_21","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_22","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_22","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_23","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_23","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_24","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_24","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_25","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_25","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_26","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_26","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_27","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_27","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_28","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_28","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_29","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_29","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_30","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_3/TcID_30","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_31","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_31","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_32","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_32","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_33","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_33","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_34","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_34","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_35","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_35","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_36","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_36","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_37","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_37","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_38","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_38","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_39","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_39","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_40","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_4/TcID_40","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_41","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_41","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_42","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_42","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_43","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_43","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_44","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_44","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_45","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_45","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_46","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_46","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_47","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_47","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_48","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_48","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_49","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_49","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_50","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_5/TcID_50","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_51","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_51","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_52","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_52","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_53","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_53","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_54","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_54","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_55","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_55","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_56","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_56","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_57","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_57","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_58","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_58","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_59","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_59","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_60","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigGen/TgID_6/TcID_60","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_1","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_1","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_2","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_2","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_3","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_3","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_4","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_4","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_5","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_5","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_6","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_6","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_7","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_7","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_8","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_8","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_9","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_9","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_10","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_10","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_11","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_11","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_12","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_12","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_13","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_13","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_14","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_14","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_15","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_1/TcID_15","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_16","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_16","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_17","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_17","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_18","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_18","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_19","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_19","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_20","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_20","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_21","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_21","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_22","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_22","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_23","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_23","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_24","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_24","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_25","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_25","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_26","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_26","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_27","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_27","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_28","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_28","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_29","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_29","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_30","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_2/TcID_30","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_31","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_31","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_32","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_32","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_33","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_33","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_34","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_34","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_35","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_35","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_36","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_36","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_37","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_37","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_38","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_38","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_39","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_39","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_40","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_40","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_41","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_41","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_42","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_42","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_43","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_43","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_44","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_44","status":"PASSED"}
+PQC_CASE_EVENT {"event":"case_start","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_45","status":""}
+PQC_CASE_EVENT {"event":"case_result","id":"RustCrypto__signatures-877::sigVer/TgID_3/TcID_45","status":"PASSED"}
+PQC_CASE_EVENT {"event":"run_end"}

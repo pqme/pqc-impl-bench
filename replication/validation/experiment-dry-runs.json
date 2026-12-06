@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "main": 90,
+  "statement_only": 15,
+  "total_planned": 105,
+  "executed_model_attempts": 0,
+  "paid_api_calls": 0,
+  "scope": "Reported experiments: paper-main and paper-statement; specification search retained."
+}

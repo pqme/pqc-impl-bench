@@ -1,0 +1,13 @@
+{
+  "scope": "Included source files; known author identifiers and recognized credential formats. Upstream attribution preserved.",
+  "source_files_scanned": 989,
+  "known_identity_matches": [],
+  "credential_matches": [],
+  "lfs_pointers": [],
+  "paid_model_api_calls": 0,
+  "review_url": "https://anonymous.4open.science/r/pqc_impl_bench/README.md",
+  "remote_verified": false,
+  "remote_http_status": 403,
+  "publication_performed": false,
+  "status": "passed"
+}

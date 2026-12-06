@@ -1,0 +1,71 @@
+{
+  "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:50:47+00:00",
+  "focused": {
+    "command": "cargo test --test mod 'kem::mlkem::nist_' -- --test-threads=1",
+    "phase_exit_codes": {
+      "r1_base": 0,
+      "r2_test_patch": 101,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+          "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 2,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "orion-rs__orion-431",
+      "number": 431,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 2,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 2 \u2014 the target was unavailable or execution stopped before the test ran). The 2 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "orion-rs/orion",
+      "scraper_FAIL_TO_PASS": [
+        "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+        "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/orion-rs__orion-431/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-527b66886fbb38fd-aaai-20261110",
+  "image": {
+    "created": "2026-07-28T10:05:27.409072722-05:00",
+    "id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:8e4a38cbc0d8d6e4ca7beed516e352ba9e6ea719d5f79826a039361532fb4402"
+    ],
+    "size": 1755970666
+  },
+  "instance_id": "orion-rs__orion-431",
+  "local_image": "pqc-bench/orion-rs__orion-431:v0",
+  "recipe_digest": "sha256:527b66886fbb38fd",
+  "started_at": "2026-11-11T00:50:24+00:00",
+  "status": "complete",
+  "targets_match": true
+}

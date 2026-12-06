@@ -1,0 +1,73 @@
+{
+  "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:53:22+00:00",
+  "focused": {
+    "command": "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1",
+    "phase_exit_codes": {
+      "r1_base": 101,
+      "r2_test_patch": 101,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "acvp_key_gen",
+          "acvp_sig_gen",
+          "acvp_sig_ver"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 3,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "RustCrypto__signatures-877",
+      "number": 877,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 3,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "RustCrypto/signatures",
+      "scraper_FAIL_TO_PASS": [
+        "acvp_key_gen",
+        "acvp_sig_gen",
+        "acvp_sig_ver"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/RustCrypto__signatures-877/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-dcc706bd97719847-aaai-20261110",
+  "image": {
+    "created": "2026-07-23T12:10:45.95420841-05:00",
+    "id": "sha256:b05787b33ce1317449fa6747992c5da688c3d1dc6fd5ac0631aa2f6d4c676a3d",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:dc8a3b4a51d12f44f90833306a714c9b7baa36e1b4ad4de1bfe4fd850b7f9863"
+    ],
+    "size": 2228692294
+  },
+  "instance_id": "RustCrypto__signatures-877",
+  "local_image": "pqc-bench/rustcrypto__signatures-877:v0",
+  "recipe_digest": "sha256:dcc706bd97719847",
+  "started_at": "2026-11-11T00:52:56+00:00",
+  "status": "complete",
+  "targets_match": true
+}

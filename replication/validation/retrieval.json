@@ -1,0 +1,41 @@
+{
+  "snapshot_sha256": "1af770564462d57b0408457095a5ad7d91b4e65c0531c16c31c72e3ea29dd270",
+  "historical_weights_note": "Revisions recovered from local cached main refs; original run metadata did not record revisions. This validates the release configuration, not retrospective proof of the original indexing weights.",
+  "indexed_text_matches_locked_pdfs": true,
+  "absolute_payload_paths": 0,
+  "info": {
+    "model": "vidore/colqwen2-v1.0",
+    "model_revision": "2b6ac8fb37f46a49e4841e599583d00ae8a20117",
+    "base_model": "vidore/colqwen2-base",
+    "base_model_revision": "9fe8a713422a7cb4ef79ca77a09b381ee2243101",
+    "dtype": "bfloat16",
+    "collection": "pqc_specs",
+    "pages_indexed": 182,
+    "documents": {
+      "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+      "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+      "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+    }
+  },
+  "query": [
+    {
+      "doc": "FIPS-203-ML-KEM-final",
+      "page": 46,
+      "score": 23.79539,
+      "image_sha256": "8fbaea700e347eb9b1911e35c6af7f17e8f6482cd798c63db7371751a331ddda"
+    },
+    {
+      "doc": "FIPS-203-ML-KEM-final",
+      "page": 3,
+      "score": 23.692652,
+      "image_sha256": "8a7df321df083fc3123aa9fdaef94b684c43933f647f415f9bad88b755594785"
+    },
+    {
+      "doc": "FIPS-203-ML-KEM-final",
+      "page": 47,
+      "score": 23.62166,
+      "image_sha256": "7af3274a51a8cb90ff5e4322282ba94139a3db1d529d15f76933c239c8d82472"
+    }
+  ],
+  "status": "passed"
+}

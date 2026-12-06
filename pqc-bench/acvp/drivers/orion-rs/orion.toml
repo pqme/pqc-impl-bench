@@ -1,0 +1,96 @@
+# ACVP drivers for orion-rs/orion.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-KEM-keyGen-FIPS203"]
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-431"
+interface_note = "Registered as unsupported; the instance's contract is the enforced issue Interface."
+unsupported_reason = "Expanded dk output is unavailable through orion's public API: DecapsulationKey exposes no bytes. Evidence in findings/coverage.json"
+
+[vector_sets."ML-KEM-encapDecap-FIPS203"]
+source = "orion-rs/orion/ml_kem_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh encapdecap {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-431"
+interface_note = "Uses the mlkemN import, encapsulation, decapsulation and key-check APIs declared in the enforced issue Interface."
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1"]
+source = "orion-rs/orion/ml_kem_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh encapdecap {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-431"
+interface_note = "Uses the mlkemN import, encapsulation, decapsulation and key-check APIs declared in the enforced issue Interface."
+
+# ML-DSA (FIPS 204), added by #654. orion's surface is unusually wide: the
+# external interface with a context string, the pre-hash variants, and sign /
+# verify over a precomputed mu. Only the internal interface taking message
+# bytes is absent.
+[vector_sets."ML-DSA-keyGen-FIPS204"]
+source = "orion-rs/orion/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-654"
+interface_note = "Uses the mldsaN KeyPair/Seed constructor and the key accessors declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigGen-FIPS204"]
+source = "orion-rs/orion/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-654"
+interface_note = "Uses sign_with_rnd and sign_external_mu_with_rnd, both declared in the enforced issue Interface."
+scope_note = "Grades external pure and precomputed-mu signing. Internal message-input has no public entry; pre-hash needs an adapter and per-case scoping. Evidence in findings/coverage.json"
+
+# "<missing>" matches a group that does not carry the attribute at all, which is
+# what lets one filter keep two differently shaped group types: external groups
+# carry preHash and no externalMu, internal groups the reverse.
+[vector_sets."ML-DSA-sigGen-FIPS204".group_filter]
+preHash = ["pure", "<missing>"]
+externalMu = [true, "<missing>"]
+
+[vector_sets."ML-DSA-sigVer-FIPS204"]
+source = "orion-rs/orion/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-654"
+interface_note = "Uses verify and verify_external_mu, both declared in the enforced issue Interface."
+scope_note = "Grades external pure and precomputed-mu verification. Internal message-input has no public entry; pre-hash needs an adapter and per-case scoping. Evidence in findings/coverage.json"
+
+[vector_sets."ML-DSA-sigVer-FIPS204".group_filter]
+preHash = ["pure", "<missing>"]
+externalMu = [true, "<missing>"]
+
+# TR1 seed keys are expanded by the full-scope candidate adapter.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1"]
+source = "orion-rs/orion/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "orion-rs__orion-654"
+interface_note = "Uses sign_with_rnd and sign_external_mu_with_rnd, both declared in the enforced issue Interface."
+scope_note = "Same scope as ML-DSA-sigGen-FIPS204, restricted to expanded keys. Seed-format cases need the full-scope candidate adapter; see TR1.md."
+
+# "<missing>" matches a group that does not carry the attribute at all, which is
+# what lets one filter keep two differently shaped group types: external groups
+# carry preHash and no externalMu, internal groups the reverse.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1".group_filter]
+keyFormat = ["expanded"]
+preHash = ["pure", "<missing>"]
+externalMu = [true, "<missing>"]

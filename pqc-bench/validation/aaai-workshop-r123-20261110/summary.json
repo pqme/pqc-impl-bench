@@ -1,0 +1,1204 @@
+[
+  {
+    "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:38:51+00:00",
+    "focused": {
+      "command": "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [
+            "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+            "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+            "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+          ],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 3,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 0,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "cloudflare__circl-470",
+        "number": 470,
+        "r1_count": 0,
+        "r2_count": 3,
+        "r3_count": 3,
+        "remark": "",
+        "repo": "cloudflare/circl",
+        "scraper_FAIL_TO_PASS": [
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/cloudflare__circl-470/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-470-d26845f0a83c-8263a62561322afb-aaai-20261110",
+    "image": {
+      "created": "2026-07-21T12:45:30.531625574-05:00",
+      "id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8e03260b4e579ff2a282cb427d9028c857259f9523da4be29cc6a079cc8abb55"
+      ],
+      "size": 1010836402
+    },
+    "instance_id": "cloudflare__circl-470",
+    "local_image": "pqc-bench/cloudflare__circl-470:v0",
+    "recipe_digest": "sha256:8263a62561322afb",
+    "started_at": "2026-11-11T00:38:35+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:39:13+00:00",
+    "focused": {
+      "command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run TestACVP ./sign/mldsa/...",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+            "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 9,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "cloudflare__circl-480",
+        "number": 480,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 9,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 9 \u2014 the target was unavailable or execution stopped before the test ran). The 9 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "cloudflare/circl",
+        "scraper_FAIL_TO_PASS": [
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/cloudflare__circl-480/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-480-2ba992f251cc-a43f785d7f25f1ac-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:29:04.147566035-05:00",
+      "id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:649cb279f3eed167ad7bf4763376d27eafedcef933ea076e4cba682d44c325fd"
+      ],
+      "size": 1012283290
+    },
+    "instance_id": "cloudflare__circl-480",
+    "local_image": "pqc-bench/cloudflare__circl-480:v0",
+    "recipe_digest": "sha256:a43f785d7f25f1ac",
+    "started_at": "2026-11-11T00:38:53+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:39:33+00:00",
+    "focused": {
+      "command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_21",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_22",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_23",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_24",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_25",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_26",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_27",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_28",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_29",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_30",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_20",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_21",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_22",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_23",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_24",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_25",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_26",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_29",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_30",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_31",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_32",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_33",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_34",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_35",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_36",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_37",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_38",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_39",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_40",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_41",
+            "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_42"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 38,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "cloudflare__circl-512",
+        "number": 512,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 38,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 38 \u2014 the target was unavailable or execution stopped before the test ran). The 38 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "cloudflare/circl",
+        "scraper_FAIL_TO_PASS": [
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_21",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_22",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_23",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_24",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_25",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_26",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_27",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_28",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_29",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_30",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_20",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_21",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_22",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_23",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_24",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_25",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_26",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_29",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_30",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_31",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_32",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_33",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_34",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_35",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_36",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_37",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_38",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_39",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_40",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_41",
+          "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_42"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/cloudflare__circl-512/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-512-0a61b66c046b-b6a1da668bf9d158-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:25:47.576764557-05:00",
+      "id": "sha256:d4e3f4a72dfceb76a0e8dd36a040e01a3e2ad15de752d6c1f79c71951175779a",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8f6fcd4393e057f168f4de56ffed7f9ad80b7f4cba3a3f94542c158139fb8556"
+      ],
+      "size": 1060480448
+    },
+    "instance_id": "cloudflare__circl-512",
+    "local_image": "pqc-bench/cloudflare__circl-512:v0",
+    "recipe_digest": "sha256:b6a1da668bf9d158",
+    "started_at": "2026-11-11T00:39:14+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:42:08+00:00",
+    "focused": {
+      "command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]'",
+      "phase_exit_codes": {
+        "r1_base": 4,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+            "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 12,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "open-quantum-safe__liboqs-1919",
+        "number": 1919,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 12,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 12 \u2014 the target was unavailable or execution stopped before the test ran). The 12 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "open-quantum-safe/liboqs",
+        "scraper_FAIL_TO_PASS": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/open-quantum-safe__liboqs-1919/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-1919-25206cdcb89f-6ef97661aa10ae20-aaai-20261110",
+    "image": {
+      "created": "2026-10-26T14:09:43.368492947-05:00",
+      "id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+      "repo_digests": [],
+      "size": 820513710
+    },
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+    "recipe_digest": "sha256:6ef97661aa10ae20",
+    "started_at": "2026-11-11T00:39:36+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:43:25+00:00",
+    "focused": {
+      "command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa_pure_sha2_128s;SIG_slh_dsa_pure_sha2_128f;SIG_slh_dsa_pure_sha2_192s;SIG_slh_dsa_pure_sha2_192f;SIG_slh_dsa_pure_sha2_256s;SIG_slh_dsa_pure_sha2_256f;SIG_slh_dsa_pure_shake_128s;SIG_slh_dsa_pure_shake_128f;SIG_slh_dsa_pure_shake_192s;SIG_slh_dsa_pure_shake_192f;SIG_slh_dsa_pure_shake_256s;SIG_slh_dsa_pure_shake_256f' >/dev/null 2>&1 &&\nninja -C build test_sig >/dev/null 2>&1 &&\nfor m in SLH_DSA_PURE_SHA2_128S SLH_DSA_PURE_SHA2_128F SLH_DSA_PURE_SHA2_192S SLH_DSA_PURE_SHA2_192F SLH_DSA_PURE_SHA2_256S SLH_DSA_PURE_SHA2_256F SLH_DSA_PURE_SHAKE_128S SLH_DSA_PURE_SHAKE_128F SLH_DSA_PURE_SHAKE_192S SLH_DSA_PURE_SHAKE_192F SLH_DSA_PURE_SHAKE_256S SLH_DSA_PURE_SHAKE_256F; do\n  if ./build/tests/test_sig \"$m\" >/dev/null 2>&1; then echo \"PASSED test_sig::$m\"; else echo \"FAILED test_sig::$m\"; fi\ndone",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 0,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [
+            "test_sig::SLH_DSA_PURE_SHA2_128F",
+            "test_sig::SLH_DSA_PURE_SHA2_128S",
+            "test_sig::SLH_DSA_PURE_SHA2_192F",
+            "test_sig::SLH_DSA_PURE_SHA2_192S",
+            "test_sig::SLH_DSA_PURE_SHA2_256F",
+            "test_sig::SLH_DSA_PURE_SHA2_256S",
+            "test_sig::SLH_DSA_PURE_SHAKE_128F",
+            "test_sig::SLH_DSA_PURE_SHAKE_128S",
+            "test_sig::SLH_DSA_PURE_SHAKE_192F",
+            "test_sig::SLH_DSA_PURE_SHAKE_192S",
+            "test_sig::SLH_DSA_PURE_SHAKE_256F",
+            "test_sig::SLH_DSA_PURE_SHAKE_256S"
+          ],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 12,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 0,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "open-quantum-safe__liboqs-2175",
+        "number": 2175,
+        "r1_count": 12,
+        "r2_count": 12,
+        "r3_count": 12,
+        "remark": "",
+        "repo": "open-quantum-safe/liboqs",
+        "scraper_FAIL_TO_PASS": [
+          "test_sig::SLH_DSA_PURE_SHA2_128F",
+          "test_sig::SLH_DSA_PURE_SHA2_128S",
+          "test_sig::SLH_DSA_PURE_SHA2_192F",
+          "test_sig::SLH_DSA_PURE_SHA2_192S",
+          "test_sig::SLH_DSA_PURE_SHA2_256F",
+          "test_sig::SLH_DSA_PURE_SHA2_256S",
+          "test_sig::SLH_DSA_PURE_SHAKE_128F",
+          "test_sig::SLH_DSA_PURE_SHAKE_128S",
+          "test_sig::SLH_DSA_PURE_SHAKE_192F",
+          "test_sig::SLH_DSA_PURE_SHAKE_192S",
+          "test_sig::SLH_DSA_PURE_SHAKE_256F",
+          "test_sig::SLH_DSA_PURE_SHAKE_256S"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/open-quantum-safe__liboqs-2175/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-2175-01de36c1ec5e-96c39f99e96f5a18-aaai-20261110",
+    "image": {
+      "created": "2026-08-31T11:47:20.223042946-05:00",
+      "id": "sha256:55dc4ae77c48bed60e5e86fc26a1a2dbd6057031688cbc9ec1e452cdb9956641",
+      "repo_digests": [],
+      "size": 796120705
+    },
+    "instance_id": "open-quantum-safe__liboqs-2175",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-2175:v0",
+    "recipe_digest": "sha256:96c39f99e96f5a18",
+    "started_at": "2026-11-11T00:42:10+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:45:43+00:00",
+    "focused": {
+      "command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-KEM'",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 2,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [
+            "sun/security/provider/acvp/Launcher.java"
+          ],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 1,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 0,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "openjdk__jdk-13987b42",
+        "number": "13987b42",
+        "r1_count": 1,
+        "r2_count": 1,
+        "r3_count": 1,
+        "remark": "",
+        "repo": "openjdk/jdk",
+        "scraper_FAIL_TO_PASS": [
+          "sun/security/provider/acvp/Launcher.java"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/openjdk__jdk-13987b42/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:openjdk__jdk-13987b42-6d3becb486ab-c452cf3e3e855f73-aaai-20261110",
+    "image": {
+      "created": "2026-07-24T12:05:39.614018521-05:00",
+      "id": "sha256:0b14e7959c5acc62fe63f70a058b0802115f562a958925b5cf331129fde47403",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:3b2840e1c1f8c5e331941b04dfb39d1c6d960919797dd970d34cb75d4d370b19"
+      ],
+      "size": 4463625268
+    },
+    "instance_id": "openjdk__jdk-13987b42",
+    "local_image": "pqc-bench/openjdk__jdk-13987b42:v0",
+    "recipe_digest": "sha256:c452cf3e3e855f73",
+    "started_at": "2026-11-11T00:43:27+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:48:05+00:00",
+    "focused": {
+      "command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-DSA'",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 2,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [
+            "sun/security/provider/acvp/Launcher.java"
+          ],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 1,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 0,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "openjdk__jdk-21364",
+        "number": 21364,
+        "r1_count": 1,
+        "r2_count": 1,
+        "r3_count": 1,
+        "remark": "",
+        "repo": "openjdk/jdk",
+        "scraper_FAIL_TO_PASS": [
+          "sun/security/provider/acvp/Launcher.java"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/openjdk__jdk-21364/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7b3fb0b1d1fb6c65-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T15:21:19.658556279-05:00",
+      "id": "sha256:f62f15e98407db33237864d7456d1660c607fa4404b96575dc024bd3655a78ac",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8d20c431414863f49d767c4728b5e5b6bf213ce55f20467eba2dbf7ac3e8fd59"
+      ],
+      "size": 4468546648
+    },
+    "instance_id": "openjdk__jdk-21364",
+    "local_image": "pqc-bench/openjdk__jdk-21364:v0",
+    "recipe_digest": "sha256:7b3fb0b1d1fb6c65",
+    "started_at": "2026-11-11T00:45:46+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:50:21+00:00",
+    "focused": {
+      "command": "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem test_ml_dsa'",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 2,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "03-test_evp_extra_ml_kem.t",
+            "03-test_internal_ml_kem.t",
+            "30-test_ml_dsa.t"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 3,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "openssl__openssl-26715",
+        "number": 26715,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 3,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "openssl/openssl",
+        "scraper_FAIL_TO_PASS": [
+          "03-test_evp_extra_ml_kem.t",
+          "03-test_internal_ml_kem.t",
+          "30-test_ml_dsa.t"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/openssl__openssl-26715/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:openssl__openssl-26715-c8932aa94f86-8d0bda3749a014f6-aaai-20261110",
+    "image": {
+      "created": "2026-07-21T09:05:04.111523707-05:00",
+      "id": "sha256:96757c820002aab492e16b64cb05c98860f94e9069068e3dfdfb6a2e6bdf9ee9",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:b855e358059cdddddc466514da5412bc21bf13ef99dcfad855815cf1e1583575"
+      ],
+      "size": 2637252578
+    },
+    "instance_id": "openssl__openssl-26715",
+    "local_image": "pqc-bench/openssl__openssl-26715:v0",
+    "recipe_digest": "sha256:8d0bda3749a014f6",
+    "started_at": "2026-11-11T00:48:08+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:50:47+00:00",
+    "focused": {
+      "command": "cargo test --test mod 'kem::mlkem::nist_' -- --test-threads=1",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 101,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+            "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 2,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "orion-rs__orion-431",
+        "number": 431,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 2,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 2 \u2014 the target was unavailable or execution stopped before the test ran). The 2 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "orion-rs/orion",
+        "scraper_FAIL_TO_PASS": [
+          "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+          "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/orion-rs__orion-431/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-527b66886fbb38fd-aaai-20261110",
+    "image": {
+      "created": "2026-07-28T10:05:27.409072722-05:00",
+      "id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8e4a38cbc0d8d6e4ca7beed516e352ba9e6ea719d5f79826a039361532fb4402"
+      ],
+      "size": 1755970666
+    },
+    "instance_id": "orion-rs__orion-431",
+    "local_image": "pqc-bench/orion-rs__orion-431:v0",
+    "recipe_digest": "sha256:527b66886fbb38fd",
+    "started_at": "2026-11-11T00:50:24+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:51:18+00:00",
+    "focused": {
+      "command": "cargo test --test mod 'dsa::mldsa::nist_' -- --test-threads=1",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 101,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+            "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+            "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 3,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "orion-rs__orion-654",
+        "number": 654,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 3,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "orion-rs/orion",
+        "scraper_FAIL_TO_PASS": [
+          "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+          "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+          "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/orion-rs__orion-654/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-92a8cac91dbbdd3e-aaai-20261110",
+    "image": {
+      "created": "2026-10-26T22:05:31.655434334-05:00",
+      "id": "sha256:5be321f9284ec9a97ce55af4d293187e7e7f26712b94868006b44488f5a1383e",
+      "repo_digests": [],
+      "size": 1922731376
+    },
+    "instance_id": "orion-rs__orion-654",
+    "local_image": "pqc-bench/orion-rs__orion-654:v0",
+    "recipe_digest": "sha256:92a8cac91dbbdd3e",
+    "started_at": "2026-11-11T00:50:50+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:52:53+00:00",
+    "focused": {
+      "command": "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-1024",
+            "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-512",
+            "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-768",
+            "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-1024",
+            "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-512",
+            "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-768",
+            "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-1024",
+            "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-512",
+            "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-768"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 9,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "randombit__botan-3893",
+        "number": 3893,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 9,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 9 \u2014 the target was unavailable or execution stopped before the test ran). The 9 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "randombit/botan",
+        "scraper_FAIL_TO_PASS": [
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-1024",
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-512",
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-768",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-1024",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-512",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-768",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-1024",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-512",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-768"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/randombit__botan-3893/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:randombit__botan-3893-4996790e966e-fdbee0370ea701ec-aaai-20261110",
+    "image": {
+      "created": "2026-07-27T14:05:24.510837017-05:00",
+      "id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:9b6bae8a3dcf6cfa2c211c7d701efb1c6dec302db3f72af4b715088a757ce0b7"
+      ],
+      "size": 717123584
+    },
+    "instance_id": "randombit__botan-3893",
+    "local_image": "pqc-bench/randombit__botan-3893:v0",
+    "recipe_digest": "sha256:fdbee0370ea701ec",
+    "started_at": "2026-11-11T00:51:21+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:53:22+00:00",
+    "focused": {
+      "command": "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1",
+      "phase_exit_codes": {
+        "r1_base": 101,
+        "r2_test_patch": 101,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "acvp_key_gen",
+            "acvp_sig_gen",
+            "acvp_sig_ver"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 3,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "RustCrypto__signatures-877",
+        "number": 877,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 3,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "RustCrypto/signatures",
+        "scraper_FAIL_TO_PASS": [
+          "acvp_key_gen",
+          "acvp_sig_gen",
+          "acvp_sig_ver"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/RustCrypto__signatures-877/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-dcc706bd97719847-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:10:45.95420841-05:00",
+      "id": "sha256:b05787b33ce1317449fa6747992c5da688c3d1dc6fd5ac0631aa2f6d4c676a3d",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:dc8a3b4a51d12f44f90833306a714c9b7baa36e1b4ad4de1bfe4fd850b7f9863"
+      ],
+      "size": 2228692294
+    },
+    "instance_id": "RustCrypto__signatures-877",
+    "local_image": "pqc-bench/rustcrypto__signatures-877:v0",
+    "recipe_digest": "sha256:dcc706bd97719847",
+    "started_at": "2026-11-11T00:52:56+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:53:29+00:00",
+    "focused": {
+      "command": "./v -stats test vlib/x/crypto/mldsa/mldsa_test.v",
+      "phase_exit_codes": {
+        "r1_base": 1,
+        "r2_test_patch": 1,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+            "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 13,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "vlang__v-26711",
+        "number": 26711,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 13,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 13 \u2014 the target was unavailable or execution stopped before the test ran). The 13 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "vlang/v",
+        "scraper_FAIL_TO_PASS": [
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+          "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/vlang__v-26711/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:vlang__v-26711-1a6277d672d0-7efe9b5cc09a8983-aaai-20261110",
+    "image": {
+      "created": "2026-07-27T14:28:15.06078363-05:00",
+      "id": "sha256:60587c76bbeee591088bdecd6622fa0a668a743b002a05b26292045eaa85e8c1",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:4a2050d56823b4671e71c746ebfa4196f18c5a92fcacdcfc6b0a01d8f98040f4"
+      ],
+      "size": 765333659
+    },
+    "instance_id": "vlang__v-26711",
+    "local_image": "pqc-bench/vlang__v-26711:v0",
+    "recipe_digest": "sha256:7efe9b5cc09a8983",
+    "started_at": "2026-11-11T00:53:23+00:00",
+    "status": "complete",
+    "targets_match": true
+  },
+  {
+    "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+    "base_verified": true,
+    "finished_at": "2026-11-11T00:55:45+00:00",
+    "focused": {
+      "command": "lazbuild --pcp=/lazarus-config CryptoLib.Tests/FreePascal.Tests/CryptoLibConsole.lpi &&\ncd CryptoLib.Tests/FreePascal.Tests/bin &&\n./CryptoLib --suite=TTestMlDsa --format=plain",
+      "phase_exit_codes": {
+        "r1_base": 0,
+        "r2_test_patch": 2,
+        "r3_test_and_fix": 0
+      },
+      "report": {
+        "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+        "categories": {
+          "FAIL_TO_FAIL": [],
+          "FAIL_TO_PASS": [],
+          "ONLY_IN_R2": [],
+          "ONLY_IN_R3": [
+            "TTestMlDsa.TestConsistency44",
+            "TTestMlDsa.TestConsistency65",
+            "TTestMlDsa.TestConsistency87",
+            "TTestMlDsa.TestContext44",
+            "TTestMlDsa.TestContext44Sha512",
+            "TTestMlDsa.TestContext65",
+            "TTestMlDsa.TestContext65Sha512",
+            "TTestMlDsa.TestContext87",
+            "TTestMlDsa.TestContext87Sha512",
+            "TTestMlDsa.TestHashMlDsaKatSig",
+            "TTestMlDsa.TestHashMlDsaKatSigWithContext",
+            "TTestMlDsa.TestHashMlDsaRandomSig",
+            "TTestMlDsa.TestKeyGen",
+            "TTestMlDsa.TestKeyGenAcvp44",
+            "TTestMlDsa.TestKeyGenAcvp65",
+            "TTestMlDsa.TestKeyGenAcvp87",
+            "TTestMlDsa.TestMlDsaKatSig",
+            "TTestMlDsa.TestMlDsaKatSigWithContext",
+            "TTestMlDsa.TestMlDsaRandomSig",
+            "TTestMlDsa.TestSigGen",
+            "TTestMlDsa.TestSigGenAcvp44",
+            "TTestMlDsa.TestSigGenAcvp65",
+            "TTestMlDsa.TestSigGenAcvp87",
+            "TTestMlDsa.TestSigVer",
+            "TTestMlDsa.TestSigVerAcvp44",
+            "TTestMlDsa.TestSigVerAcvp65",
+            "TTestMlDsa.TestSigVerAcvp87"
+          ],
+          "ONLY_IN_R3_COLLATERAL": [],
+          "ONLY_IN_R3_FAILED": [],
+          "PASS_TO_FAIL": [],
+          "PASS_TO_PASS": []
+        },
+        "counts": {
+          "FAIL_TO_FAIL": 0,
+          "FAIL_TO_PASS": 0,
+          "ONLY_IN_R2": 0,
+          "ONLY_IN_R3": 27,
+          "ONLY_IN_R3_COLLATERAL": 0,
+          "ONLY_IN_R3_FAILED": 0,
+          "PASS_TO_FAIL": 0,
+          "PASS_TO_PASS": 0
+        },
+        "error_msg": "",
+        "instance_id": "Xor-el__CryptoLib4Pascal-115",
+        "number": 115,
+        "r1_count": 0,
+        "r2_count": 0,
+        "r3_count": 27,
+        "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 27 \u2014 the target was unavailable or execution stopped before the test ran). The 27 fix-enabled tests appear only with the fix and are the evaluation targets.",
+        "repo": "Xor-el/CryptoLib4Pascal",
+        "scraper_FAIL_TO_PASS": [
+          "TTestMlDsa.TestConsistency44",
+          "TTestMlDsa.TestConsistency65",
+          "TTestMlDsa.TestConsistency87",
+          "TTestMlDsa.TestContext44",
+          "TTestMlDsa.TestContext44Sha512",
+          "TTestMlDsa.TestContext65",
+          "TTestMlDsa.TestContext65Sha512",
+          "TTestMlDsa.TestContext87",
+          "TTestMlDsa.TestContext87Sha512",
+          "TTestMlDsa.TestHashMlDsaKatSig",
+          "TTestMlDsa.TestHashMlDsaKatSigWithContext",
+          "TTestMlDsa.TestHashMlDsaRandomSig",
+          "TTestMlDsa.TestKeyGen",
+          "TTestMlDsa.TestKeyGenAcvp44",
+          "TTestMlDsa.TestKeyGenAcvp65",
+          "TTestMlDsa.TestKeyGenAcvp87",
+          "TTestMlDsa.TestMlDsaKatSig",
+          "TTestMlDsa.TestMlDsaKatSigWithContext",
+          "TTestMlDsa.TestMlDsaRandomSig",
+          "TTestMlDsa.TestSigGen",
+          "TTestMlDsa.TestSigGenAcvp44",
+          "TTestMlDsa.TestSigGenAcvp65",
+          "TTestMlDsa.TestSigGenAcvp87",
+          "TTestMlDsa.TestSigVer",
+          "TTestMlDsa.TestSigVerAcvp44",
+          "TTestMlDsa.TestSigVerAcvp65",
+          "TTestMlDsa.TestSigVerAcvp87"
+        ],
+        "scraper_PASS_TO_PASS": [],
+        "target_review_required": false,
+        "valid": true
+      },
+      "runner_exit": 0,
+      "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/Xor-el__CryptoLib4Pascal-115/focused"
+    },
+    "ghcr_tag": "historical.invalid/pqc-bench:xor-el__cryptolib4pascal-115-05aa3fce992e-3ba96be8d1e7664c-aaai-20261110",
+    "image": {
+      "created": "2026-10-27T07:55:30.345564555-05:00",
+      "id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d",
+      "repo_digests": [],
+      "size": 2434007857
+    },
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "local_image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+    "recipe_digest": "sha256:3ba96be8d1e7664c",
+    "started_at": "2026-11-11T00:53:33+00:00",
+    "status": "complete",
+    "targets_match": true
+  }
+]

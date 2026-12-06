@@ -1,0 +1,69 @@
+{
+  "instance_id": "Xor-el__CryptoLib4Pascal-115",
+  "experimental": true,
+  "scope": "Modified build with external-mu entry points; NOT frozen gold conformance.",
+  "checked_at": "2026-11-03T00:25:12.016101+00:00",
+  "image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+  "image_id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d",
+  "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+  "gold_patch_sha256": "d0a71a61a0fa85272ede0b62fac32471d82704779e158ff35b18d6a3482ab73a",
+  "acvp_patch": "acvp/patches/Xor-el__CryptoLib4Pascal-115/external-mu.patch",
+  "patch_sha256": "81ebb6c82936ed03774cc24ad48ece16925254840a2bf3882c49a4b233a8d526",
+  "injected_drivers": {
+    "Xor-el/CryptoLib4Pascal/dsa_driver/mldsa_acvp.lpr": "5e960e06496a83398f0d82b32f7f18a24a11dbc6daf7665870df2ba2534a7ff1"
+  },
+  "runner_sha256": "db023e56808624b429dc2a9e5719343ed38ff2c4a3dff55a500b2207f958bd99",
+  "experiment_script_sha256": "1385fe5456e126ba114724d87a768c219bf85f33c0f51b7f3bae018a22593b6b",
+  "vectors_commits": {
+    "ML-DSA-keyGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigVer-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "changed_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "changed_mu_sigVer": {
+      "total": 9,
+      "passed": 9
+    },
+    "empty_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "empty_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "external_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "external_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "registered_scope_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "registered_scope_sigGen": {
+      "total": 270,
+      "passed": 270
+    },
+    "registered_scope_sigVer": {
+      "total": 135,
+      "passed": 135
+    },
+    "short_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "short_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    }
+  },
+  "failures": []
+}

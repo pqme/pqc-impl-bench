@@ -1,0 +1,5 @@
+# Unified-diff context prefixes (including blank and tabbed lines) are patch data.
+pqc-bench/experiments/individual_cases/adapters/**/reporting.patch -whitespace
+
+# Optional OpenSSL task decomposition and its validation archives.
+pqc-bench/experiments/openssl_split/adapters/**/reporting.patch -whitespace

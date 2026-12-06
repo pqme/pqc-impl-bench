@@ -1,0 +1,24 @@
+# Frozen paper experiment; one sample per task and configuration.
+name: paper-statement
+models: [gpt-6.1-sol]
+settings: [conformance]
+runs:
+  conformance: conformance-main.yaml
+samples: 1
+task_detail: statement
+instances:
+  - RustCrypto__signatures-877
+  - Xor-el__CryptoLib4Pascal-115
+  - cloudflare__circl-470
+  - cloudflare__circl-480
+  - cloudflare__circl-512
+  - open-quantum-safe__liboqs-1919
+  - open-quantum-safe__liboqs-2175
+  - openjdk__jdk-21478
+  - openjdk__jdk-21364
+  - openssl__openssl-26715-a
+  - openssl__openssl-26715-b
+  - orion-rs__orion-431
+  - orion-rs__orion-654
+  - randombit__botan-3893
+  - vlang__v-26711

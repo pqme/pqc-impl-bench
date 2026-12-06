@@ -1,0 +1,2512 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "cloudflare__circl-480",
+  "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+  "test_patch_sha256": "88fe7edd905add4b3adf7e14af4423097a6287a7ca573ffc008335135afad518",
+  "adapter_revision": "workshop-pr-cases-v1",
+  "adapter": "go",
+  "adapter_patch_sha256": "3bc2f2d2c026cc787791c33d14e9e2bbf9f752107ddf37a74fa3dd2e54446d68",
+  "source_files": {
+    "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz": "65781f7ecd4a04b94619dc9d57949ca53271fc5bcdd98e98a9e806fd28f8b87f",
+    "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/expectedResults.json.gz": "6610d3ee647e68bca5b098af431b62b3e61843cd9ecc46535c814f24162167c6",
+    "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz": "e2f3d4fa75d60a64ada79df346d27d8b14225abdc5a783c8ca3bd272e78d9623",
+    "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/expectedResults.json.gz": "b939ff9ccda36f2311183bf54d854e25d00c7394201eb1e80e012bf16f6b3566",
+    "sign/mldsa/mldsa44/acvp_test.go": "6bba45aec264d8e04a7493b8ecd03481ec6b86d8cbd6e32bc85675cc78eaee7c",
+    "sign/mldsa/mldsa65/acvp_test.go": "a904fb57755e4860c73faddd278890c38dc0e9fc3db85d41e97514a58fa300cf",
+    "sign/mldsa/mldsa87/acvp_test.go": "dc7ef0bc29101f815de4f5c5a8d5b95f58a6f9d8bbaa76a36f0a377753eaba06"
+  },
+  "selection_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run TestACVP ./sign/mldsa/...",
+  "cases": [
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_1",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "74e6ef4a3dea65b98b939c0a776c3fd947d3a661020b4c01dd67ef5cea6594cb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_1",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 1
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_10",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "534fa3fd9f71653d87931915d9546e8da8725ddc7665417570f6f38c70533074",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_10",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 10
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_11",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "757305a6beb939829232713923ae342498905967e560332381cd2bfc842078b9",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_11",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 11
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_12",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4456e6866de978b9d7025c7e2581ccb393eb204fee0c089d0464c7e0883ef05e",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_12",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 12
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_13",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "90e98a392513681fc531bc31705584af778b54fd5088d29caa525dfd11435890",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_13",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 13
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_14",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fbf1bd78bcc5425e697c902f88c855c1cb98a4e815e2bfb9b9f47bbb4a4cc360",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_14",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 14
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_15",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ab5e2d531cb2c4e8140c360cb0d7d3db50e289431278553e8966f868cb971970",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_15",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 15
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_16",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3c4b674cda2d747c4be16d76465f2f69803c0bc8257df62dd2cc1368723d1dcb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_16",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 16
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_17",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4f146fe14946822e8a1ca88fbc2134dc1aca193dee9527a5450022ee44eee6b3",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_17",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 17
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_18",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7c31d596cf44bde772ba6148e18c092ce776c0c51c354847bd0f7e11f529d901",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_18",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 18
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_19",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "29ee4662c17160d141f6bd4691b054e46286f2b427a895b580526337ab6ac828",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_19",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 19
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_2",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "54041dc9cf53cb0ba24a758fd3f6505bf3a30f08d6f36af1a8822a7aef7511f9",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_2",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 2
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_20",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "561f32903e7f4793ff0248c2d56da2dd4b93c18f579fa0160557a1f9061c16c1",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_20",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 20
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a0b35980b06141a4a896184007fb3e5a7af3b594100176fd8246cfb5dd3cb788",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_21",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 21
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4638005888a7aeacce38cd746183f23ca97809bc5b3046cd56f389badb946f91",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_22",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 22
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4b67813e379a98b707626127dde16e6f34f7f894662c46459a65126fd837c4e6",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_23",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 23
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "85877f10fbe94a1cf1474c395bb27c4b546a91e07fba12aa076f0b2fa8d476ec",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_24",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 24
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9102194940de1ffdcad8c2f8e6d9a9fbd9c3d38744a997b119be90cb4508ef22",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_25",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 25
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_3",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2f9c3b5f3225b0b0963da50ed151b7453652dc7f1ef5ca5b3b0ea71a536cc9e5",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_3",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 3
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_4",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "037e2b79583d220f7222894bae14dc3f0b5d47fde0eb9b32579bc115e5644927",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_4",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 4
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_5",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "416355e638f577bd5e1c4b52ced62f127b785e9240d10c7f5447e0e40e3a4611",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_5",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 5
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_6",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f0c962fe51b7f3a2cf69baa1f87111bd8758ad73be386e80f279feb7189e42d5",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_6",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 6
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_7",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e4df8c640c4a680759d22247df943e0bccda60db0a338c708036958853bd0aae",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_7",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 7
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_8",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ad214145da3d481fee9077acdbb9b1ab3b39c020cb3edc649851c461a2640e6f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_8",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 8
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/keyGen/TgID_1/TcID_9",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3726e255acb1a7a79c30cb1c61492596cc1734aa5cadbf7ce6086fa78a9c78cb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen/TgID_1/TcID_9",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44"
+      },
+      "tcId": 9
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_1",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c8351e1e84f6a91cd2dd626668a7ff4c485a182aa656de7d82541296ce073946",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_1",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 1
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_10",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fb6d252f7d59115a79938864273cec38133c58922c48df9c4cada2614f478d91",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_10",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 10
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_2",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d1914870ef057d92b5843be2227d57392fd00dbab93e11268b359857ef4b4335",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_2",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 2
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_3",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "558fcd67bcaff90f3b6feab0a2ae0dbb3f877c91adbb94538842330e0faa62cf",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_3",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 3
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_4",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d7116f456af22b4cad0fe5527512696d67ab0eb87c786a1b617f4641c643deb8",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_4",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 4
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_5",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a4ac833941785b978a33f73b82a9bc8ef167749d676501827f6cc2973909b7f6",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_5",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 5
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_6",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ad6a53f41b52c1132f6b9e05bfd0ac31728dc1ae8e8d5cfc9583fb95a322cd86",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_6",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 6
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_7",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bdc43e652c35aa01bea601124dbdfbebf85e81951008b925819d2e0b5095a83a",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_7",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 7
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_8",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5671ee22d356346259ad516888943156d89ee9e13b0ab5b18548b03d3ad3373f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_8",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 8
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_1/TcID_9",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "240ea2d5c35bc596a910070502fabfe47b1e8c8a37e78a0a839ae79ce6b7c44b",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_1/TcID_9",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 1,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": true
+      },
+      "tcId": 9
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_11",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bb5f956d652c50c6475a2e069a558b6451a1aae1c2ab1c9a0c918e3daf2f522f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_11",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 11
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_12",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a6a51defc10cba089e27e10be3d6ae8b03c8ceb0a87f1cf8a6a71d9e51fed7a0",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_12",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 12
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_13",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e7cc9c1c7be0c7d55e54f3d87a3211813cc31ea97658506fd6d26d445ac7656f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_13",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 13
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_14",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8d47bde3be495359097aacf97b4b8898dc151a003031e5c5931d4dc666bca7d4",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_14",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 14
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_15",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "569293b80c094104c8129d6867ef9c07b39410a69efed9896b51b91f5b19fd18",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_15",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 15
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_16",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c4ee490520c07bf613bcc484c467a2ecd21b939e73ca58493f24bb83346a51be",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_16",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 16
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_17",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8b451bddfab9559af76f011de9307986b4c5db2d10c006368d4f9f8526423510",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_17",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 17
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_18",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3e7c2b94b2d88c9c05e213f03e7fd8bbf70b68eff79870ad9303acd1dad60aa",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_18",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 18
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_19",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f1c1d00e003f26c5a1e05ed2b2a1a3abe4611a1caec2c5cc8b81e33a5dbfa22",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_19",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 19
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa44/TestACVP/sigGen/TgID_2/TcID_20",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "073a76275ff13938738757ce50ef278ada82ca0d4355701747b549fbf96d6f22",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen/TgID_2/TcID_20",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-44",
+        "deterministic": false
+      },
+      "tcId": 20
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "741605d3e57f3efa21a9c7242180ffcb6a1902912bb4532be83c0a52d09cf0e9",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_26",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 26
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_27",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3007191472d0e39e7ac5bf5fe4d0be8b08ba1aad400e7ab44da2190640944376",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_27",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 27
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_28",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ab677ef909603efee8291bead8dfd657be18ca7046d1c36136cb6585945c664a",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_28",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 28
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2afbf8b032dc51e1e200fc6ced37365088de3a788f2a87f463cb1918ab5d97cd",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_29",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 29
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7bd5c57ceb2b82dcb76623ff6a131a03bca5f44f1c8a465313fc167e6cf44302",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_30",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 30
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_31",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bf4fbc5b7b104c5fae37375dae04338d6a0a24e9ab2016473c509a98fcdd3275",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_31",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 31
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_32",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2f0cb7c7987438613422340dda832cd35bcefe7e6814aa77988d03812f036166",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_32",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 32
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_33",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "af6f15198eba941705dc775331793b269a65181ec4c4ae68ef3af1844c42b18b",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_33",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 33
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_34",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a1a3531945e523f697c35e47eca5aea40546bf1b5981d18ef9966c694b8c7edb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_34",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 34
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_35",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a3413ad1a13f1b27ff8c8c6fa05bed90af11720f44d9e8a2b1c74db63c4c3e6a",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_35",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 35
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_36",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5585bb4e6211f2526c00791016f449c421e8dfabe5eab73c9441eb2479cb2618",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_36",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 36
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_37",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8a3c0a041de935b9eecfd57203d69db3e7f7a1df43428c3bf99afaf246d86dc2",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_37",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 37
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_38",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8f3054e11ef16256d20c9327608811632499db60f2624a49500e67483a0e49fb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_38",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 38
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_39",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8fa48271153a87964eed5ac52446b57f2cf5248d2cad748d08ad05a71ede3c58",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_39",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 39
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_40",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "428942d330b919dc6430fc2aa0c13e6535cfa3dc127dbc3587c89654bc5e5947",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_40",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 40
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_41",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "412f748514c7643bc3a8e10dda6bc8d068df2bcb71ca55c7dc3b038373e4656f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_41",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 41
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_42",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c93b314eb177835b43b2a834dd7b22609c5aaefd0a26f693c07e92d71f25ffa",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_42",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 42
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_43",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "988f58c1f8c2b60d90ef2943a7d39dff6c518852bbf6d980b6b8d64105ce21b4",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_43",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 43
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_44",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "98154daa3cda9ae82101c33a13818bb8d3c0caae2aa9262b1529b845a91f8d34",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_44",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 44
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_45",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8aa56491e1bf4d68b4e0f87f1494322a22fba6676b4e4e8f8b47ef39aa1824a6",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_45",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 45
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_46",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4501642398dbee5461ba6f7b42079e9e12f17b25c81d499624ee4155183613ff",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_46",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 46
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_47",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c6ec823fc052107e5399f02e93450772d66c3e3173c3020dc923daf9efcd4c3",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_47",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 47
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_48",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "94c17a35fcec1fbf70a5b74b3b665024e588407a778cb8400831340140f9e0b1",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_48",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 48
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_49",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "811d94669398deea1322cb1d13b583a6be22c66739386309ad26c43fcac5db49",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_49",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 49
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/keyGen/TgID_2/TcID_50",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4320aa967fd75788148578adfce7b11db087e8b7f20c187c93bfab5ad75831c1",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen/TgID_2/TcID_50",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 2,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65"
+      },
+      "tcId": 50
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4ae5c0cf424594c93c5206a341024748a4472fa3e215884cf7766bf4acec3569",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_21",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 21
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6b2773c5b65ece996a4fc024769c23b2c5d15941b9c3ceb97f08a5fed38ad318",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_22",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 22
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "81c137ef1ae78c123111d4168ffd23278c1d0450e5df16f515d4f50c54dac30b",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_23",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 23
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dc944278ac03052fc4b76f95f33ea89eaf8b1fa6f8849c91c048e77db153394f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_24",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 24
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "48428b568db07c59cd9c313f271d1c8cddb128fa77ecc120d392076c115e7e72",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_25",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 25
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "68b139f545d1794acbb45b8a61e26b2b587af563f5dbfcfe15c92d84e386b172",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_26",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 26
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_27",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a53ae10361d6887db74e1c1dd30012661985e8c402bf176237eba34e536a7180",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_27",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 27
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_28",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "53d2953c1833b90ea8e29abea2394392558e700d271acfd86cd19a61d22c8deb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_28",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 28
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "891367b02695429f81ec3f6bbc074df87821e3f8574cef19ea4f9c7ea0436776",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_29",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 29
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_3/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ef79b5c1cedf2aefd6d956b4d783e71b7b435bc2abc39c01a4122a0cb8dca957",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_3/TcID_30",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": true
+      },
+      "tcId": 30
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_31",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "baf66835ac3dd40c8b9ac579a0a6b682d16d614f22acb0ab29fe4c7be0384e79",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_31",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 31
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_32",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "80c3d5ba21e765d7a711cfe3067800287e89cac189b73537c984325e1c6fd540",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_32",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 32
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_33",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d4a6cb89d9d1218f576ad1c2db21ad3fee06f172307ebcbcb900c417d7d9dc9a",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_33",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 33
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_34",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "86948ffdd82402a1efdb1fae265bb96f56b92fbe1c092e9710a6ddebab966fd8",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_34",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 34
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_35",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e6e9ae0d94c0f0046d4648b35bde68bdc0bbc64b0328d7ee4d3dae1d10d961cb",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_35",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 35
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_36",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "85e10f3ca898a8bf24989c047595e2580c6b7be6037b891e15f8b72b3697a8aa",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_36",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 36
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_37",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7db650bf83bab5f7b315f665da626df309f22ec207b04672361a469a4d18ff4c",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_37",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 37
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_38",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ed2ec50001b15d8a9153f3124462910a57d18065d5adfa1646af679ebb72e02d",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_38",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 38
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_39",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "81197602047960f8a46ec2302ca1b12fbbd8162e5a4f46c5791e3b6693b284ae",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_39",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 39
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa65/TestACVP/sigGen/TgID_4/TcID_40",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ab3a3621166c2add90416e79446a5adf4bfa719b468d44d651f4f7a0e443c676",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen/TgID_4/TcID_40",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 4,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-65",
+        "deterministic": false
+      },
+      "tcId": 40
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_51",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5b255b8a16fc1902d478ad0c34919a2b8d63d0c71b4a15088810adf6e67a04a4",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_51",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 51
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_52",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4196133cd172edd1a691897a722e93fc664038acccaf09d918706ad30ddd1540",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_52",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 52
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_53",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "820fc5a8e1026e73c5a2a16cf6daf2c9fa3f6c5ee21f6b387b1e5bae22363d44",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_53",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 53
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_54",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b354cd4480ed0a70e9102ded1eae0d29c484f8cb2026e6680d7b8f524325f078",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_54",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 54
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_55",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "89c95db626eaeffb237202b4df14d17bf988e50d7831993ebecc022f8c66ab66",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_55",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 55
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_56",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2509503527f1109a3a0fa3cad9d8faf99b364854995a69b8c378df96707f4d3f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_56",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 56
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_57",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ce948fd24adc99b8561c3f8a92121b11a07647dbfc244152d93d176750442a5c",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_57",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 57
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_58",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "365f44007e53b46468e09c39fac208ab9626128f539de4e4e4174bc32743ae3c",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_58",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 58
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_59",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "29e29ec55bb75d4c5ca95c784cbe3848c2b0e05791767d28b160fbd03cc32e9d",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_59",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 59
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_60",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "204fbbcd909b166ff8cdd9b9e2268c2023725f8b34698c85c36004c21fbe7169",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_60",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 60
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_61",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "44792cc6cab97ae767707396e8aa6c6437b3aea45618ea120868b8af0c10abd5",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_61",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 61
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_62",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ef7317fbe5fff91747caf0af37a5bdae49f655e8e3fd6ec6d392265be711d2a0",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_62",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 62
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_63",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c48f073b2b426637cfec6603a437b567ec9a1b3e3ec6e8852ca14ce835ef5a8d",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_63",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 63
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_64",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a48f02f4b6ddd4cc7e7d2fc3372d98411cd55e7edd8a2860d31d8de6439aeebc",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_64",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 64
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_65",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0b9e5bba2d0f790df1bade7dc7171ff4740765363dd5086a2aeb169ee9d8c18b",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_65",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 65
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_66",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2cb88a53e0766919aeac4360b5d17f268586096432109043dedc1a988422e0a3",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_66",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 66
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_67",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "72eeb2c2436d06485eabf05dbfef43cd280775274d1b16631a612ae8537bcfa1",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_67",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 67
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_68",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "274fb2168050308083c5a942ba2a931eef145c25da3dbf70c107536c0d3a4698",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_68",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 68
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_69",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d687d1afdaafc2ae127dfd7d18f49bed414e55c4aac12d0a221f7faf21857850",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_69",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 69
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_70",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "acbf94f63ba4459820b833cc7354610a9a813072a3eea544eedd5000b2f8f62b",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_70",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 70
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_71",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "90b822b4912ce3d60ce995acd5ce6dba8f879b7d9368372c744374443e4b6478",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_71",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 71
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_72",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4a17c8ed7860ea41883b65cf1f4532279708ffabe883b710e7f6a615042a97c4",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_72",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 72
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_73",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a132c0b02d50ffbab35478ee205793927e723a91d8d0c247cbd8afeb1a7a0190",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_73",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 73
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_74",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e0ba0cafc1365c9c2b3b41b9632da95c8671604586de2a0b9bddec3a9befd2e7",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_74",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 74
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/keyGen/TgID_3/TcID_75",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b196a1094d4efc48a334d953a7b88f1acafac92ce91384c0ff44ef2db0bd518c",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen/TgID_3/TcID_75",
+      "fixture": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "keyGen",
+      "operation": "keyGen",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87"
+      },
+      "tcId": 75
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_41",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6f192a2582925606f66ce7fbe8e6ce8b72ea58169f92f33d833fa6ab3cac2ffc",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_41",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 41
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_42",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e1557689e1d317b8016464906cbf9cf9f68ac6ccf5d48a1591f4602c635825a3",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_42",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 42
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_43",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "09250861452a117d9bba5eb778643116de52fec6386401341162505b3a7ebd96",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_43",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 43
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_44",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ae29dd389f6a3ba20d5df61323d4b65434f346a454f79b7e96f390cef1e9b6d5",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_44",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 44
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_45",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6aa05eb8c5676c96a815b587b3c60f58f392761580c8185ace721b4aaf38afd6",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_45",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 45
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_46",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "276fe26d07fba923c921d3420faccbbbd240cf5df06de02b25e0812230ddb3ad",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_46",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 46
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_47",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d978842d1a351fc1a2419c4360a75025be3432c7eee7f677ca2558e4a74ae1b4",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_47",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 47
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_48",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7c95db9c3f37b701e89c1eed180249ddbe173610993b35f1218aaffee1148e7d",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_48",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 48
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_49",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6f195fe524b305b0f5d47b2eee08fe0c58905d028c4d77f791ec5211adf6602f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_49",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 49
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_5/TcID_50",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e27b8bc3646fcfefd3b3b09a9f917497e1b24da978c064f976fdffa802f144f0",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_5/TcID_50",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 5,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": true
+      },
+      "tcId": 50
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_51",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e959e203276e925ff4c460b64bbc20611bc7b254a0eeafe465be6baf9b99d578",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_51",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 51
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_52",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7e57672baf7e6adc0cc7e5b7c2cad34efc64b203c841f35a30956908bbcb35b5",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_52",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 52
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_53",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5f2717e9f05750c59ad4f2d4daccfb90feb0a3b9c22afd8d8fb1dfd466474555",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_53",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 53
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_54",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c5012560a34dfbb77f07ec3f00627474c3cae5542fce5f272a756aac7f8d7c8e",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_54",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 54
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_55",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "931935b5cc9bde2edb65bf3c1b364f4a0055ded39e228d64a9c768f69d6678f2",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_55",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 55
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_56",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5d71a64ea87c5bb8920000ccb0e673e6f6c81cf7a1a4d0d4af455ac06d9277bd",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_56",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 56
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_57",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c5917407cc61fc88236c5a41d63167e8f3ec27ddf8b822a1ebdbe0e4d9c6bbe",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_57",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 57
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_58",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ee71af50084607d2b4bc77e0f2bc7bb38266a739ad58cc7e23abc3a11dd4312f",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_58",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 58
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_59",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "55d0e100a744e4aeb4d7fa3b900eb355af8f3247fe0ae014d5bcd3c9b55b753c",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_59",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 59
+    },
+    {
+      "id": "cloudflare__circl-480::mldsa87/TestACVP/sigGen/TgID_6/TcID_60",
+      "parent_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a2222b95380327f2b940d547a8b79ef618f261d64eac00f5d4855f7a326c5ea8",
+      "native_id": "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen/TgID_6/TcID_60",
+      "fixture": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+      "algorithm": "ML-DSA",
+      "mode": "sigGen",
+      "operation": "sigGen",
+      "group": {
+        "tgId": 6,
+        "testType": "AFT",
+        "parameterSet": "ML-DSA-87",
+        "deterministic": false
+      },
+      "tcId": 60
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:39:13+00:00",
+  "focused": {
+    "command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run TestACVP ./sign/mldsa/...",
+    "phase_exit_codes": {
+      "r1_base": 1,
+      "r2_test_patch": 1,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+          "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 9,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "cloudflare__circl-480",
+      "number": 480,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 9,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 9 \u2014 the target was unavailable or execution stopped before the test ran). The 9 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "cloudflare/circl",
+      "scraper_FAIL_TO_PASS": [
+        "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+        "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/cloudflare__circl-480/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-480-2ba992f251cc-a43f785d7f25f1ac-aaai-20261110",
+  "image": {
+    "created": "2026-07-23T12:29:04.147566035-05:00",
+    "id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:649cb279f3eed167ad7bf4763376d27eafedcef933ea076e4cba682d44c325fd"
+    ],
+    "size": 1012283290
+  },
+  "instance_id": "cloudflare__circl-480",
+  "local_image": "pqc-bench/cloudflare__circl-480:v0",
+  "recipe_digest": "sha256:a43f785d7f25f1ac",
+  "started_at": "2026-11-11T00:38:53+00:00",
+  "status": "complete",
+  "targets_match": true
+}

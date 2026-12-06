@@ -1,0 +1,103 @@
+{
+  "runs": {
+    "glm-5.3-flashx/Conformance": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d",
+    "gpt-6.1-sol/Conformance": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9",
+    "gpt-6.1-sol/Statement only": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7",
+    "kimi-k3.1-pro/Conformance": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8",
+    "glm-5.3-flashx/Correctness": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979",
+    "gpt-6.1-sol/Correctness": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d",
+    "kimi-k3.1-pro/Correctness": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f"
+  },
+  "gpt-6.1-sol": {
+    "p_bar": 0.9372720364741641,
+    "p_full": 12,
+    "a_bar": 1.0,
+    "a_full": 15,
+    "conformance_pr_bar": 0.9944148936170213,
+    "cost_usd": 46.292951099999996,
+    "cost_per_attempt": 1.5430983699999998,
+    "median_steps": 49.0,
+    "exits": {
+      "finished": 28,
+      "cost_cap": 2
+    },
+    "correctness_outcomes": {
+      "Pass": 12,
+      "Test failure": 3
+    },
+    "conformance_outcomes": {
+      "Pass": 15
+    }
+  },
+  "kimi-k3.1-pro": {
+    "p_bar": 0.5236111111111111,
+    "p_full": 6,
+    "a_bar": 0.5580760579448104,
+    "a_full": 6,
+    "conformance_pr_bar": 0.5169546850998464,
+    "cost_usd": 69.5219002,
+    "cost_per_attempt": 2.3173966733333335,
+    "median_steps": 73.5,
+    "exits": {
+      "finished": 22,
+      "cost_cap": 4,
+      "max_iterations": 4
+    },
+    "correctness_outcomes": {
+      "Pass": 6,
+      "Test failure": 6,
+      "Build failure": 3
+    },
+    "conformance_outcomes": {
+      "Pass": 6,
+      "Test failure": 8,
+      "Build failure": 1
+    }
+  },
+  "glm-5.3-flashx": {
+    "p_bar": 0.0,
+    "p_full": 0,
+    "a_bar": 0.06698867794567136,
+    "a_full": 0,
+    "conformance_pr_bar": 0.0014814814814814816,
+    "cost_usd": 31.10742335,
+    "cost_per_attempt": 1.0369141116666667,
+    "median_steps": 147.0,
+    "exits": {
+      "max_iterations": 30
+    },
+    "correctness_outcomes": {
+      "Test failure": 5,
+      "Build failure": 9,
+      "Empty patch": 1
+    },
+    "conformance_outcomes": {
+      "Test failure": 4,
+      "Build failure": 10,
+      "Empty patch": 1
+    }
+  },
+  "gpt-6.1-sol/Conformance": {
+    "a_bar": 1.0,
+    "a_full": 15,
+    "pr_bar": 0.9944148936170213,
+    "pr_full": 13,
+    "outcomes": {
+      "Pass": 28,
+      "Test failure": 2
+    },
+    "cost_usd": 24.0991979
+  },
+  "gpt-6.1-sol/Statement only": {
+    "a_bar": 0.2898876404494382,
+    "a_full": 4,
+    "pr_bar": 0.18888888888888888,
+    "pr_full": 2,
+    "outcomes": {
+      "Pass": 6,
+      "Build failure": 20,
+      "Test failure": 4
+    },
+    "cost_usd": 20.233770500000002
+  }
+}

@@ -1,0 +1,1459 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "cloudflare__circl-470",
+  "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+  "test_patch_sha256": "55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb",
+  "adapter_revision": "circl470-pr-loop-subtests-v1",
+  "adapter_patch_sha256": "00a802490542b1bb82cbcf8b74a36e69719c97932893b17cc76e521451efec1f",
+  "selection_command": "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem",
+  "source_files": {
+    "kem/mlkem/acvp_test.go": "4f5d243a44c5837ca669475589008089107ceec82ea2b197c0db04effeffb0a3",
+    "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz": "1daed3c5730a9cf22ab85858173004e66510339352b600abcd969fc2508f06bc",
+    "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz": "a02dcd5d9112588bd9c309d985bf22a2c4c63bb8393d1c17f6cdb14ed7d83bd9",
+    "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz": "bf6fd5d18e072342321917f08645bfc6d43bc13f4363634b2d1dd8263f649803",
+    "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz": "8078b3ede531e54f71aed25e6af1334c8640df54934d3af69433387ae2074b68"
+  },
+  "cases": [
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_1",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_1",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "581d7701e9b36125f6e236acf137085287f99bdd2c65f43ff40d679ad6ce1c6f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_10",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_10",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "712764bbbbe19e10a9832aa7ac8e9ea4dd295e1afdb64a5256c5d721820f1556"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_11",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_11",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4198e0dbefe7f84cd98249dfd66cbc120267cd68a974746c8257e5f28c1bb66b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_12",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_12",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6d5472d4bf1e808232bfedcfbc3e70674b4374894454ac47fa43ff53e796a2cb"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_13",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_13",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2732744e4f41626659a4a27aa44d31987264b3979abfb22c75e9a58f04ad7fea"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_14",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_14",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9a03d02048d2d3004c2be9700e9d145d21f98827ecdd373dedc3a09bc8256eb2"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_15",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_15",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a193d17004fa5ab89b7386c7bf5449dfd7bfbf2f7df832726d8e0256bd6c7a5e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_16",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_16",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e41d62adc9dcc3f30fc1e65bf81ac73ccbad59c920a0df45fa9c81e9b6ecc62c"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_17",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_17",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f5b36567e33ec8d7d441ba475a838bc1f5d26c79b2321f0c30c0a07440f2dfda"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_18",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_18",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4e1de78a6d4af3c508b468abda9f2ebc4dbeecbc03c4ef7e3400d35418704214"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_19",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_19",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "84b4c15692e2f1d9d58e611ffb61c088083df4e014d66eb0ea8c684dd1bb52c5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_2",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_2",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f20fca81c59f736c6e73a439f8cb09fdd1a24e027241cde5ab4527984a131261"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_20",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_20",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "63e7c63f48d7981effbe0a751ec37d869779ae4d67c034459ac9a6abb5c8ad35"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_21",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "537986704fc0a78055d81a1f8d6e81d3dd9523935e875d676515a63f421fe6d4"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_22",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4da3735130cb0c46a7a5a7733856a460cf2e5636f9ab6bcc9ba81326638cb84d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_23",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "65efde326acc2a7850c2c13498f70eb27e12cc98291132f7e820f6c82989f9a9"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_24",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5724dc29a180282eb4f35db9432c28a98751611896176c8ad9f36c0659ae7410"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_25",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bd2d5f05410946c395aebc65f35b9c734375ef67b9226a17c2b8e9b2a7147676"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_3",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_3",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "19a0be0136b748846a9b6b746c324e67bded8ea243469ebde00ea06cdadb4af8"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_4",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_4",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b169accedac78473a32f0f45bfad4bd31bbde35298396e82f48b6ced79b82bcd"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_5",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_5",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b9f60d9ee0ed31685b5ccfbd8ad65604c501c17acf571923d334e75fc317c354"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_6",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_6",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "afbe34cba7f39105cfa25ae92e934a2176335b740eb69f6c339326d4e8178d43"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_7",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_7",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "26f822a2de74f7594767f38fabfb1490fc378f00cac32319390dfe1ec6700d56"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_8",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_8",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "da6bb1e7024f6a650b4411b5d7c8eaa49f68cdafb6061ce8ed10624b9053f374"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_1/TcID_9",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_1/TcID_9",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b1219a3539893c6a35b8757bd740dfeaefbbc3aabc7386d1c75c26e6df308b05"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_26",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "760950a892ceb8566b4c55b97e895fa6d3fa0b115c957b7cd22a6439c4ccb471"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_27",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_27",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5ed122ab49e4ea53f01afd2cf26e833f5fa9fc03607f94d632239a66856c53d9"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_28",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_28",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "830fce15d91a52340c648474a3421b774f50600b7ec1b9f27a1580541db346c5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_29",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d83a16577ada6fd9f7acbe5100c3447537641af964c561d96e2c5789d91aac6a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_30",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "36e9d3d3f566ea49a65ed073ff925ea02ee247280d842f6d163c26ef9eb6749f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_31",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_31",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6077c84af842d4c8b563445f070f7dce6ab4972f72d9965595b7abb116ed84e0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_32",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_32",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7768adb11649add2729b3ca9b59eb0fb1e2de3825ea44f660f45f1b8f3de14e7"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_33",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_33",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fc30e96dd9631d4f3952538fa6842c1cf9da62ad5a946c4d38eaf9b2d9942ae9"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_34",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_34",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f41a268b3724120ed7b72345c6fdaf81055a1aa3140677b7e95b29d7ed20f6b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_35",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_35",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f2871a81b83e3cd80eefa0afc5a0d2f65429c8979bec1186295339e7f90ba439"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_36",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_36",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8be56d3fcd1fcf6c0b4a37fb39c1e1f233b4a25c4e6c6776719646afd14a6c5a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_37",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_37",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6618a00c8ec6ada445b019fd929c7333f8dfa31e279997aa333ccfa5bbc99705"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_38",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_38",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "10ac7a5f41fe2dc4a83d13e260fe349801d93d9d9066f8c222cd173248bc4cd8"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_39",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_39",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4a951ecd709bcd535c2d68b6929ebd01028b6f9511fcfcd5bbffa3af80935d82"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_40",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_40",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0dce4d8296d163bf9e735640cebe662eeddd102559c5325760a553344270f449"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_41",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_41",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dd83025788ea31fcb50b04724a43e5487ed7d00115a40cde2ccbf555f669021d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_42",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_42",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "47af16b61934b3a77120fd968ab4f6aab652ccd30f65a18b86c832bb065c8c03"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_43",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_43",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "87eeb113fbefa3103d3d5c197b771a9ec6588038da765b77a284cb75199b57a9"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_44",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_44",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3cc2ce7c6345e7e071d938687eec9aa38b2c3b0ab6ea3715b8559e47ff5d469"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_45",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_45",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "18a2a181cb3105066e2509c4be2f4b8e819300787cae38cd7ed546dece627d8f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_46",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_46",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5e2e2930dba164cc8bcde2d793c2012bdc76a83f6a4792c14b34b8d175bc6679"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_47",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_47",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "61cf899eea459b35839fe32066fd778b8faf2bbdf242c5b534fd9715294416aa"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_48",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_48",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3d5f1e91d8087dd3666834113bd4a446a15ed0057ace0ad49bee52861c1393b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_49",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_49",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "625fa3dfc5b4cd267abe531805508d3ec54c7baba620ce2a3a2c140a56b0174e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_2/TcID_50",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_2/TcID_50",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e2255ce0dd4592f91328fef1f18ffc6087ae18550325cc3d6e8fab13833f9c18"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_51",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_51",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9af3101cabd2eb63f28f514dd884b672b2eea6533979135eea1c4ee3d686717d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_52",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_52",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8920447f7cd70014ad6b1a4e301b481d6ce16b7185ac8d0f8f2b6e3ddb54b254"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_53",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_53",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "39c1229aed8ab3d9f662e8cd840b8a07af443f8862d6d9d077cf0cce8df67d70"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_54",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_54",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a22e15c2f05eed65bc139e8654a0712c75fb79ec523f356165fe5359285ed432"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_55",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_55",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "92ddc120fca956ff63fceccddb3d7d6efc01f696a7e87673a24ded7c4cb6232f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_56",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_56",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f0f8bbfb3dfd5b62478b89d3828b9224fddbf4379c6103796ce7c66daba68f47"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_57",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_57",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1df4c887e7d8be66a45223a3c2ce95cf99b6833af5006ca5da04bcae24ca43fb"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_58",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_58",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "731e9a3c1faed65b07addf871c6a3e1ff3a2790aade81a8ffd5ed5fe8054ce88"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_59",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_59",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "94344ed69c4988ea288a15e8f80aa7542471ed5f2b05c3b4802f0601838d88e5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_60",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_60",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "23dc9a6274ed57e853525ce347898354c03da3a96c00eaaa6d259d4e05bcdd5a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_61",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_61",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1929ba5146260cdbcfb264b32c4c2e0696d6da04a3f683870340e06cab19595e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_62",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_62",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bb6851b86349ffe5bd5cd024b1765e9eaff9056e02e194d25440531cee664504"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_63",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_63",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "704befb83dfecdafc01bae06e0770675bb974257c4945b713bda9d5097e72cfb"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_64",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_64",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e4b9cdd453a039612d2743813a53ffa06c5971a6231e4373e3dfdc0a37770cb0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_65",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_65",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f44c23f4b9833e14c661577d4242e4e093450c6693ce7a788a9a5d41a5f4ba6b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_66",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_66",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "847763f267b4dbe939f93b25176dd67d007661e441b61a51ca41c29ee6f01aa1"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_67",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_67",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ed0f00c59bede46c18bbcde7ef67f124dc6e62e1be5249ebbb003fa1258480a4"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_68",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_68",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "05383215c30b5b0ddebe187676633474d4f28b669e065227a58cb2ced1643a4d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_69",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_69",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "969753ef80703a46ab11f4fb5ec875741a2309349a9cbcd1099003fca352b23d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_70",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_70",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e919ecb6357f89a94e77481a088a59329d43b5c13be734129b6ba874a5a4ba8d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_71",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_71",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b72dca52329f55ed9c919481257ebc18f299536b5185047010f0367817f5e944"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_72",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_72",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f307c1b6313f2745f7d05f63b032ed56524a750bcc0803194c11dbe41e119861"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_73",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_73",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f43f47c2f0be53ac2533349ef938c3ad0fafa9f6296afa614d6a8390ac33a6a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_74",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_74",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9eda70cef3963971cf65507daf9a71413a27f934760bee5547d54b9f7f389943"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_3/TcID_75",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_3/TcID_75",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a551d39bd89c96d07e5eea95b719188e42e2cc3b50e52383f75dfbe6ba84123"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_76",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_76",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c75a757c3581c4fdd66ac5cb7317aff549028e6678599dfe1d88d4a3797083d8"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_77",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_77",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dd868794572b63c8659d9d7d3cc835fd4aedfd876084fdb5c31c24de9adea13b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_78",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_78",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b44e7f44151805cb1237c7d28d4a2123f3fa7b6aa7eae759ae68c81484ace317"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_79",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_79",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "41ffcc7bdb131cb3580549a3e9e9d6d0ee1873641056080748990f24d36c9b99"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_80",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_80",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2caf49a83001ea34b1360d35ffe8d39afbee0bdefeb368cdb9b0c13d45b53cff"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_81",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_81",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bf10700284e8fe92eb145a1cd9d4fc98864a16159f31ca496339c19a819d359f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_82",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_82",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a54317b3ac892a09ddb7515ec0df92b6e84d6a305dbd9731bc78d943eedbff7d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_83",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_83",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "925957731b3c9decda634d4495d6c472990572510249062ab22404e7254400e5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_84",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_84",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "880144313dfbc0daf4f5043976b17ce0472c622c767e493a3a9b116772e3c08a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_4/TcID_85",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_4/TcID_85",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "35eb1c3a0656162f8a531b8c2ed13bbbaf61bc6fda0ca6a7290cd7c0de43c315"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_86",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_86",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b3cf2a066673d4949c722c4bb3493acf110358d9da82275b751f0b74f9543149"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_87",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_87",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f41001ba7e6e0c70e90f66ec87c485dddc8d34009ac096f3babdfd3332019d9d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_88",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_88",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3f05928f36f8cca25b770ba4d8990ce0e692b1b7c294b8191c803d42555ed8a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_89",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_89",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e1f0d43c5d1ca6ea2beff7c8b9989246cfd5c551d7a70794ba9c2b6b201df233"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_90",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_90",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b62ee8d7493cabc19b697617702ccca3c637eb12434df32069d1e76f4dae6735"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_91",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_91",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fc25b1810d36847b19cd3d790b9f59475c59d54e61d02dd3e6f0f078a960095a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_92",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_92",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b5794133273fdfeccf5460d7c7b11c2ddddc60244558d902615401c63a6a48ed"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_93",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_93",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3eec0327b30f87a7e9a0642a8240f0862067106dc2d59a1dd0ee4583700a4c91"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_94",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_94",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5e99cc9a2d8d3b508d63cf2e434b20933f2e3b57fe86e2ef3ad39e5d90b6599d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_5/TcID_95",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_5/TcID_95",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "35f3c66d2a8c2588307fc073a22b6a6c657578a6c1d7c62310ae600605054266"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_100",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_100",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c6a6ecbec605a6c1f1669315d0a022975e04dcc594566b2eb4e208257098fdcb"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_101",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_101",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "166b40030a65b553999da189eb55c502d67ba0f81195a6e430eca5360cf061b6"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_102",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_102",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6f85313491962b273dc49a37eabd469780a7d1ea91f83d2cbb64fccb09750b5f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_103",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_103",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "11d60f4f8245784531ee617a019582395c9a54ee6a5e19234375415612b4189a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_104",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_104",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "de0016a06549ef7a834dc6981b3198dcaa2fd91aeec87b0433ff9a32ca6045db"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_105",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_105",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d88477b87200de4f48fe7ef7bfd8424825772519a0204571d316574f4012cf42"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_96",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_96",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f25811a54a86137d90505345c30ee97d6d019e5d0d20282ae10b8abf0c8ad63e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_97",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_97",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c47406869196234d010b4fc2879b03efe024ec3679cc6248dea1681aedf642d5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_98",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_98",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "92baec6576c0f383c79a9e1396e875dfffeff70d60219509feb7534e7b880842"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/encapDecap/TgID_6/TcID_99",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap/TgID_6/TcID_99",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "00f554eb0f8de5db80da940c27a6b0f9a5199f9fcbc0e1763ddb00b03768c18a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_1",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_1",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8c3379a4b194d278ffb422169b3f727faebb44282fd915a5fa066b3498b8f746"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_10",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_10",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "eb75daedaa8056748afebb55dc7f5daf305af0b2a444a5012cb11d36b467aac5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_11",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_11",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1c3b3e878a498496a80ed506032c985d13444a3c6b66d6fb3df24c1afecd294e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_12",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_12",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4dfe97a1dd99de02909d0e4ce0af5bafe9eb5ba8fc926a6fe3199c9a47a82039"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_13",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_13",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ae8333acfa6cbaefeadeaf9c56cecb0297d6db15ccd823f0328a9985708d128b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_14",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_14",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0a8029d333421b5b41c229769094d708a780364713e302aa17ab19833bda4851"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_15",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_15",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "413f71ecfe39e353196e3e4ce28eb521c2c263af5cd738d787c8dfe5dcf969a8"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_16",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_16",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "39fe510536840f1155d327515fc4468056c133d631534e9d25bc55985eec160c"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_17",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_17",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4535fa3748f709de7c9c6141b425cd7fc61f54ab54a50cca0f02b30f74bd7932"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_18",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_18",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f7382dddeffddc571ab53e0c11ed2cf8722cae4d0f051f53350479fef9fbafc0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_19",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_19",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "36f6b593a8b417f683f2cffdc6815d26ccd0dc742ca00408c9ed2b19ae540ede"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_2",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_2",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "be80876d0a448b96cc837d7793f65fa6cf141f2a0d8b188ce50f28db2ead064e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_20",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_20",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d0507d36ce256f568faa370a58dd3321e5c706942c247df6debcb549e0a75fce"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_21",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6dc93f06ceda45f2477f6daaf92930cfda29a56fb2da280bd8fe1a7d18986ab1"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_22",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d59aa7414e99d0d8ed915f1d4e5dd83ffee1459429bbb6f5bd55165e89f38c8e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_23",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "06d3bee496ee7d4f9292121f07c7bf53b65365f2c1fbc4a3cd91c1a19b63e33a"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_24",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "72d757f641c8f35f31bb48405240eef849b690fa3eb4edddf490071e4e6ea2ae"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_25",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c40d4c12a4e0e0e409d34c566b3101afa5b2fbc8b8c1339dfab3253afb34c290"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_3",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_3",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8274afd9fb3f17019f6314f925d6e2fd75ad70411d57dcd7cf0597b5105e4de0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_4",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_4",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c021f37727426f47a887f7d8694167a829b5cd747360d81251309694a5e868be"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_5",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_5",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fd029e3182e2ec8d167091ec3dd33d7b7b58b7c8fa9bb20a3bb14814bc3fe71b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_6",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_6",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "47fb2d5bdc189df7bd0a3e99288e9d3d8fa9ca49091955425b0a4c70542a213d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_7",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_7",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6f5176290b0fedb25a070968a243690b158846cd1042203f1f61596572c254ab"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_8",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_8",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "98c16c4bcd0a904ac922aac3b04a27f90bda64f8c642c30774b921a7400ba991"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_1/TcID_9",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_1/TcID_9",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0b6547338e750aaa2647ad186fdc826a5fedf8b54f46e26a4af9ef050e60c862"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_26",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "43d58aaa38c0e784bc20191507d07c5e8b5e82f6e7834fe7fa5843c5c1da19fd"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_27",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_27",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "392167408883707f74f377fe26891c7b0f3d6ad26cdacab465c29ce96d5aae3b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_28",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_28",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d2dff49699dfbfeca0c9a278b4a7165713660edcacec170580c5dbec6f905dcd"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_29",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b27c460c145332ec58af1bd3590a9e54f9155aa6f76af21068430444576b7de0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_30",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3d421912fce25417debfa1c2ad30ec7de86c2c6ec9bd12ecbd599f45ebfcdd0f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_31",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_31",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5d458d44206e74086f14fafb3524aaf7a5235de7b115b73967f92003cbccc03e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_32",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_32",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "15e0ce217db07d754dd8aa54ceee90ae49c53ba0e71a8a40be330fef6a15fc7c"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_33",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_33",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "64aaf006d7908105b15e2bb2a61283e040f22e8ab03374cbc1017993d96f6cea"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_34",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_34",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1474b7e189b92445d072acba24463a1b16180fe50bd0671479b4a8f1589c1a28"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_35",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_35",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a3f941bc53b39c7e0d7be044bc75b3b0a35bac083990eaa085853aa746142907"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_36",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_36",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6e147d2d52086a33df8541507166f044e979a861f5988fb0dd1a7d27f5377ae2"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_37",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_37",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e8df32ed05cf7a9bc57e6a02160e27b8c12d8617c78947d225735fbac84410b0"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_38",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_38",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4e95024bf781d324253e0982683ad98982d6573b70d03054098200a9a2bf56d7"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_39",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_39",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1870ec41aded3de3f382e5c911d150d65bf7e24424eba89740902a77a91b80ad"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_40",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_40",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "392eece4cf292c529ca0d362820fde13d974ad030a34d828aea0dcfb5fffa1e5"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_41",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_41",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dee4f08e7a4c1cefbaf586f9b3fb6c8e677e141e7f96d9d4549f6d91533e9d49"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_42",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_42",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e127c52f5e1456580b0eb0f8ea01536a6fbed2865a47e8734e0360325bfdb927"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_43",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_43",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5a590e71f43db50d07a4d4a6abf93de0cc7e4f4dd5729cd2cd8f7bc36a8438d3"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_44",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_44",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b87a8cdb77dafd6a8db66e0d8787cd2254fbf844c2d500a57ac68c3911879111"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_45",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_45",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d31bba7b66882ff988a5f32b87e90184234e5e6f851074342244d3e0b3fb01b4"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_46",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_46",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0df4c0261b024c985280d8b3a76cccfc10328a356d7252df4547986755a68b63"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_47",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_47",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7047d6ec7fe95d0df03e49c97fb7059e883541cc2410dccee6cfa2a77f4e38ae"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_48",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_48",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8ebb9a9e157608e8c67cbfa30e0105f4a054032dd1dc5ec96f4eef2824b3fd15"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_49",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_49",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "97e68a40ad73010939e4d61bbba5277eec45ff2e6baa4bb187ba91462d95e242"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_2/TcID_50",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_2/TcID_50",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fca9eacf3141422aefe57e34c8454ab7e52e0a93cb7d1a8c051dca0f10af432f"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_51",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_51",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "565dd275327d0864e69fd3d4a8784ded930bb0236ec4130a523dc846d1d66336"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_52",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_52",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "33edd36d91534b535df2a0f26e8e6d5d4a03f3f6a1009ed12b219c8b11e03749"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_53",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_53",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e4a5c75aa67b2c76ef6ca0935bee119feab9f025aa6a67c9006e1d44fc95450e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_54",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_54",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "414ec31d925a77362cf7460b17216271c044f35b560f14c3b61083d3743b23d3"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_55",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_55",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b4af3da8256cffeb63d8970ebbb3f86877916fd5d2b0c31a3344effb8532e163"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_56",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_56",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7042f0a1cef9db6f022fb43ec25f2c5aba83a32fc02ea10e1322f36d6b98419c"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_57",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_57",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "339aa89ddea28a8d0b9013703e351278638570eeaa6095abafb8db785d7437bc"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_58",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_58",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c5fbf5d8e64c3d76a7be45c8b806b4b63cdcb0ece77dcf1130497cdaf5ba1e33"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_59",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_59",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "db4ea1611a5932b8ac946ec4c6cb6574e1d4e29f9f67f329b2eab79b2ed0cbed"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_60",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_60",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fdfc1656ab0f3606344fe08297769785ce7b380c6860426b45363f6d73f796ec"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_61",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_61",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b55977701133bf86a2d9ce56f0565d9b94af63d150a2d9f544897cf9c49ce040"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_62",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_62",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "140bf0781fdd079b83fc46195900e5a7235f5eaaa5c48c5752c533270b3fe036"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_63",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_63",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9e12964c40e5c03c742d176572e54527e659e8588f1f5786e5fcb1535e33fe74"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_64",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_64",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1e23cba5e1dad759ac086e61b5d5b5e26ae2f298717bb34e4277583c7d82101b"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_65",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_65",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "26c3fe30f8621734f9704e152276b50dbaf198d4d61a234a0046bbd6d8d7071d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_66",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_66",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ee2c383646c707611c18531cb6ca0d5489f73c1fd27be7da7c9373367128a063"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_67",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_67",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2c31a84544925cb84277751aacda1ba1ecadc8ef57998b271b239efb082fdd8d"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_68",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_68",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bf99fa7d2d33d0cb0b0b6ffd199c7f01a4a1679edb11d833dd1cfd4c3a8120bc"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_69",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_69",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "29a9916c6d673f3547de67b5a70f83364af93a6d4095ece5239be3ad0cb8223e"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_70",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_70",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "03189cf26a8c3f91c7cea1f94383470a13eb338548911e00f8a8064da3f050e7"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_71",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_71",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "703b3973ac44f27c755c0de5796b1e816de813224ed4b356fe64b5f9828ba547"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_72",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_72",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "07eb99c16a0289ed534bba85a5dc8d1ea61d9fa609e7378d7756b9a17bac64ec"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_73",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_73",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "316578ffe6af4aad136dc7668d74db4e3dd3bed5ae76a7642a97f5c9f2082484"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_74",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_74",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "727c7cd58224f3170523a54783f285b860a1a64b64736249093ae2192c5c6813"
+    },
+    {
+      "id": "cloudflare__circl-470::TestACVP/keyGen/TgID_3/TcID_75",
+      "parent_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen",
+      "native_id": "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen/TgID_3/TcID_75",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "892ad618da8c1e8a0b52ee4c42940cb50a100dda1556886729a30d264e72c7aa"
+    }
+  ]
+}

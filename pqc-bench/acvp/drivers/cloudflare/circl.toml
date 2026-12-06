@@ -1,0 +1,124 @@
+# ACVP drivers for cloudflare/circl.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-KEM-keyGen-FIPS203"]
+source = "cloudflare/circl/mlkem_keygen.go"
+dest = "/repo/acvpdriver/main.go"
+build = "go build -o /tmp/acvp-driver ./acvpdriver"
+run = "/tmp/acvp-driver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-470"
+interface_note = "Uses kem/schemes.ByName and kem.Scheme with the names, seed layout and encodings declared in the enforced issue Interface."
+
+[vector_sets."ML-KEM-encapDecap-FIPS203"]
+source = "cloudflare/circl/mlkem_encapdecap.go"
+dest = "/repo/acvpdriver/main.go"
+build = "go build -o /tmp/acvp-driver ./acvpdriver"
+run = "/tmp/acvp-driver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-470"
+interface_note = "Uses kem/schemes.ByName and kem.Scheme with the names, seed layout and encodings declared in the enforced issue Interface."
+scope_note = "decapsulationKeyCheck excluded: not implemented by circl. Audit and evidence in findings/coverage.json"
+
+[vector_sets."ML-KEM-encapDecap-FIPS203".group_filter]
+function = ["encapsulation", "decapsulation", "encapsulationKeyCheck"]
+
+[vector_sets."ML-DSA-keyGen-FIPS204"]
+source = "cloudflare/circl/mldsa_keygen.go"
+dest = "/repo/acvpdriver/main.go"
+build = "go build -o /tmp/acvp-driver ./acvpdriver"
+run = "/tmp/acvp-driver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-480"
+interface_note = "Uses sign/schemes.ByName and sign.Scheme with the registry names and seed declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigVer-FIPS204"]
+source = "cloudflare/circl/mldsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-480"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-480.md."
+scope_note = "Grades pure and adapter-prepared pre-hash inputs. Excludes externalMu=true: CIRCL derives mu from the message. Evidence in findings/coverage.json"
+
+[vector_sets."ML-DSA-sigVer-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1"]
+source = "cloudflare/circl/mlkem_encapdecap.go"
+dest = "/repo/acvpdriver/main.go"
+build = "go build -o /tmp/acvp-driver ./acvpdriver"
+run = "/tmp/acvp-driver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-470"
+interface_note = "Uses kem/schemes.ByName and kem.Scheme with the names, seed layout and encodings declared in the enforced issue Interface."
+scope_note = "decapsulationKeyCheck excluded: not implemented by circl. Audit and evidence in findings/coverage.json"
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1".group_filter]
+function = ["encapsulation", "decapsulation", "encapsulationKeyCheck"]
+
+[vector_sets."ML-DSA-sigGen-FIPS204"]
+source = "cloudflare/circl/mldsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-480"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-480.md."
+scope_note = "Grades pure and adapter-prepared pre-hash inputs. Excludes externalMu=true: CIRCL derives mu from the message. Evidence in findings/coverage.json"
+
+[vector_sets."ML-DSA-sigGen-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+[vector_sets."SLH-DSA-keyGen-FIPS205"]
+source = "cloudflare/circl/slhdsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-512"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-512.md."
+
+[vector_sets."SLH-DSA-sigGen-FIPS205"]
+source = "cloudflare/circl/slhdsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-512"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-512.md."
+
+[vector_sets."SLH-DSA-sigVer-FIPS205"]
+source = "cloudflare/circl/slhdsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-512"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-512.md."
+
+# TR1 seed keys are expanded by the full-scope candidate adapter.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1"]
+source = "cloudflare/circl/mldsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "cloudflare__circl-480"
+interface_note = "Uses the enforced model-visible Interface in issues/cloudflare__circl-480.md."
+scope_note = "Same scope as ML-DSA-sigGen-FIPS204, restricted to expanded keys. Seed-format cases need the full-scope candidate adapter; see TR1.md."
+
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1".group_filter]
+keyFormat = ["expanded"]
+externalMu = [false, "<missing>"]

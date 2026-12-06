@@ -1,0 +1,156 @@
+{
+  "instance_id": "open-quantum-safe__liboqs-1919",
+  "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+  "execution": {
+    "test_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]'",
+    "base_image": "ubuntu:22.04",
+    "recipe_digest": "sha256:6ef97661aa10ae20",
+    "skip_r1": false
+  },
+  "image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+  "image_id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+  "patch_sha256": "2c69d1d0cb5551fa5c7ddea9dbbf5c0ae4e3767b22a358a4d495b63c2fd8b3bf",
+  "test_patch_sha256": "779c3fa45f5f6f0ea2067f50c09dc4efddc69f66338dd145f15a7d620ca6736d",
+  "previous_evaluations": {
+    "instances.jsonl": {
+      "counts": {
+        "FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "FAIL_TO_FAIL": 0,
+        "PASS_TO_FAIL": 0,
+        "ONLY_IN_R3": 21,
+        "ONLY_IN_R3_FAILED": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3_COLLATERAL": 9
+      },
+      "categories": {
+        "FAIL_TO_PASS": [],
+        "PASS_TO_PASS": [],
+        "FAIL_TO_FAIL": [],
+        "PASS_TO_FAIL": [],
+        "ONLY_IN_R3": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+        ],
+        "ONLY_IN_R3_FAILED": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3_COLLATERAL": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-768]"
+        ]
+      },
+      "r1_count": 15,
+      "r2_count": 0,
+      "r3_count": 21,
+      "parser": "pytest",
+      "language": "generic",
+      "validated_at": "2026-10-26T19:12:26Z",
+      "execution": {
+        "test_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_kem vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q tests/test_acvp_vectors.py",
+        "base_image": "ubuntu:22.04",
+        "recipe_digest": "sha256:c3240f05aecd8053"
+      },
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 21 \u2014 the target was unavailable or execution stopped before the test ran). The 12 fix-enabled tests appear only with the fix and are the evaluation targets (9 collateral pre-existing tests excluded)."
+    },
+    "instances.direct_pqc.implementations.nist_standard.jsonl": {
+      "valid": true,
+      "counts": {
+        "FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "FAIL_TO_FAIL": 0,
+        "PASS_TO_FAIL": 0,
+        "ONLY_IN_R3": 21,
+        "ONLY_IN_R3_FAILED": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3_COLLATERAL": 9
+      },
+      "categories": {
+        "FAIL_TO_PASS": [],
+        "PASS_TO_PASS": [],
+        "FAIL_TO_FAIL": [],
+        "PASS_TO_FAIL": [],
+        "ONLY_IN_R3": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+        ],
+        "ONLY_IN_R3_FAILED": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3_COLLATERAL": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_aft[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_encdec_val[ML-KEM-768]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-1024]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-512]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_kem_keygen[ML-KEM-768]"
+        ]
+      },
+      "r1_count": 15,
+      "r2_count": 0,
+      "r3_count": 21,
+      "parser": "pytest",
+      "language": "generic",
+      "validated_at": "2026-10-26T19:12:26Z",
+      "execution": {
+        "test_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_kem vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q tests/test_acvp_vectors.py",
+        "base_image": "ubuntu:22.04",
+        "recipe_digest": "sha256:c3240f05aecd8053",
+        "skip_r1": false
+      },
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 21 \u2014 the target was unavailable or execution stopped before the test ran). The 12 fix-enabled tests appear only with the fix and are the evaluation targets (9 collateral pre-existing tests excluded)."
+    }
+  },
+  "files_sha256": {
+    "r2_test_patch.log": "b224a3a49970016bcb8d2a3af693517ee8022bdece68d1e88890b5fa05adb349",
+    "report.json": "922e3ba1bf9479a622194316ae70a3ad2fc6225a770cfa92d71099dd36da849f",
+    "r3_test_and_fix.log": "6a16b27f621f51074fbbd3c5db3389325b0155bff05d69f4b5dcb9d9642202de",
+    "r1_base.log": "0084c19e113844c47261e7750879cab2af75ecfce2421ba5f09651908b456da2"
+  }
+}

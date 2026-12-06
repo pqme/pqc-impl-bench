@@ -1,0 +1,219 @@
+--- a/sign/mldsa/mldsa44/acvp_test.go
++++ b/sign/mldsa/mldsa44/acvp_test.go
+@@ -7,6 +7,7 @@
+ 	"compress/gzip"
+ 	"encoding/hex"
+ 	"encoding/json"
++"fmt"
+ 	"io"
+ 	"os"
+ 	"testing"
+@@ -135,6 +136,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Pk HexBytes `json:"pk"`
+ 					Sk HexBytes `json:"sk"`
+@@ -164,7 +167,10 @@
+ 				if !sk.Equal(sk2) {
+ 					t.Fatal("sk does not match")
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigGen":
+ 			var group struct {
+ 				TgID          int    `json:"tgId"`
+@@ -186,6 +192,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Signature HexBytes `json:"signature"`
+ 				}
+@@ -213,7 +221,10 @@
+ 					t.Fatalf("signature doesn't match: %x ≠ %x",
+ 						sig2, result.Signature)
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigVer":
+ 			var group struct {
+ 				TgID         int      `json:"tgId"`
+@@ -239,6 +250,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					TestPassed bool `json:"testPassed"`
+ 				}
+@@ -254,7 +267,10 @@
+ 				if passed2 != result.TestPassed {
+ 					t.Fatalf("verification %v ≠ %v", passed2, result.TestPassed)
+ 				}
+-			}
++
++})
++
++}
+ 		default:
+ 			t.Fatalf("unknown type %s for %s", abstractGroup.TestType, sub)
+ 		}
+--- a/sign/mldsa/mldsa65/acvp_test.go
++++ b/sign/mldsa/mldsa65/acvp_test.go
+@@ -7,6 +7,7 @@
+ 	"compress/gzip"
+ 	"encoding/hex"
+ 	"encoding/json"
++"fmt"
+ 	"io"
+ 	"os"
+ 	"testing"
+@@ -135,6 +136,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Pk HexBytes `json:"pk"`
+ 					Sk HexBytes `json:"sk"`
+@@ -164,7 +167,10 @@
+ 				if !sk.Equal(sk2) {
+ 					t.Fatal("sk does not match")
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigGen":
+ 			var group struct {
+ 				TgID          int    `json:"tgId"`
+@@ -186,6 +192,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Signature HexBytes `json:"signature"`
+ 				}
+@@ -213,7 +221,10 @@
+ 					t.Fatalf("signature doesn't match: %x ≠ %x",
+ 						sig2, result.Signature)
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigVer":
+ 			var group struct {
+ 				TgID         int      `json:"tgId"`
+@@ -239,6 +250,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					TestPassed bool `json:"testPassed"`
+ 				}
+@@ -254,7 +267,10 @@
+ 				if passed2 != result.TestPassed {
+ 					t.Fatalf("verification %v ≠ %v", passed2, result.TestPassed)
+ 				}
+-			}
++
++})
++
++}
+ 		default:
+ 			t.Fatalf("unknown type %s for %s", abstractGroup.TestType, sub)
+ 		}
+--- a/sign/mldsa/mldsa87/acvp_test.go
++++ b/sign/mldsa/mldsa87/acvp_test.go
+@@ -7,6 +7,7 @@
+ 	"compress/gzip"
+ 	"encoding/hex"
+ 	"encoding/json"
++"fmt"
+ 	"io"
+ 	"os"
+ 	"testing"
+@@ -135,6 +136,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Pk HexBytes `json:"pk"`
+ 					Sk HexBytes `json:"sk"`
+@@ -164,7 +167,10 @@
+ 				if !sk.Equal(sk2) {
+ 					t.Fatal("sk does not match")
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigGen":
+ 			var group struct {
+ 				TgID          int    `json:"tgId"`
+@@ -186,6 +192,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					Signature HexBytes `json:"signature"`
+ 				}
+@@ -213,7 +221,10 @@
+ 					t.Fatalf("signature doesn't match: %x ≠ %x",
+ 						sig2, result.Signature)
+ 				}
+-			}
++
++})
++
++}
+ 		case abstractGroup.TestType == "AFT" && sub == "sigVer":
+ 			var group struct {
+ 				TgID         int      `json:"tgId"`
+@@ -239,6 +250,8 @@
+ 			}
+ 
+ 			for _, test := range group.Tests {
++t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++
+ 				var result struct {
+ 					TestPassed bool `json:"testPassed"`
+ 				}
+@@ -254,7 +267,10 @@
+ 				if passed2 != result.TestPassed {
+ 					t.Fatalf("verification %v ≠ %v", passed2, result.TestPassed)
+ 				}
+-			}
++
++})
++
++}
+ 		default:
+ 			t.Fatalf("unknown type %s for %s", abstractGroup.TestType, sub)
+ 		}

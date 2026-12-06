@@ -1,0 +1,18 @@
+# Main correctness-setting run. Models are supplied per run by configs/experiments/paper-main.yaml
+# (or --models). Set global_cost_cap_usd before running (required; deliberately no default).
+run_name: correctness-main
+setting: correctness
+model: gpt-6.1-sol   # default when loaded alone; experiments set the model
+samples: 1
+spec_access: rag
+limits:
+  max_iterations: 150
+  wall_time_s: 10800
+  command_timeout_s: 1200
+  cost_per_instance_usd: 4.0
+retrieval:
+  max_k: 3
+  calls_per_instance: 25
+  images: true
+global_cost_cap_usd: null
+allow_pending_audit: false

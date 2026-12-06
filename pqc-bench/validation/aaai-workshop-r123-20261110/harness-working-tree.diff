@@ -1,0 +1,105 @@
+diff --git a/pqc-bench/pqc_bench/export/config.py b/pqc-bench/pqc_bench/export/config.py
+index f4d2f21..3860b65 100644
+--- a/pqc-bench/pqc_bench/export/config.py
++++ b/pqc-bench/pqc_bench/export/config.py
+@@ -102,9 +102,7 @@ INSTANCE_COLUMNS = [
+     "eval_targets",
+     "FAIL_TO_PASS", "ONLY_IN_R3", "PASS_TO_PASS", "FAIL_TO_FAIL", "PASS_TO_FAIL", "ONLY_IN_R2",
+     "additions", "deletions", "changed_files",
+-    # "valid",
+     # "validated_at",
+-    # "remark",
+     # "annotated",
+     # "annotation_source",
+     "problem_statement_sufficient",
+diff --git a/pqc-bench/pqc_bench/export/rows.py b/pqc-bench/pqc_bench/export/rows.py
+index f82b677..2610d51 100644
+--- a/pqc-bench/pqc_bench/export/rows.py
++++ b/pqc-bench/pqc_bench/export/rows.py
+@@ -59,9 +59,7 @@ def instance_rows(instances: list[dict], annotations: dict, lang_map: dict) -> l
+             "additions": r.get("additions"),
+             "deletions": r.get("deletions"),
+             "changed_files": r.get("changedFiles"),
+-            "valid": pb.get("valid"),
+             "validated_at": pb.get("validated_at"),
+-            "remark": pb.get("remark", ""),
+             "annotated": "yes" if ann else "no",
+             "annotation_source": (ann or {}).get("_source", ""),
+         }
+diff --git a/pqc-bench/pqc_bench/manifest.py b/pqc-bench/pqc_bench/manifest.py
+index f8c14f7..715b886 100644
+--- a/pqc-bench/pqc_bench/manifest.py
++++ b/pqc-bench/pqc_bench/manifest.py
+@@ -14,8 +14,7 @@ Each promoted row keeps every field of the source row, except:
+   - a `pqc_bench` block records validity, counts, phase sizes, recipe, and time.
+ 
+ For now the row is a full superset of the source (including the build-time blobs
+-`rawPullFiles` / `raw_patch`), but evaluation recognizes the `pqc_bench.valid`
+-marker and uses the frozen `patch` / `test_patch` rather than rebuilding them.
++`rawPullFiles` / `raw_patch`), but evaluation recognizes the complete `pqc_bench` validation metadata and uses the frozen `patch` / `test_patch` rather than rebuilding them.
+ `_DROP_FIELDS` is the hook to prune redundant provenance fields later.
+ 
+ Rows are keyed by `instance_id` and kept sorted for stable diffs.
+@@ -108,6 +107,8 @@ def promote(
+     base_image, recipe_digest) so a frozen row can be re-executed from the JSONL
+     alone; pass None only for legacy re-freezes where it is unavailable.
+     """
++    if summary.get("valid") is not True:
++        raise ValueError("Cannot promote an invalid validation report")
+     cats = summary["categories"]
+     # The evaluation targets are tests that pass with the fix but not without it:
+     # FAIL_TO_PASS (failed in R2) plus the *fix-enabled* ONLY_IN_R3 tests (couldn't
+@@ -127,12 +128,12 @@ def promote(
+     entry["FAIL_TO_PASS"] = cats["FAIL_TO_PASS"] + fix_enabled_targets(cats)
+     entry["PASS_TO_PASS"] = cats["PASS_TO_PASS"]
+     entry["pqc_bench"] = {
+-        "valid": summary["valid"],
+-        "counts": summary["counts"],
+-        # Full category lists (not just counts), so the frozen classification is
+-        # reconstructable without rerunning: FAIL_TO_PASS/PASS_TO_PASS/FAIL_TO_FAIL/
+-        # PASS_TO_FAIL/ONLY_IN_R3/ONLY_IN_R2 (+ ONLY_IN_R3_COLLATERAL).
+-        "categories": cats,
++        # Collateral remains an internal validation diagnostic. Approved target
++        # lists above are computed before omitting it from published metadata.
++        "counts": {k: v for k, v in summary["counts"].items()
++                   if k != "ONLY_IN_R3_COLLATERAL"},
++        "categories": {k: v for k, v in cats.items()
++                       if k != "ONLY_IN_R3_COLLATERAL"},
+         "r1_count": summary["r1_count"],
+         "r2_count": summary["r2_count"],
+         "r3_count": summary["r3_count"],
+@@ -144,7 +145,7 @@ def promote(
+     # the frozen result was produced with. Lets a consumer re-run the instance from
+     # the JSONL alone (or detect recipe drift) rather than trusting stale counts.
+     if execution:
+-        entry["pqc_bench"]["execution"] = execution
+-    if summary.get("remark"):
+-        entry["pqc_bench"]["remark"] = summary["remark"]
++        entry["pqc_bench"]["execution"] = {
++            k: v for k, v in execution.items() if k != "skip_r1"
++        }
+     return _upsert(manifest, entry)
+diff --git a/pqc-bench/pqc_bench/patching.py b/pqc-bench/pqc_bench/patching.py
+index 51f60e3..74749aa 100644
+--- a/pqc-bench/pqc_bench/patching.py
++++ b/pqc-bench/pqc_bench/patching.py
+@@ -92,7 +92,18 @@ _BUILDERS: dict[str, Callable[[dict, "Recipe"], tuple[str, str]]] = {
+ def build_patches(row: dict, recipe: "Recipe") -> tuple[str, str]:
+     """Return (fix_patch, test_patch) for `row`, per `recipe.language`."""
+     benchmark = row.get("pqc_bench")
+-    if isinstance(benchmark, dict) and benchmark.get("valid") is True:
++    # Published rows carry the complete validation record instead of a valid
++    # flag. Accept legacy valid=True rows; never freeze an explicit failure or
++    # an incomplete candidate record merely because it has a pqc_bench block.
++    validated_fields = {
++        "counts", "categories", "r1_count", "r2_count", "r3_count",
++        "parser", "language", "validated_at",
++    }
++    frozen = isinstance(benchmark, dict) and (
++        benchmark.get("valid") is True
++        or ("valid" not in benchmark and validated_fields <= benchmark.keys())
++    )
++    if frozen:
+         # A promoted benchmark row already contains the exact split that passed
+         # R1/R2/R3. Keep it immutable even though rawPullFiles are retained for
+         # provenance and splitter development.

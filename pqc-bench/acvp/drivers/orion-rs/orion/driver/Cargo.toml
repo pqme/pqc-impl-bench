@@ -1,0 +1,15 @@
+[package]
+name = "orion-ml-kem-acvp"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Built outside the orion workspace against the patched checkout in /repo.
+# Only orion's normal dependencies are needed, and the image's offline cargo
+# cache already holds them; the workspace's new dev-dependencies are not.
+[dependencies]
+orion = { path = "/repo" }
+hex = "0.4"
+serde_json = "1"
+
+[workspace]

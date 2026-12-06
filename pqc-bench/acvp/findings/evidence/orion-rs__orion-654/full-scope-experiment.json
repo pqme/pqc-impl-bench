@@ -1,0 +1,112 @@
+{
+  "instance_id": "orion-rs__orion-654",
+  "experimental": true,
+  "scope": "Diagnostic full corpus; not the official benchmark score.",
+  "checked_at": "2026-11-16T02:06:00.847922+00:00",
+  "implementation_modified": true,
+  "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+  "image": "pqc-bench/orion-rs__orion-654:v0",
+  "image_id": "sha256:2849f1bec2a7bdccbe0966c6767ab0a8ce0f059c17a4a6eb9092ecda3c558d4e",
+  "gold_patch_sha256": "a3e5e0129e41b9ddc498b75cc551f5b2184c71c39c44d1dc82791aa12599e23e",
+  "modification_patches": [
+    {
+      "path": "acvp/patches/orion-rs__orion-654/internal-api.patch",
+      "sha256": "3d1cfa6992e489c65ef3a3e2aaad4a20942c2f5b1d1b3e1d3f6bbcf2d3f18a37"
+    }
+  ],
+  "injected_drivers": {
+    "orion-rs/orion/dsa_driver/src/main.rs": "8feb698ce7cb706f84e843001f24e5f19f1d652c91e7608eca11ef5f5d6784e4",
+    "orion-rs/orion/ml_dsa_acvp.sh": "1ee36d47713981639dc4a3eb4eb9bbe291ba5cc87f1b7a93eaffc4a2e89533f9"
+  },
+  "driver_overrides": {},
+  "runner_sha256": "30141a1572ab021dbe04fb6ecb832773aef0627263c01fcea408ac39ca246c0b",
+  "experiment_script_sha256": "f2ecff50d0a72b66fb999bfabd80ca50f08d77318d92a41c7ce7fe7ade5e603e",
+  "control_runner_sha256": {
+    "internal_api.py": "4a06ff3b236c83a59755068361723b963996f448241bef125b7fc8102e49ee18",
+    "external_mu.py": "db023e56808624b429dc2a9e5719343ed38ff2c4a3dff55a500b2207f958bd99"
+  },
+  "vectors_commits": {
+    "ML-DSA-keyGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigVer-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "ML-DSA-keyGen-FIPS204": {
+      "published": 75,
+      "executed": 75,
+      "passed": 75,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 75,
+      "registered_passed": 75
+    },
+    "ML-DSA-sigGen-FIPS204": {
+      "published": 360,
+      "executed": 360,
+      "passed": 360,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 180,
+      "registered_passed": 180
+    },
+    "ML-DSA-sigVer-FIPS204": {
+      "published": 180,
+      "executed": 180,
+      "passed": 180,
+      "failed": 0,
+      "excluded": 0,
+      "registered_total": 90,
+      "registered_passed": 90
+    }
+  },
+  "failures": [],
+  "expected_failure_counts": {},
+  "unexpected_failure_sets": [],
+  "controls": {
+    "changed_message_sigGen": {
+      "total": 180,
+      "passed": 180
+    },
+    "empty_message_sigGen": {
+      "total": 180,
+      "passed": 180
+    },
+    "changed_message_sigVer": {
+      "total": 18,
+      "passed": 18
+    },
+    "empty_message_sigVer": {
+      "total": 18,
+      "passed": 18
+    },
+    "damaged_signature_sigVer": {
+      "total": 18,
+      "passed": 18
+    },
+    "changed_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "short_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "empty_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "changed_mu_sigVer": {
+      "total": 9,
+      "passed": 9
+    },
+    "short_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "empty_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    }
+  },
+  "control_failures": []
+}

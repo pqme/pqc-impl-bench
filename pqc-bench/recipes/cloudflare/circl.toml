@@ -1,0 +1,29 @@
+# Recipe for cloudflare/circl. Rationale and per-instance notes: circl.md
+base_image = "golang:1.24-bookworm"
+system_packages = ["git", "ca-certificates"]
+build_commands = [
+  "GOTOOLCHAIN=auto go build ./sign/mldsa/... || true",
+]
+test_command = "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem"
+parser = "go"
+
+[instances.cloudflare__circl-470]
+build_commands = [
+  "GOTOOLCHAIN=auto go mod download",
+]
+test_command = "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem"
+full_test_command = "GOTOOLCHAIN=auto go test -json -timeout 1800s ./..."
+
+[instances.cloudflare__circl-512]
+build_commands = [
+  "GOTOOLCHAIN=auto go mod download",
+]
+test_command = "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa"
+full_test_command = "GOTOOLCHAIN=auto go test -json -timeout 1800s ./..."
+
+[instances.cloudflare__circl-480]
+build_commands = [
+  "GOTOOLCHAIN=auto go mod download",
+]
+test_command = "GOTOOLCHAIN=auto go test -json -timeout 1800s -run TestACVP ./sign/mldsa/..."
+full_test_command = "GOTOOLCHAIN=auto go test -json -timeout 1800s ./..."

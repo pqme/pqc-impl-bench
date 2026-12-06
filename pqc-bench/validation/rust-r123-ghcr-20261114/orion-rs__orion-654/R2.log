@@ -1,0 +1,118 @@
+=== ["git", "rev-parse", "HEAD"] ===
+dd581c57e76a7f64e3f728cbb9aee6a6da591660
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+7a70641a8e139a1ae1cfebc3d7ef387da94d88a723b579d58bfdf67ba5f36036  /tmp/test.patch
+a3e5e0129e41b9ddc498b75cc551f5b2184c71c39c44d1dc82791aa12599e23e  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["sha256sum", "tests/dsa/mldsa/nist_mldsa_keygen.rs"] ===
+46087555cc97cbefe50d382b0025bb25f765dd4a3c4dffc7903f57e8047bd6cc  tests/dsa/mldsa/nist_mldsa_keygen.rs
+
+=== ["sha256sum", "tests/test_data/third_party/nist/ML-DSA/ml_dsa_keygen_internalProjection.json"] ===
+e67ee6540d40e11506c3c4e3b1f79fc1cefcd49820db99fc61f87cc8ba463baf  tests/test_data/third_party/nist/ML-DSA/ml_dsa_keygen_internalProjection.json
+
+=== ["sha256sum", "tests/dsa/mldsa/nist_mldsa_siggen.rs"] ===
+03d85e987556b4bd8a9e2d590dba4bf6ee932b302495286040cc6eb5fc223a8a  tests/dsa/mldsa/nist_mldsa_siggen.rs
+
+=== ["sha256sum", "tests/test_data/third_party/nist/ML-DSA/ml_dsa_siggen_internalProjection.json"] ===
+72dcaf5f69853ca267ccd16af9cb40949786aca0fcfbf05d1ebeba132b93af22  tests/test_data/third_party/nist/ML-DSA/ml_dsa_siggen_internalProjection.json
+
+=== ["sha256sum", "tests/dsa/mldsa/nist_mldsa_sigver.rs"] ===
+ab460e8a44c9cf7ba64f516a9d5db6e8f108324c93b27483c8237bf858481782  tests/dsa/mldsa/nist_mldsa_sigver.rs
+
+=== ["sha256sum", "tests/test_data/third_party/nist/ML-DSA/ml_dsa_sigver_internalProjection.json"] ===
+a41362abd3391b4858cf5d04556b6662881b0ac90eebf886c5c7271b0baf69d5  tests/test_data/third_party/nist/ML-DSA/ml_dsa_sigver_internalProjection.json
+
+=== ["git", "apply", "--check", "/tmp/pqc-reporting.patch"] ===
+
+=== ["git", "apply", "/tmp/pqc-reporting.patch"] ===
+
+=== ["cargo", "fetch"] ===
+ Downloading crates ...
+  Downloaded windows-link v0.2.1
+  Downloaded winapi-util v0.1.11
+  Downloaded r-efi v6.0.0
+  Downloaded crunchy v0.2.4
+  Downloaded wasm-bindgen-macro v0.2.129
+  Downloaded futures-core v0.3.34
+  Downloaded futures-task v0.3.34
+  Downloaded wasm-bindgen-shared v0.2.129
+  Downloaded rustversion v1.0.23
+  Downloaded slab v0.4.12
+  Downloaded pin-project-lite v0.2.17
+  Downloaded once_cell v1.21.4
+  Downloaded wasm-bindgen v0.2.129
+  Downloaded js-sys v0.3.106
+  Downloaded bumpalo v3.20.3
+  Downloaded wasm-bindgen-macro-support v0.2.129
+  Downloaded futures-util v0.3.34
+  Downloaded web-sys v0.3.106
+  Downloaded winapi v0.3.9
+  Downloaded windows-sys v0.61.2
+  Downloaded winapi-i686-pc-windows-gnu v0.4.0
+  Downloaded winapi-x86_64-pc-windows-gnu v0.4.0
+
+=== ["sha256sum", "Cargo.lock"] ===
+cda682a4d927700c3de629a4293314683b4632dd87c93e8d8231ca74f4b903c9  Cargo.lock
+
+=== ["bash", "-c", "cargo test --offline --test mod 'dsa::mldsa::nist_' --no-run"] ===
+   Compiling orion v0.18.0 (/repo)
+error[E0432]: unresolved import `orion::hazardous::dsa`
+ --> tests/dsa/mldsa/nist_mldsa_keygen.rs:5:16
+  |
+5 |     hazardous::dsa::{mldsa44, mldsa65, mldsa87},
+  |                ^^^ could not find `dsa` in `hazardous`
+
+error[E0432]: unresolved import `orion::hazardous::dsa`
+ --> tests/dsa/mldsa/nist_mldsa_siggen.rs:3:23
+  |
+3 | use orion::hazardous::dsa::{mldsa44, mldsa65, mldsa87};
+  |                       ^^^ could not find `dsa` in `hazardous`
+
+error[E0433]: cannot find `dsa` in `hazardous`
+   --> tests/dsa/mldsa/c2sp_wycheproof.rs:61:35
+    |
+ 61 |             use orion::hazardous::dsa::$ml::{
+    |                                   ^^^ could not find `dsa` in `hazardous`
+...
+292 | wycheproof_mldsa!(mldsa44, mldsa44, "44");
+    | ----------------------------------------- in this macro invocation
+    |
+    = note: this error originates in the macro `wycheproof_mldsa` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0433]: cannot find `dsa` in `hazardous`
+   --> tests/dsa/mldsa/c2sp_wycheproof.rs:61:35
+    |
+ 61 |             use orion::hazardous::dsa::$ml::{
+    |                                   ^^^ could not find `dsa` in `hazardous`
+...
+293 | wycheproof_mldsa!(mldsa65, mldsa65, "65");
+    | ----------------------------------------- in this macro invocation
+    |
+    = note: this error originates in the macro `wycheproof_mldsa` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0433]: cannot find `dsa` in `hazardous`
+   --> tests/dsa/mldsa/c2sp_wycheproof.rs:61:35
+    |
+ 61 |             use orion::hazardous::dsa::$ml::{
+    |                                   ^^^ could not find `dsa` in `hazardous`
+...
+294 | wycheproof_mldsa!(mldsa87, mldsa87, "87");
+    | ----------------------------------------- in this macro invocation
+    |
+    = note: this error originates in the macro `wycheproof_mldsa` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0432]: unresolved import `orion::hazardous::dsa`
+ --> tests/dsa/mldsa/nist_mldsa_sigver.rs:3:23
+  |
+3 | use orion::hazardous::dsa::{mldsa44, mldsa65, mldsa87};
+  |                       ^^^ could not find `dsa` in `hazardous`
+
+Some errors have detailed explanations: E0432, E0433.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `orion` (test "mod") due to 6 previous errors
+
+PQC_CASE_EVENT {"event": "run_start", "catalog_sha256": "95007975628bd4028f19979944a450111dedf1207a58ce5d27b134660fca03a2"}
+PQC_CASE_EVENT {"event":"run_end"}

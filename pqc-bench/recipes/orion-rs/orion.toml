@@ -1,0 +1,14 @@
+# Recipe for orion-rs/orion. Rationale and per-instance notes: orion.md
+base_image = "rust:slim"
+system_packages = ["git", "ca-certificates"]
+build_commands = [
+  "cargo build --tests || true",
+]
+test_command = "cargo test --test mod 'kem::mlkem::nist_' -- --test-threads=1"
+full_test_command = "cargo test --all-features --no-fail-fast -- --test-threads=1"
+parser = "cargo"
+language = "rust"
+
+[instances.orion-rs__orion-654]
+test_command = "cargo test --test mod 'dsa::mldsa::nist_' -- --test-threads=1"
+full_test_command = "cargo test --test mod 'dsa::mldsa' -- --test-threads=1"

@@ -1,0 +1,38 @@
+# ACVP drivers for randombit/botan.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-KEM-encapDecap-FIPS203"]
+source = "randombit/botan/ml_kem_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "randombit__botan-3893"
+interface_note = "Uses Botan's KyberMode, key constructors, check_key and KEM operations as declared in the enforced issue Interface."
+scope_note = "Expanded-dk cases excluded: Botan imports only 64-byte seed private keys. Evidence in findings/coverage.json"
+
+[vector_sets."ML-KEM-encapDecap-FIPS203".group_filter]
+function = ["encapsulation", "encapsulationKeyCheck"]
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1"]
+source = "randombit/botan/ml_kem_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "randombit__botan-3893"
+interface_note = "Uses Botan's KyberMode, key constructors, check_key and KEM operations as declared in the enforced issue Interface."
+scope_note = "Expanded-dk cases excluded: Botan imports only 64-byte seed private keys. Evidence in findings/coverage.json"
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1".group_filter]
+function = ["encapsulation", "encapsulationKeyCheck", "decapsulation"]
+keyFormat = ["seed", "<missing>"]
+
+[vector_sets."ML-KEM-keyGen-FIPS203"]
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "randombit__botan-3893"
+interface_note = "Registered as unsupported; the instance's contract is the enforced issue Interface."
+unsupported_reason = "Expanded dk output is unavailable through Botan's public API. Evidence in findings/coverage.json"

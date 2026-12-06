@@ -1,0 +1,18 @@
+[package]
+name = "ml-dsa-acvp"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Built outside the signatures workspace against the patched checkout in /repo.
+# Cargo.lock pins every crate; fetch_acvp_deps.py vendors them, because the
+# image's offline cargo cache lacks the ones the patched ml-dsa needs.
+[dependencies]
+ml-dsa = { path = "/repo/ml-dsa" }
+hex = "0.4"
+serde_json = "1"
+# FIPS 204 Algorithms 4 and 5 pre-hash inputs are prepared by this driver.
+sha2 = "0.10"
+sha3 = "0.10"
+
+[workspace]

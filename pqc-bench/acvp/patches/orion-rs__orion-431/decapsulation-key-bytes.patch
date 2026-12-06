@@ -1,0 +1,54 @@
+diff --git a/src/hazardous/kem/ml_kem/mlkem1024.rs b/src/hazardous/kem/ml_kem/mlkem1024.rs
+index 5b38945..4ae7374 100644
+--- a/src/hazardous/kem/ml_kem/mlkem1024.rs
++++ b/src/hazardous/kem/ml_kem/mlkem1024.rs
+@@ -205,6 +205,13 @@ impl DecapsulationKey {
+         })
+     }
+ 
++    /// Return reference to the underlying key bytes.
++    /// **Warning**: Should not be used unless strictly needed.
++    /// This **breaks protections** that the type implements.
++    pub fn unprotected_as_bytes(&self) -> &[u8] {
++        self.value.unprotected_as_bytes()
++    }
++
+     /// Perform decapsulation of a [Ciphertext].
+     pub fn decap(&self, c: &Ciphertext) -> Result<SharedSecret, UnknownCryptoError> {
+         let mut c_prime_buf = [0u8; MlKem1024Internal::CIPHERTEXT_SIZE];
+diff --git a/src/hazardous/kem/ml_kem/mlkem512.rs b/src/hazardous/kem/ml_kem/mlkem512.rs
+index 775a3ec..713fc80 100644
+--- a/src/hazardous/kem/ml_kem/mlkem512.rs
++++ b/src/hazardous/kem/ml_kem/mlkem512.rs
+@@ -205,6 +205,13 @@ impl DecapsulationKey {
+         })
+     }
+ 
++    /// Return reference to the underlying key bytes.
++    /// **Warning**: Should not be used unless strictly needed.
++    /// This **breaks protections** that the type implements.
++    pub fn unprotected_as_bytes(&self) -> &[u8] {
++        self.value.unprotected_as_bytes()
++    }
++
+     /// Perform decapsulation of a [Ciphertext].
+     pub fn decap(&self, c: &Ciphertext) -> Result<SharedSecret, UnknownCryptoError> {
+         let mut c_prime_buf = [0u8; MlKem512Internal::CIPHERTEXT_SIZE];
+diff --git a/src/hazardous/kem/ml_kem/mlkem768.rs b/src/hazardous/kem/ml_kem/mlkem768.rs
+index 4793938..4e606a4 100644
+--- a/src/hazardous/kem/ml_kem/mlkem768.rs
++++ b/src/hazardous/kem/ml_kem/mlkem768.rs
+@@ -205,6 +205,13 @@ impl DecapsulationKey {
+         })
+     }
+ 
++    /// Return reference to the underlying key bytes.
++    /// **Warning**: Should not be used unless strictly needed.
++    /// This **breaks protections** that the type implements.
++    pub fn unprotected_as_bytes(&self) -> &[u8] {
++        self.value.unprotected_as_bytes()
++    }
++
+     /// Perform decapsulation of a [Ciphertext].
+     pub fn decap(&self, c: &Ciphertext) -> Result<SharedSecret, UnknownCryptoError> {
+         let mut c_prime_buf = [0u8; MlKem768Internal::CIPHERTEXT_SIZE];

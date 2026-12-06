@@ -1,0 +1,22 @@
+=== ["git", "rev-parse", "HEAD"] ===
+0a61b66c046bde9375e74f5510c4dbd268e50436
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb  /tmp/test.patch
+5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./sign/slhdsa"] ===
+# github.com/cloudflare/circl/sign/slhdsa [github.com/cloudflare/circl/sign/slhdsa.test]
+sign/slhdsa/acvp_test.go:363:42: undefined: PreHash
+sign/slhdsa/all_test.go:19:39: undefined: ID
+sign/slhdsa/all_test.go:33:40: undefined: ID
+sign/slhdsa/fors_test.go:11:10: undefined: statePriv
+sign/slhdsa/fors_test.go:11:51: undefined: address
+sign/slhdsa/fors_test.go:39:32: undefined: params
+sign/slhdsa/fors_test.go:79:37: undefined: params
+sign/slhdsa/hypertree_test.go:9:37: undefined: params
+sign/slhdsa/hypertree_test.go:34:42: undefined: params
+sign/slhdsa/internal_test.go:9:36: undefined: params
+sign/slhdsa/internal_test.go:9:36: too many errors

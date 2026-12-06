@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Run outputs (predictions, trajectories, grades, gates, reports)
+/out/
+
+# Imported spec documents are large binaries; specs.lock.json pins their hashes.
+/specs/*
+!/specs/specs.lock.json
+!/specs/README.md
+
+# Local check and service logs
+/out-*.log

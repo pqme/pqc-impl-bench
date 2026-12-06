@@ -1,0 +1,71 @@
+{
+  "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:51:18+00:00",
+  "focused": {
+    "command": "cargo test --test mod 'dsa::mldsa::nist_' -- --test-threads=1",
+    "phase_exit_codes": {
+      "r1_base": 0,
+      "r2_test_patch": 101,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+          "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+          "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 3,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "orion-rs__orion-654",
+      "number": 654,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 3,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "orion-rs/orion",
+      "scraper_FAIL_TO_PASS": [
+        "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+        "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+        "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/orion-rs__orion-654/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-92a8cac91dbbdd3e-aaai-20261110",
+  "image": {
+    "created": "2026-10-26T22:05:31.655434334-05:00",
+    "id": "sha256:5be321f9284ec9a97ce55af4d293187e7e7f26712b94868006b44488f5a1383e",
+    "repo_digests": [],
+    "size": 1922731376
+  },
+  "instance_id": "orion-rs__orion-654",
+  "local_image": "pqc-bench/orion-rs__orion-654:v0",
+  "recipe_digest": "sha256:92a8cac91dbbdd3e",
+  "started_at": "2026-11-11T00:50:50+00:00",
+  "status": "complete",
+  "targets_match": true
+}

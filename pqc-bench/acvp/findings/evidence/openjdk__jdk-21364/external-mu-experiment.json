@@ -1,0 +1,65 @@
+{
+  "instance_id": "openjdk__jdk-21364",
+  "experimental": true,
+  "scope": "Modified JDK with external-mu overloads; NOT frozen gold conformance.",
+  "checked_at": "2026-11-02T17:44:29.893518+00:00",
+  "image": "pqc-bench/openjdk__jdk-21364:v0",
+  "image_id": "sha256:f62f15e98407db33237864d7456d1660c607fa4404b96575dc024bd3655a78ac",
+  "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+  "gold_patch_sha256": "4728e867a0aaab727e351fcf5b2c51bed501903ae72a8c2e12d1afa39622bc30",
+  "acvp_patch": "acvp/patches/openjdk__jdk-21364/external-mu.patch",
+  "hook_sha256": "6d6d650bfb969f928f4a87715505887d6cbf863150794e987596fc33279ec67b",
+  "experiment_script_sha256": "2e6a5edb48447b5a37505f4627694fe31dd5b7edb5f09a1cd61cdb8fa9374ebe",
+  "vectors_commits": {
+    "ML-DSA-keyGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigVer-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "adapter_hash": {
+      "total": 72,
+      "passed": 72
+    },
+    "adapter_rejects_unknown_hash": {
+      "total": 1,
+      "passed": 1
+    },
+    "adapter_rejects_long_context": {
+      "total": 1,
+      "passed": 1
+    },
+    "unchanged_scope_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "unchanged_scope_sigGen": {
+      "total": 270,
+      "passed": 270
+    },
+    "external_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "changed_mu_signature": {
+      "total": 90,
+      "passed": 90
+    },
+    "rejects_short_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "unchanged_scope_sigVer": {
+      "total": 135,
+      "passed": 135
+    },
+    "external_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "rejects_short_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    }
+  },
+  "failures": []
+}

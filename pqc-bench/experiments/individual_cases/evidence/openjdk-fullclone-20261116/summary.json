@@ -1,0 +1,63 @@
+{
+  "reference": [
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "image_id": "sha256:4dcbc99dcb4e1ce779832e5c30d88195cf0fac923536f49fe29a6e04beb1e2d7",
+      "R1_state": "INCOMPLETE",
+      "R2_state": "INCOMPLETE",
+      "R3_state": "COMPLETE",
+      "R1_counts": {
+        "NOT_RUN": 180
+      },
+      "R2_counts": {
+        "NOT_RUN": 180
+      },
+      "R3_counts": {
+        "PASSED": 180
+      },
+      "grading_targets": {
+        "FAIL_TO_PASS": 180,
+        "PASS_TO_PASS": 0
+      }
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "image_id": "sha256:8578134e4354b10b81c007f5b6098715fc4a69cf149fca331ed6f9889c58b935",
+      "R1_state": "INCOMPLETE",
+      "R2_state": "INCOMPLETE",
+      "R3_state": "COMPLETE",
+      "R1_counts": {
+        "NOT_RUN": 180
+      },
+      "R2_counts": {
+        "NOT_RUN": 180
+      },
+      "R3_counts": {
+        "PASSED": 180
+      },
+      "grading_targets": {
+        "FAIL_TO_PASS": 180,
+        "PASS_TO_PASS": 0
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "state": "INCOMPLETE",
+      "counts": {
+        "FAILED": 1,
+        "NOT_RUN": 179
+      }
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "state": "INCOMPLETE",
+      "counts": {
+        "PASSED": 105,
+        "FAILED": 1,
+        "NOT_RUN": 74
+      }
+    }
+  ]
+}

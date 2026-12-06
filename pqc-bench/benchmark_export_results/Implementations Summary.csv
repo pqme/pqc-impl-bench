@@ -1,0 +1,78 @@
+Totals,
+Integrated instances,14
+Unique repositories,9
+Unique implementation languages,7
+Median instances / repository,1
+Maximum instances / repository,3
+
+By language,
+C,3
+Go,3
+Rust,3
+Java,2
+C++,1
+Pascal,1
+V,1
+
+By repo,
+cloudflare/circl,3
+open-quantum-safe/liboqs,2
+openjdk/jdk,2
+orion-rs/orion,2
+RustCrypto/signatures,1
+Xor-el/CryptoLib4Pascal,1
+openssl/openssl,1
+randombit/botan,1
+vlang/v,1
+
+By parser,
+cargo,3
+go,3
+jtreg,2
+pytest,2
+botan,1
+fpcunit,1
+openssl-tap,1
+vtest,1
+
+By test scope,
+focused,14
+
+By PQC algorithm/family,
+ML-DSA,8
+ML-KEM,6
+SLH-DSA,3
+
+By PQC relation,
+implements,14
+
+By NIST revision status,
+final-fips,14
+
+Whole PR / commit,
+Instances with statistics,14
+Total changed_files,1290
+Median changed_files,40.5
+Total additions,229828
+Median additions,4669.0
+Total deletions,8913
+Median deletions,43.0
+
+Gold patch,
+Instances with statistics,14
+Total changed_files,880
+Median changed_files,25.0
+Total additions,95228
+Median additions,2891.0
+Total deletions,6367
+Median deletions,42.5
+
+Test patch,
+Instances with statistics,14
+Total changed_files,412
+Median changed_files,11.0
+Total additions,134596
+Median additions,1971.0
+Total deletions,2546
+Median deletions,4.0
+

@@ -1,0 +1,4 @@
+{
+  "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap": "PASSED",
+  "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap": "PASSED"
+}

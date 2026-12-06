@@ -1,0 +1,11 @@
+{
+  "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-1024": "PASSED",
+  "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-512": "PASSED",
+  "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-768": "PASSED",
+  "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-1024": "PASSED",
+  "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-512": "PASSED",
+  "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-768": "PASSED",
+  "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-1024": "PASSED",
+  "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-512": "PASSED",
+  "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-768": "PASSED"
+}

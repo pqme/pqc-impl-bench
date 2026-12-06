@@ -1,0 +1,69 @@
+{
+  "instance_id": "cloudflare__circl-480",
+  "experimental": true,
+  "scope": "Modified build with external-mu entry points; NOT frozen gold conformance.",
+  "checked_at": "2026-11-03T00:23:49.191861+00:00",
+  "image": "pqc-bench/cloudflare__circl-480:v0",
+  "image_id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+  "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+  "gold_patch_sha256": "c3dd44f9470b992ca3a7219f54cacded8cc56bafcf0ac4d0acae4cbdd80fb9d2",
+  "acvp_patch": "acvp/patches/cloudflare__circl-480/external-mu.patch",
+  "patch_sha256": "5ee5cd7acb2abd5cca0b3cca7a2e364395e569d718ba52b4d008b0c2c441f568",
+  "injected_drivers": {
+    "cloudflare/circl/mldsa_acvp_test.go": "b4b9e274f2013f7d67a473ae225be0504c9fd900966bb16954fdfbce386d2d77"
+  },
+  "runner_sha256": "db023e56808624b429dc2a9e5719343ed38ff2c4a3dff55a500b2207f958bd99",
+  "experiment_script_sha256": "d536066e0221779338aec17508cc8b91695d3e9fd0ff87bda3a107b6d29e11f4",
+  "vectors_commits": {
+    "ML-DSA-keyGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigGen-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-DSA-sigVer-FIPS204": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "changed_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "changed_mu_sigVer": {
+      "total": 9,
+      "passed": 9
+    },
+    "empty_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "empty_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "external_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "external_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    },
+    "registered_scope_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "registered_scope_sigGen": {
+      "total": 270,
+      "passed": 270
+    },
+    "registered_scope_sigVer": {
+      "total": 135,
+      "passed": 135
+    },
+    "short_mu_sigGen": {
+      "total": 90,
+      "passed": 90
+    },
+    "short_mu_sigVer": {
+      "total": 45,
+      "passed": 45
+    }
+  },
+  "failures": []
+}

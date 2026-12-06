@@ -1,0 +1,3169 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "randombit__botan-3893",
+  "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+  "test_patch_sha256": "0a00f60a86e9e846f9671b57b757d9f87250c176d5e4f5416a6a5f402e796698",
+  "adapter_revision": "workshop-pr-cases-v1",
+  "adapter": "events",
+  "adapter_patch_sha256": "676647c468dbd5c5cb6922bd4fac06e2327f882609899523f20bfba2d8a9076d",
+  "source_files": {
+    "src/tests/test_pubkey_pqc.h": "34be05e96f5a1b3d70f3031f626bf7675805bc3d82e7a5aa06bb7ecd4a5801f7",
+    "src/tests/data/pubkey/ml_kem.vec": "4970a99932844b81621fde88cf7bb7d12f381e5f4c59f380bf3c0765c5593a27",
+    "src/tests/data/pubkey/ml_kem_acvp_keygen.vec": "0a5a3d86dda5e8862a13efe599c80498e63175d5305c11d58bede1719f7bcd3f",
+    "src/tests/data/pubkey/ml_kem_acvp_encap.vec": "c7f4f86216932db33c7e89616814b4bd68a3bffba813f0c2449372017f1b4872"
+  },
+  "selection_command": "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap",
+  "cases": [
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_1",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8445758b72dd93667a61d8fc39aeba29d0589c2684867a1ca6f65445376f8155",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_10",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fa3e2cf3fa850da36199973141d326b6dc3242aec492ce660f63be39fb9588cf",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_11",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5f509b3b2367083b1b1bb3a54cdae0bd43834ab13a8f384f4d21a972fe91f8ce",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_12",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "152ee21565003863a4e6362624e7b998102d522ca05040733e4674588cede298",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_13",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c7ca93235068cfc07866ea7992aedc274f5397de5b3a28d8f16502fddb19ded3",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_14",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bc2a085fd6e2969ec3b8dbf73c7a32a28a6e21447c7afd7306a184a5938b260b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_15",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f4ebe8df75c5728e021bd2d3b8ae418bb1a982ea7d1023474b193635cbc4266a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_16",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f39fbd479190adc95faf1dddba4f3f81994d6227d96c043f73320ca658095e03",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_17",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b6365042ff37ec53df305db62cde151cf807bd1e02257fefd6fa84893a13ed66",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_18",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c30050942b30fcea03ab4e147aec7808c799b38bf9733c03427125dfcf17727",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_19",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c6622c91e710da27dadda7027b34428b65788eccf0026a6b7c50c580b5b61e5d",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_2",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "278efc53251a270a806acdc1e61e2510bb6244af2b00b577d3a1869941959c24",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_20",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e8758a90d16935ea2fb24c30c6b0b160146033ccc2d1685c87640f39280c36f2",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_21",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1b56f3146fa7999ecb36455048d5098dd732f32473bd3f194eb842e7968a0db1",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_22",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b99d132a31a3f8de98e54084a759d826f053f78ef2a26092e6bceadb306ca1a1",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_23",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4fa42ae46a8a0c3135a7dc6d777c1567f78084334a624e20795b12165802eaff",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_24",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7aa1813ae6c455ad8f9ba195138faf874f48c2776807e5c9093ca244a3c7d3bb",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_25",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "390b92567cc0940b8dd64b9c78b91ad5dc23757997b53ec6aa1964d5c7d50393",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_3",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5e877246638dd7982a2c8a4278220958ba740398d8ba5c4019927655981cfac8",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_4",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9748351134e1829e1edc8061fe0d05da3fba6f3ed8fead8ce3171f998e40b105",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_5",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0cb4f95be9ea3e601f1c7a84f9f7628bb96e1149eef2448ad07b378ff239bc9b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_6",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a1a28fab69c17d8060c836e8c46e0b7a5fa7ba3dbcc110aee0eea107a339b328",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_7",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "591707a178cbd3b80258acccc774cd823ddabcb53c0276579e0330777b3a708a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_8",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2b5704c95f7dc4c73b1f85f08caa2509a85ad7ecc686456b31a6ef054719fb17",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-1024/Record_9",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f7b3955ea3186aba577e9493a647874db2db4904525355ab49e728eba9439c68",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_1",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "859a73a7a8eca5dee579f4b6bc73d2dfd31526f2db47d04a9f0aad79130b8f98",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_10",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "15e619408c58f7c84ed5641787e2cd03ab3e1360262917c12e48a75ee2e83007",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_11",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f13bd0c39787fed53b58b0b45dc5dd415bb59c0edc26e2dee8538d9a90b8f309",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_12",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8ea84f99be35f9cbaead62f5fba3f0593bf94cbb4c53926c4e6023b18d14bf60",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_13",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b664216af5da1cd52f7f237d26dd4f1ad6668eefea9a4b4e83aa47592c7d0d45",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_14",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "46a3dc777e633194e43c97b16301d8e14ac560646462a933bc70de78a1327157",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_15",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "628a3976f1ef67d03c439b73ae3a0f2366a9bf99002cbd1d8a795507acc00cbe",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_16",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d3736d2dba3e7657fcea52070198c4a98a1048fbc8cc96241eb5c75214cf0ece",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_17",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c3cd7a42f34e556f5b9ec01e4643916bac08354f6c96cb330e727dec6bfc9356",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_18",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "08db91533e4f6c33ee610a2dee5109d988068d113603a8f1ea24263a4ad767e8",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_19",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5d857b55897fe54e002f386ef2127f34e75acf1245f4572f31a9bff86c164773",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_2",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2bee437bc74c3a675a1d2734b377645a987481752f33f59e11efd04271af9f47",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_20",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e35d0bc661045ec47fd1b40ce90925e302d0a164d464ade4baa2477ff149ff7b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_21",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1777d51a3d00b1f7c327e6300de71e6b8ac77e8a31504eeb6370c20ac3873c39",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_22",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b725133b5e236102b06aed935d6a97bf96a40a60b83701bafd8d43ddafd4027f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_23",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "98f2ca234b07e9ba8495b7a4836feb4b0e745fc034711f3af2b79fd2ef35af87",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_24",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1ed954a8ed3e2971239095a0421a2ae7071ca1a5192971fe4e880d7b2a7aa2e8",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_25",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "aaa02e6feba6c18c5ecc047a1496a135aa095666265e7341fba37cd072729ea8",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_3",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a90976b9f5e2730268826c666b78a423a7b670984ace5698d3db4a543aa8f4a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_4",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6af687fa0f3c2a67eafc576537c7b6ce02e4eadd567953bbd5019aa11de8368c",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_5",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "97e2ac97d0fd70044212a9a66b263e16fd78db91fe653942e6ffc7768fff5997",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_6",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f67604c8102d82b09272e5f60aa8a5c825e21f26275d4b01f20c6be4d6e43820",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_7",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "28245852ad81f8b0c7e481d442645ecb62d0e4c1a15e23020fbb0e65abc0af6a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_8",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "650de93a6cca19d2a5d5d34c5d600fc1db2cf7d5552af7a70b0b5fbb0de9c415",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-512/Record_9",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ed0c235f71f56ca6026662447bb40abf385c853c4b92af5dbd9fbb204790474a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_1",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5ae05fbad4566846dc12854ee806600df246aaf7c6d4617eeb7ce7c820306c2f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_10",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5cd928d975554c80ebdd0b32333625c9d70ca98118b9559d97d6521332b956c0",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_11",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "941e6fe31b8e98aabab9a0f3269c96300c5110bac01e0e6ff832f92c77f23647",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_12",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5a6142ed1b8f891a2957633e943e3ccc90f28be2e3a168c72d8ceba3969f6b56",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_13",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d44baabe8dda7e38d1aefd0f2d850785321c0ad229a4334a2de3b24f4b0a413f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_14",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8e6f9ebccbc411f32a9ae132f21221e989a4bc660034389a36780483f646ec79",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_15",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3dcd120c6b6e1844206968675c19d80a5e0293e77ec383993954e253d33a4568",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_16",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cfdf3952aec57a56be6d7f8f0a4e2a22798e3aa7c0216c436ecf724d4a34c169",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_17",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6628b564d9464bcb3a3633ae6afd19b8bbcdbd9979405f0e944eb00f622bca4a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_18",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3ad583084aca03e94f7aedae2dd6a8c2724e9af631120e00d79ff5a04af73036",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_19",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "87fe48df831b5f9493813123c21a419d09a7a9d080e3724033457c471e3fbf51",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_2",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "17b992aae58e7e8214cae61d3a2d5a24a0b7a82c4401c921a0be7986034d1501",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_20",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "330cec4fe396786a83ac05e62a5a0887737c4515cf795b51b2e03c6e9d58f248",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_21",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7860d17ad96e9e6678aa5c834102eea43c7d02ba0f4956dc86e16869664880a2",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_22",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0138c03f62198af45cf24b67bd6c0932e78ce9ee303e2225a11256e8b2643fc9",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_23",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7475a978515d57a3dfe4c1f3723365f3abd1cc8f56e4c6606fa338d0bc007e3f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_24",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "732c4d28eb2c609ba28adef8e1fb2a24326691c609c4545b74423e91b31377aa",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_25",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "77f02cdd78ed9f5e3545c3543b8d78a8cb814c060260eb385ac69a146007222c",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_3",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "392c7d45b6ad5d5a0deae5c04856679c5353074424c3acb4e22d041209abc4e7",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_4",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9866d67b7ec45e561f3a5d0bcd3cd11423b6e158511832b7b0ae2e111b2af8c4",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_5",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7e30b18722861000a690d1b29fdb1f22a637e9679e8522519eea0cbfb06543af",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_6",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0f09f01926c6223f8b934f0f75ea6a85305cf789d84ad6f5bd56b6d674dafa2f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_7",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a899df7b61c73386170fc453271584a0c16e9e76c760e67a955b6900acc5b261",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_8",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2123eca178eb1416e89b5791716466f6298f210f3bbd877580daaee340c53b55",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::encapsulation/ML-KEM-768/Record_9",
+      "parent_id": "ml_kem_acvp_kat_encap",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a550dd3d0f0085b588fc63ea4a23eb5cffd52bbb19f7e01cf2fe41aadd4bc7d3",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+      "algorithm": "ML-KEM",
+      "operation": "encapsulation",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_1",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "49a77b8abd2dae8004047fbb19f17d6e00f4feaf048398e12825c29c6308074d",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_10",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "56e56bbdcfbb239a5d879043a210c39c455c0f32623a4a0e9cd397a239b9ed4c",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_11",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "40a04f7ad2a3fee06de5dedf98adb2d148cfb1e38d95237c1e83f54e7cb3d9d4",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_12",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bac58627ce56a7c3de36e95bdbdc10636ac8af1688840a800cf84caf166ace5b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_13",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f1c80178cf07807c3ac65b810cf49c70a47be3043c2639da23efdd8d8e620b91",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_14",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "936a599b8e481a17c3ba48dd161d2a3086e0b27522fa723438d7b451f93b4e48",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_15",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "54f50604d0303a1e4788dbca40d89bb8f944a2cda2b10e8b652df27781645ea6",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_16",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "67ac9a91dbcdb1daac01a13f378dc020ec8fc834b6565f8b64ca4855e0453533",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_17",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ba8a0f333d3c4b6a47010b5abb9889e1a6c565c09ebdb70c27a16d3af9c7fc2f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_18",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "da7d44d1d28d8af009766a7941d6aab1a429fc7f81aaa5085316782f1b0fa450",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_19",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f8b679d52a3b31c10406b80a4bcb504a899fac9b922b275a91a8f5e18ca88fc2",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_2",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "116014829f1f1b082aee3bfe8a7e10876581ca2911d334aa0a77a841b8e00466",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_20",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "51e7c3f70c21e7863eed58d2292386a0d69f7e5810a0405ae171ea3890504d9e",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_21",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "043bffca261e1888ac4cf72eef2cf7f2d092515cd25b06f2be0dced117e88c1d",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_22",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "078a140d275dffb6a4c6e78f39a2b13f9b388198145efeeea04073cd278b5a99",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_23",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0bf4abc6f0acd76ef35ef578b0c781f4dd54fea8697da9e3668016af57d3086d",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_24",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e164dba7e756c856e01c944fb5333fab43893be3c7357babe4fdd1cf319e65a5",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_25",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c160b3bd1a1ce350f26ea3e5ed74da53921219f23f25af4460fff14f58f5734a",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_3",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1c343370631ee6c4c71c705291d1a3e9362e0976b3eb9047cfa51afeeb169fdf",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_4",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dec04e1e6ddc2ff41e5f9158fe68835a34704ffd57157570d226f5d1296522be",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_5",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8f43dc5f99baf9781f314f665732438570ac3a02b4738c83bd089701bced5435",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_6",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6cc07781ae64944de7f18d1a1c0352bea04728c9bd87ecc166d08b1d80e0b334",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_7",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f840a22ce76d27294f2ff400863cfdc11ca7839514ec90f6cf14802e295ab956",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_8",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "32a6936307a76fb893408447fedbaa6f269eab882ec4123af39fd333f0158149",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-1024/Record_9",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d2f82e420afc936173d0835c19afcb6c494b01fc31dd607d47ff0873ffc50473",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_1",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "578dd6880f5656215e8064cb29e908a7db6765d6e2c114499b67f90c03a18385",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_10",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8674842c817b3ee3da426b126a96b81b99ca25e9e504948042e05bcaea0db89f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_11",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "662462dc82b52fcdce1c4ee34edd7ffb27fb78c8a10f909e6ac8595e49955e95",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_12",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a5bcd8b0a2893d82c693bd5547267e4169577e2d028340ce28f673f2eb71315",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_13",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9e8ccfdb0d3af778877148898de8bc2ed96f395acfa1576d275cfd85ee5071ff",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_14",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "144ca55349f662bef9a25523edb528450fcebdb68eabb67145dd91f865fe813b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_15",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6eee2ecdb683ae0fa1913063f1d04d0fb831a0b42f207e29e732e491c5d33575",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_16",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f90a7d0352ef91b5ca0c1a6446bdea4d8d6cd1937edcd01a306243efc1113a28",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_17",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fc4de2b8168940dd3cfa9f86ec268ac9bf07f771dcd912a44a7bedc57b8222cd",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_18",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1a853b806a99c89099e1e61884597f8062bd737090e4288b27bdc93017cd673b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_19",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a2445bcaf78507b63cd218623aa66ad36f688425b36f803d0b2eed6d81a438e2",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_2",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b2f787587ed8c9f2390fe145fa8e574a07e942b0d97494d889d24067e67003dd",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_20",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0e7b43c5a2bc314fc8d9ba9313c929e8dc191776e9936f227552e3e85571402b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_21",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "084c3b0b4626f731093c31227bb9e9045dfa0bb031ec5ba5008a8d7e6cbf69b4",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_22",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3563079f8927140da443fa37e2e263a4f81c214fedf364660a12c5ddd6d7be7b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_23",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d2a87074e87f780d4d73a85fdb8e203200bd65ace07e2f5494ae618be918768b",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_24",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7109057eb07f67c2f8f26b42de90bff622e808365529e780244eea436c254321",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_25",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d6fbda63816191d6d0f85a554cf7a9a4e29f4e7e3c2703d38ac8510f2820892e",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_3",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b9ef75f486705e0711e59c7240a47db01929804e14bc45c6db1841b15812dc12",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_4",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0178db406c9f87795977332dca9d47c57a0a2faaba4a8f753042c42bd63c41a8",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_5",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bba0eff4493e9b4faa1214b256ddc3795f60a0bc115131ab3a8813362a38f01f",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_6",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "378f30e015c06d34c32a275e1127c78af1b0f576076c305e0eaab46c69d90d58",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_7",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "38d907516a4a17fb654bdd7048da96becd589c726a97197cf813679720fed2e1",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_8",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1aaa7ec2698440f773f6005a569d847070cfbe7eef5a2176171b7feb8ecff68e",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-512/Record_9",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4ca1c5fb712b390e34c67b34a41e8aac181cddc3043036651ecbf61052e2b020",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_1",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "93177c3d3192a1761fe21d1ff280c66b9e5b65a67c4a2c952c65b948aba72483",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_10",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e9e63190cb513b3954950a4e5236838753e9f519229af6cfd0ac5fc6f8d4f7aa",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_11",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c6ebf28b91bea7384b1e585aad42f94916eff0fe1b0364ee8e120b1f6a2479dc",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_12",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "98c5a4fcd7d5d46c0780326a81b3f4dcc13968f6f978fb6fe6e640e5c696a746",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_13",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9c63e0f2c3a14db87cf67365b916ee027ca7358be5b0a50e7c7b59f6e504bb74",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_14",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f36b2523555ca7c4dc97b8de68e128f8104efe6ee9942eb695bb5bd74c058002",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_15",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "49e5cc3e9cb19903a76d291fdaba620c5807d02b61fa6a5f75f044d3effd5949",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_16",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2429580ec2bb518e9b8bad81e7a17ea92b407025976ecb7c58f504958dcc66eb",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_17",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e66f2951859553c2cccfc3bdfb5d64dd3f4290fb6bc845ab3afcf7035c796091",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_18",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9e7e93cf803c7fb4b472ce894ec9a439315ea54e7cb144c3f8662a1c7d865708",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_19",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "24bfe6f17e01e4d0d0cb5638520d5073a8fc330e7f7e67b9487dc501e7b4c348",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_2",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "974b60fa8c48ab95f998be12867adedda3a455df25cd36218ced094ea8651529",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_20",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0a5a6e68eadc05458544194959469d59903c570d7dae23caccd789861d671039",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_21",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "10f25c3ca77ce99abad906aa92d4b2a8e4317dc7be3df7c7657e62a827101d4c",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_22",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "82e9b88750d4155716dd374770d460188629b72478fddf2c9e47c9a17b1a3f32",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_23",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ea50d35a55c5a339a1bedf698db22ba0d3d23f06cf38ee264ad84acc6bee1d54",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_24",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2b13a07681bd057d1f4d27bd0bea49627507b2effa8845ff69224fa3317b8fa4",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_25",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e652da284290144aa927acf7736fb6d7cb0570981065b062c125883db90216c5",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_3",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "423db9bbea733073164c357fa36ffb2585e3f064d84583f9d726529c0ce61dc6",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_4",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ea3ea8a41d75ffd14d86348b76e2b6545ce18da8200f2926e44fa2bdfa6e4f34",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_5",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1ff220d00dbf4a150827c007ee1d852fa17acde13090a00807136bf216311caf",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_6",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4552b6c77802e402a0040f5d881f300fa6a71c42248058682ea0d79893fb1ee1",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_7",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f77d1e110174868b9889688e0daab554e4b49b2c9e136783e05492c4c0261c86",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_8",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "40c4cdf4376b3c0c21c787c3ea6d8b096502e5b78a4da82a6e1d22d350a76d3c",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::keyGen/ML-KEM-768/Record_9",
+      "parent_id": "ml_kem_acvp_kat_keygen",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8e3e0d035ab3a324e204cb703c603238a16e8d0c5b84572c75fd9aa4d5354549",
+      "fixture": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+      "algorithm": "ML-KEM",
+      "operation": "keyGen",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_1",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "41b771bb0bccd881d34ef3d2157a2b7eeffddbbb0f5a7759899983eba6dddec7",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_10",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "247b82a12aa2a807109612507e127750e0de353b055f5e34de228a0167b7496f",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_11",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "662b913249ffa93396dc8be729a5d940682011442180d845fe59da9bcdcb6433",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_12",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "96841a4168dbff18bedeb9844ad80b7f8b6b1db2b851dea101e5b21f49e90dc3",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_13",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "415f4b5230095aa872743e34300b112ffa70920cdbe6edbe6369a869f224edbf",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_14",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "035728c34efb74a91a43b0aac635424998051c26cdb3ec5fd03917da29066c80",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_15",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "06ca1afde31ff4a708d9bf5558c0d83ba61107292d9d7a848a6a65087d8a947c",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_16",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1bac4e878001c2295d9bb1bfc19550cdaaa63426e4cc59dc0a13df77cd8393b6",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_17",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "50b9b815883ae95607ff45a4b8722d71dcfa7b40de1c2b560261851f5cf1625f",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_18",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f4eb55ff6bfee56adbb24cb2076001a2287833e10c41d5aca1e8f6e5f356549d",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_19",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d583d6e2adc1a66cad87f1a4bdae65c846dc3c9c4083bdf0edaefd9fc7fa7f01",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_2",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "437a88fd7848d90037a481f5108315ebbe8fd53cff133835824f349d702ba595",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_20",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0c92dbd34743fcef3dc8cb5583e4a71dd6192e2dc49dfd7a9a0954b8dca76772",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_21",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b8a8d38ed8a0d0970dc68a35e993964c9ae385236cdb477f361fd93e9bd621e8",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_22",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "82ab87935bec08fc8628c13e9fcaaa26058192966e6ccd787c7edc349fb003c0",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_23",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d6b8cc1dde26e00c11389e188a0142538b1bebff1e4f2c143fcb009f7f6fbdee",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_24",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "42384004ad5e41efa1995e8f3ca030b7b326ddd1d36fbf22b597bfac7d4d29dd",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_25",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5ab4cc6f369856935b1a1d3c44c9cd257869f880760ddc0703a44aead7163d3e",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_3",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4b75ab37e5500bbd5adef96eab010c3d6263beac6e90bd1ee477dc4d30d9134f",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_4",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5e4bebe193a973f925b9ff604da4d9886cde0596a617cbc2583d9ed3174161ea",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_5",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "137de1b2df4f695bdd1596d36b872a3b7e34c4d6eabdf6c1a5f6ba827434150e",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_6",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "99ed17fe3f988b2eede02e849ada2e10df76c153dd9e6158060a0e06d9392349",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_7",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b86cf489ebfd6aca2ad209341900e6c2e5ad22bdc5827ed89963eab78bc7c4e0",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_8",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1e1dbdcd22a1000a15de016a33b7276bf0e352c9e4d869024ca4ed6f6d2499fe",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-1024/Record_9",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c3bad90b8f38655438cc80637404fe736923ff04f550c31a2168b5a89caf7bdd",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_1",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ea98e614a38cc107d7fbd82af202328ed5e3bd0bf8174ec6a76ddc9c03cf50d5",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_10",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "327311ceb15a33dffe1f9a1b5a97d4de0d800a217470026c8d29b99db98cf0a6",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_11",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2e1d53a6c897654adc85b191c2093de8003f84e7a3603135bca64ec712c98f26",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_12",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "31888799aeae14fef36d2509f52431ef8e09e7f36ebeb3f0d379a2aff0231010",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_13",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "db9fd196b171ffc7831301f693ac93b8ebd8b974961dd0b289ae33b63577ca08",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_14",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1864f5a83d49ffe58ae1426b3203d7a48e70996800be32f3c86d2195b340507d",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_15",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "193ffef95aea989664e05fd37624303362bbccbc4a34b46bc3333b980d5d30f9",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_16",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a0b3bb08a905492e340a79426f0de4f046fd7656c797f4de3715c1eb06e83161",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_17",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "dae8fd7e61bd7e873af03e2375427479a2e54755424b229166362811c0f13536",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_18",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1d68b577ad655b40b61403b33eafda79cd30ca58c3a91506eb8691620ee53566",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_19",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9d95a425e8e5967503e6cab978405e955c8b74e26d1c83b930e47dc0bb528968",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_2",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9a19d41d47f2f69ea8f9c6862c1e021b61a2d2be13c24b243e2434e9d343fc51",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_20",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b04c36175389d722cfb2c0c00b7fd9fc0a12a6fbb0ed4dada81162c430e2373c",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_21",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3c2601564614ad9e60f1146c2763f587a9a4cd8f379ee80032879f3c9b0e02a6",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_22",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "615c0f9e54afc391e422ce3ebba4a50495b9fc446b1ebef451f67d62ef3a24f2",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_23",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "79c91eead7d1fb3b5a2e0c600402e7d939c9cb416a3d9a109dadf426ac5b00e5",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_24",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "23e006dd2509fb24f4370a12af61414f68b34dc1a6d9eb699fd98038aa7c44bd",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_25",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6ad0cd344e621b44c27f692038650c059ef46c2d1c19de197e884514c4f6bed9",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_3",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f6a828d4ba1595d8e40023770920b5cf2d799fe149dead2decae58b5cf3a2c64",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_4",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c63dff86dce1db5a0e23146e3ce70fca9045f7b05f8fdd16f6c48431b84bee39",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_5",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "eb7b3ce97508334519fca022596c8fd3d2a53a233e204cf389242249202abed4",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_6",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "87bffe848c9fb91c5b87c03c9d69c837d264eff5c6dfa04d6cffcbfbc20acf7c",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_7",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a34f219172c7db2737dc0628b2d864d34a0729c4403a84c4428d0067309e5e5b",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_8",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4913f3b1fa51685b271fd8a3f6a4d2911303d3c104b627009a213ea8238b6813",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-512/Record_9",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4220bb2852f4228ed7e8a98f2a930f2aaab08e70e01b0340c51a1f6dd2d2b5e8",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      },
+      "record": 9
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_1",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "fe74f0e2ea7ed2a6f2433f60c5400c47dd434cac424a8e18f6110ef3b671a57e",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 1
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_10",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d5edbeca3fddbe2c77f031aeea8c4d19a4cbd56281b789ec179cad462c850530",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 10
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_11",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8f24a1aeba46d293b899999bdeed933824fa369c2f5b182d5bad02bd774e124d",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 11
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_12",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "5dd4e4327b3bc9d3b90e55061f63e093a74777528b28f68018a379aaadc829da",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 12
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_13",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "4e9f082a2476b6f1a0426374a5b0c52419e0ef17cbfff12be14f40ce5ed5bcb8",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 13
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_14",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a0c429399a892e27f1c4028731c07605cd35f7cc71e36265d8dbf85eae71d387",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 14
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_15",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3f3184ec9a0d89ff4d6f729bcf74c7160d1e1c6f1ce6788233d045e599d22fa3",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 15
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_16",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "6713f8b040f8f3a5ac5b4ff547702a4da5a657352af2dc0e3d611f24021dc485",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 16
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_17",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "74fa4f5472151d89bede50650590eddea76f01ffaac9511e43f5673777d11273",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 17
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_18",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "94591e54ac1563c8e31682dd6b3e9f7a44ebba08ecefdbf399ec7d36af17fa64",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 18
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_19",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "572f1494819b2689d31431e158734bf22c61867ca176a725e8c38ab5f7a33515",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 19
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_2",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c61596c18758353e5b7de76c22a26411c45b836f06873293f8a0494889b49ef9",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 2
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_20",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c9e90241c3827edf34f95493fd55b9697d582c389006ea3944498a790dfca87d",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 20
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_21",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "13a7c649d5e99f43626bd2e9c65d25c5bb585b480863c1fb05ef3d1dc332b653",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 21
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_22",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "27a30a7943b5a5ddf6e0d2a418eae58dfaeafb7f7b86c07832180129f89363cf",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 22
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_23",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c5612547c0ffe38535de722bd5b5ca3b6feb345ac3ff39ef1ef5a689afbd86ea",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 23
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_24",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a6dfac94087dc2bb1930f4c78617515932fbb542df911e5c34b67402e1e775cc",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 24
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_25",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ccf6f029e65605cd4ef4e9e3118c79d55114dbe9b3043aff1560bdab16656d5a",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 25
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_3",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7e7d3b2dc27b9c7853cfd85c312e6d48cb5f592ba46e36800edf86bbbc78fc99",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 3
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_4",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "77bcc7b2668a47252b14ac71c75d1047a2193eef2c4d348aed0458635ba1f542",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 4
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_5",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "478e8f3ad833f272780d78e45fbd8074c33a7981abe0d5445e2e40c568a1bc4c",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 5
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_6",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a5122174881dddb7f36bc7c982bad4d6e645c966cf15c52060eef896b9d3aa69",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 6
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_7",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "cbe2aab3eb8ef650e107b526c9b4da31555e2021e96050d256c6672a9f74d5c4",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 7
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_8",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f70b7390d8a41236d59efbdbaaf1474024cd83b61552b07b590028cab5d79a4d",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 8
+    },
+    {
+      "id": "randombit__botan-3893::roundtrip/ML-KEM-768/Record_9",
+      "parent_id": "ml_kem_kat",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "db056aa9f2ecee7af1be070f41779f33058d9bdb0a79d772dc5dcc25b187a36b",
+      "fixture": "src/tests/data/pubkey/ml_kem.vec",
+      "algorithm": "ML-KEM",
+      "operation": "roundtrip",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      },
+      "record": 9
+    }
+  ]
+}

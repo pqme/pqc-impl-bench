@@ -1,0 +1,265 @@
+--- a/CryptoLib.Tests/src/Crypto/MlDsaTests.pas
++++ b/CryptoLib.Tests/src/Crypto/MlDsaTests.pas
+@@ -185,6 +185,41 @@
+ 
+ implementation
+ 
++{ Public test fixtures; each operation gets a fresh, finite entropy stream. }
++type TPqcFixedRandom = class(TFixedSecureRandom)
++private
++  Remaining: Int32;
++public
++  constructor Create(const Data: TCryptoLibByteArray);
++  procedure NextBytes(const Buf: TCryptoLibByteArray); overload; override;
++  procedure NextBytes(const Buf: TCryptoLibByteArray; Off, Len: Int32); overload; override;
++end;
++constructor TPqcFixedRandom.Create(const Data: TCryptoLibByteArray);
++begin inherited Create(Data); Remaining := Length(Data); end;
++procedure TPqcFixedRandom.NextBytes(const Buf: TCryptoLibByteArray);
++begin NextBytes(Buf, 0, Length(Buf)); end;
++procedure TPqcFixedRandom.NextBytes(const Buf: TCryptoLibByteArray; Off, Len: Int32);
++begin
++  if (Len < 0) or (Off < 0) or (Len > Remaining) or (Off > Length(Buf) - Len) then
++    raise Exception.Create('fixed entropy exhausted or invalid request');
++  if Len > 0 then inherited NextBytes(Buf, Off, Len);
++  Dec(Remaining, Len);
++end;
++function PqcRandom(const Domain: string): ISecureRandom;
++var Data: TCryptoLibByteArray; Stream: TFileStream; TraceFile: TextFile;
++begin
++  Stream := TFileStream.Create('/tmp/pqc-fixed-inputs/' + Domain + '.bin', fmOpenRead);
++  try
++    if Stream.Size <> 4096 then raise Exception.Create('invalid fixed entropy size');
++    SetLength(Data, 4096);
++    Stream.ReadBuffer(Data[0], 4096);
++  finally Stream.Free; end;
++  AssignFile(TraceFile, '/tmp/pqc-random.events');
++  if FileExists('/tmp/pqc-random.events') then Append(TraceFile) else Rewrite(TraceFile);
++  try WriteLn(TraceFile, '{"domain":"' + Domain + '"}'); finally CloseFile(TraceFile); end;
++  Result := TPqcFixedRandom.Create(Data) as ISecureRandom;
++end;
++
+ { TKeyGenVectorCallback }
+ 
+ constructor TKeyGenVectorCallback.Create(ATest: TTestMlDsa;
+@@ -310,7 +345,7 @@
+ procedure TTestMlDsa.SetUp;
+ begin
+   inherited;
+-  FRandom := TSecureRandom.Create as ISecureRandom;
++  FRandom := nil; { Set explicitly at each randomized operation. }
+ end;
+ 
+ function TTestMlDsa.GetParameters(const AName: string): IMlDsaParameters;
+@@ -334,27 +369,38 @@
+   LKpg: IAsymmetricCipherKeyPairGenerator;
+   LSigner: ISigner;
+   LMsgLen, LI, LJ: Int32;
++  PqcKey, PqcTrial: string;
+   LKp: IAsymmetricCipherKeyPair;
+   LSignature: TCryptoLibByteArray;
+ begin
+   System.SetLength(LMsg, 2048);
+   LKpg := TMlDsaKeyPairGenerator.Create;
+-  LKpg.Init(TMlDsaKeyGenerationParameters.Create(FRandom, AParameters) as IKeyGenerationParameters);
+   LMsgLen := 0;
+   repeat
+     for LI := 0 to 1 do
+     begin
++      PqcKey := PqcParent + '/Length_' + IntToStr(LMsgLen) + '/Key_' + IntToStr(LI);
++      FRandom := PqcRandom(PqcKey + '/keygen');
++      LKpg.Init(TMlDsaKeyGenerationParameters.Create(FRandom, AParameters) as IKeyGenerationParameters);
+       LKp := LKpg.GenerateKeyPair();
+       LSigner := CreateSigner(AParameters, False);
+       for LJ := 0 to 1 do
+       begin
++ PqcBegin(PqcParent + '/Length_' + IntToStr(LMsgLen) + '/Key_' + IntToStr(LI) + '/Signature_' + IntToStr(LJ));
++ try
++
++        PqcTrial := PqcKey + '/Signature_' + IntToStr(LJ);
++        FRandom := PqcRandom(PqcTrial + '/message');
+         FRandom.NextBytes(LMsg, 0, LMsgLen);
++        FRandom := PqcRandom(PqcTrial + '/sign');
+         LSigner.Init(True, TParametersWithRandom.Create(LKp.Private, FRandom) as IParametersWithRandom);
+         LSigner.BlockUpdate(LMsg, 0, LMsgLen);
+         LSignature := LSigner.GenerateSignature();
+         LSigner.Init(False, LKp.Public);
+         LSigner.BlockUpdate(LMsg, 0, LMsgLen);
+         CheckTrue(LSigner.VerifySignature(LSignature), 'consistency verify failed');
++ except PqcEnd('FAILED'); raise; end;
++ PqcEnd('PASSED');
+       end;
+     end;
+     if LMsgLen < 128 then
+@@ -366,16 +412,19 @@
+ 
+ procedure TTestMlDsa.TestConsistency44;
+ begin
++ PqcParent := 'TestConsistency44';
+   ImplConsistency(TMlDsaParameters.MlDsa44);
+ end;
+ 
+ procedure TTestMlDsa.TestConsistency65;
+ begin
++ PqcParent := 'TestConsistency65';
+   ImplConsistency(TMlDsaParameters.MlDsa65);
+ end;
+ 
+ procedure TTestMlDsa.TestConsistency87;
+ begin
++ PqcParent := 'TestConsistency87';
+   ImplConsistency(TMlDsaParameters.MlDsa87);
+ end;
+ 
+@@ -742,6 +791,7 @@
+ procedure TTestMlDsa.ImplSignerKat(const AName: string; const AData: TRspTxtRecord);
+ var
+   LKeyGenOid: IDerObjectIdentifier;
++  PqcKatRun: Integer;
+   LSigParameters: IMlDsaParameters;
+   LKatRandomSeed, LPubK, LMsg, LExpectedSig, LSeed, LContext, LGenerated: TCryptoLibByteArray;
+   LUseContext, LCheckRandomDistinct, LRepeatWithMlDsa44Key: Boolean;
+@@ -759,6 +809,7 @@
+ 
+   procedure RunKeyGenAndSign(const AOid: IDerObjectIdentifier);
+   begin
++    Inc(PqcKatRun);
+     LKpg := TGeneratorUtilities.GetKeyPairGenerator('ML-DSA');
+     LKpg.Init(TMlDsaKeyGenerationParameters.Create(LKatRandom, AOid) as IKeyGenerationParameters);
+     LKp := LKpg.GenerateKeyPair();
+@@ -795,6 +846,7 @@
+ 
+     if LCheckRandomDistinct then
+     begin
++      FRandom := PqcRandom(AName + '/random/Run_' + IntToStr(PqcKatRun));
+       if LUseContext then
+         LInitParams := TParameterUtilities.WithContext(
+           TParametersWithRandom.Create(LPrivateKey, FRandom) as IParametersWithRandom, LContext)
+@@ -816,6 +868,7 @@
+   end;
+ 
+ begin
++  PqcKatRun := 0;
+   LKeyGenOid := GetParameters(AData['keyGenParameterSet']).Oid;
+   LSigParameters := GetParameters(AData['sigParameterSet']);
+   LKatRandomSeed := DecodeHex(AData['katRandomSeed']);
+@@ -868,17 +921,23 @@
+   LMessage, LSignature: TCryptoLibByteArray;
+   LSigner: ISigner;
+ begin
++ PqcBegin('TestHashMlDsaRandomSig');
++ try
++ FRandom := PqcRandom('TestHashMlDsaRandomSig/keygen');
+   LMessage := TConverters.ConvertStringToBytes('Hello World!', TEncoding.UTF8);
+   LKpg := TGeneratorUtilities.GetKeyPairGenerator('ML-DSA');
+   LKpg.Init(TMlDsaKeyGenerationParameters.Create(FRandom, TNistObjectIdentifiers.IdHashMlDsa44WithSha512)
+     as IKeyGenerationParameters);
+   LKp := LKpg.GenerateKeyPair();
++  FRandom := PqcRandom('TestHashMlDsaRandomSig/sign');
+   LSigner := TSignerUtilities.InitSigner(TNistObjectIdentifiers.IdHashMlDsa44WithSha512, True, LKp.Private, FRandom);
+   LSigner.BlockUpdate(LMessage, 0, System.Length(LMessage));
+   LSignature := LSigner.GenerateSignature();
+   LSigner := TSignerUtilities.InitSigner(TNistObjectIdentifiers.IdHashMlDsa44WithSha512, False, LKp.Public, nil);
+   LSigner.BlockUpdate(LMessage, 0, System.Length(LMessage));
+   CheckTrue(LSigner.VerifySignature(LSignature));
++ except PqcEnd('FAILED'); raise; end;
++ PqcEnd('PASSED');
+ end;
+ 
+ procedure TTestMlDsa.TestMlDsaKatSig;
+@@ -898,17 +957,23 @@
+   LMessage, LSignature: TCryptoLibByteArray;
+   LSigner: ISigner;
+ begin
++ PqcBegin('TestMlDsaRandomSig');
++ try
++ FRandom := PqcRandom('TestMlDsaRandomSig/keygen');
+   LMessage := TConverters.ConvertStringToBytes('Hello World!', TEncoding.UTF8);
+   LKpg := TGeneratorUtilities.GetKeyPairGenerator('ML-DSA');
+   LKpg.Init(TMlDsaKeyGenerationParameters.Create(FRandom, TNistObjectIdentifiers.IdMlDsa44)
+     as IKeyGenerationParameters);
+   LKp := LKpg.GenerateKeyPair();
++  FRandom := PqcRandom('TestMlDsaRandomSig/sign');
+   LSigner := TSignerUtilities.InitSigner(TNistObjectIdentifiers.IdMlDsa44, True, LKp.Private, FRandom);
+   LSigner.BlockUpdate(LMessage, 0, System.Length(LMessage));
+   LSignature := LSigner.GenerateSignature();
+   LSigner := TSignerUtilities.InitSigner(TNistObjectIdentifiers.IdMlDsa44, False, LKp.Public, nil);
+   LSigner.BlockUpdate(LMessage, 0, System.Length(LMessage));
+   CheckTrue(LSigner.VerifySignature(LSignature));
++ except PqcEnd('FAILED'); raise; end;
++ PqcEnd('PASSED');
+ end;
+ 
+ initialization
+--- a/CryptoLib.Tests/src/Utils/Parsers/RspTxtVectorParser.pas
++++ b/CryptoLib.Tests/src/Utils/Parsers/RspTxtVectorParser.pas
+@@ -45,7 +45,28 @@
+       ACallback: TRspTxtVectorCallback); overload; static;
+   end;
+ 
++var PqcParent: string;
++procedure PqcBegin(const Id: string);
++procedure PqcEnd(const Status: string);
++
+ implementation
++
++var PqcActive: string;
++procedure PqcEvent(const Event, Id, Status: string);
++var F: TextFile;
++begin
++  AssignFile(F, '/tmp/pqc-individual.events');
++  if FileExists('/tmp/pqc-individual.events') then Append(F) else Rewrite(F);
++  try
++    WriteLn(F, 'PQC_CASE_EVENT {"event":"' + Event + '","id":"Xor-el__CryptoLib4Pascal-115::' + Id + '","status":"' + Status + '"}');
++  finally CloseFile(F); end;
++end;
++procedure PqcBegin(const Id: string);
++begin PqcActive := Id; PqcEvent('case_start', Id, ''); end;
++procedure PqcEnd(const Status: string);
++begin PqcEvent('case_result', PqcActive, Status); PqcActive := ''; end;
++
++
+ 
+ { TRspTxtVectorParser }
+ 
+@@ -72,10 +93,12 @@
+   LKey, LValue: string;
+   LI: Int32;
+   LPair: TPair<string, string>;
++  PqcRecord: Integer;
+ begin
+   if not Assigned(ACallback) then
+     Exit;
+ 
++  PqcRecord := 0;
+   LContent := TCryptoLibTestResourceLoader.Instance.LoadAsString(ARelativePath);
+   LReader := TStringList.Create;
+   LData := TRspTxtRecord.Create;
+@@ -105,7 +128,12 @@
+         try
+           for LPair in LData do
+             LCopy.Add(LPair.Key, LPair.Value);
+-          ACallback.OnVector(ARelativePath, LCopy);
++          Inc(PqcRecord);
++          PqcBegin(ARelativePath + '/Record_' + IntToStr(PqcRecord));
++          try
++            ACallback.OnVector(ARelativePath, LCopy);
++          except PqcEnd('FAILED'); raise; end;
++          PqcEnd('PASSED');
+         finally
+           LCopy.Free;
+         end;
+@@ -119,7 +147,12 @@
+       try
+         for LPair in LData do
+           LCopy.Add(LPair.Key, LPair.Value);
+-        ACallback.OnVector(ARelativePath, LCopy);
++        Inc(PqcRecord);
++          PqcBegin(ARelativePath + '/Record_' + IntToStr(PqcRecord));
++          try
++            ACallback.OnVector(ARelativePath, LCopy);
++          except PqcEnd('FAILED'); raise; end;
++          PqcEnd('PASSED');
+       finally
+         LCopy.Free;
+       end;

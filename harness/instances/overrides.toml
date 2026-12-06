@@ -1,0 +1,31 @@
+# Per-instance operational overrides. Keys are instance ids:
+#
+#   [instances."openjdk__jdk-21364"]
+#   command_timeout_s = 2700        # agent tool-call timeout
+#   grade_timeout_s = 5400          # grading test-command timeout (else calibrated from gold runs)
+#   memory_gb = 12                  # container memory limit (else calibrated from gold runs)
+#   min_host_ram_gb = 32            # only run on hosts with at least this much RAM
+#   test_globs = ["test/**"]        # extra paths treated as test code when resetting before grading
+#   warm_commands = ["cargo fetch"] # run with network at task-base build time (offline deps)
+#   extra_env = { GOFLAGS = "-mod=mod" }
+#   history_mode = "snapshot"       # rebuild git history as one commit (huge repos)
+#
+# These change how an instance runs, doen't change what is graded. Values are filled in from the
+# Phase 0 spike and the gold-patch gate.
+
+[instances."openjdk__jdk-21478"]
+command_timeout_s = 2700
+notes = "Large JDK build; heavier timeouts expected."
+
+[instances."openjdk__jdk-21364"]
+command_timeout_s = 2700
+notes = "Large JDK build; heavier timeouts expected."
+
+[instances."openssl__openssl-26715-a"]
+command_timeout_s = 2700
+
+[instances."openssl__openssl-26715-b"]
+command_timeout_s = 2700
+
+[instances."Xor-el__CryptoLib4Pascal-115"]
+command_timeout_s = 2700

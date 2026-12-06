@@ -1,0 +1,13 @@
+{
+  "git_commit": "redacted-for-anonymous-review",
+  "branch": "anonymous-source",
+  "files": {
+    "Dockerfile.template": "d8069db11008f92c803161bb09717b4bdd9c10ba458ed3aa79d231e108868e31",
+    "pqc_bench/run_instance.py": "5233b130255599e8f64ced2407c4ed2c21ab3660e337251e8adf099882360c61",
+    "pqc_bench/patching.py": "c61c09b151dfed2f8c06aee2a0ab04dcc7d1a561b77eaadb0f2afc818cdb482d",
+    "pqc_bench/docker_runner.py": "1629884dee8ae3db3a04de404a18af69b9cac354cef7fba0cc809e52c51f6136",
+    "pqc_bench/report.py": "294b1c10f6eb7429dca0fb256aedca4ebfff8b36bc703d33738c881c1bd65d15",
+    "pqc_bench/parse/__init__.py": "0abd8363ffcc0512eb63de3a0995ef7f36aa916ce9db491a81f5a4dd599cd064",
+    "pqc_bench/loader.py": "3a6751153641c4d30f7895c86f56f082c90a4485ca5220cde250a90944e26ffb"
+  }
+}

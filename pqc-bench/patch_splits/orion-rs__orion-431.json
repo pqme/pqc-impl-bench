@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "instance_id": "orion-rs__orion-431",
+  "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+  "reason": "Reviewed manual separation of embedded Rust unit tests and test-only helpers. Grading still selects the existing integration tests.",
+  "input_patch_sha256": "45d4c4c829429084830090c84ae71ace2c64cae0b5bf454eccf31a3b333a6a9e",
+  "input_test_patch_sha256": "452446a4a19ede50004046377d48e352f6ee6baf1df63839992aa387a52b3f41",
+  "reconstructed_tree": "235dcab46c93d5b8b91f8fb99831eda9589bbb84",
+  "test_tree": "8e385343f8792ef03eea770eef8dd2fce9fbb7ca",
+  "files": {
+    "src/hazardous/kem/ml_kem/internal/fe.rs": {
+      "sha256": "cbda380829e7e244ae6ad082cc34048587cc4c73008a8845748f91546d9784b1",
+      "test_ranges": [
+        [
+          129,
+          133
+        ],
+        [
+          162,
+          241
+        ],
+        [
+          243,
+          301
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "12522abfb64f53e5797363d34228f3631bd7941d990656494ec1c24873dda947",
+        "6b3242db5e750b6aec6072909a38c9f7445b97156a9c2e49020aee32b46661a1",
+        "86d6503dca19c51c29dcd26aee48e7c170385d62c33ed25ee936111384b76c28"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/internal/mod.rs": {
+      "sha256": "09a40ff2842809364a4ed9534879e0dfce94167aac6acbf993130912649a3fb6",
+      "test_ranges": [
+        [
+          897,
+          1055
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "0a0d3d1f270aaa8a24d353271b2bf0814c005df99c65acec1fba2bd86c1b9eb7"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/internal/re.rs": {
+      "sha256": "96b5bef11b29423856f3ec7aa786a939b0072be599452f5ca6c34850535353a8",
+      "test_ranges": [
+        [
+          73,
+          86
+        ],
+        [
+          359,
+          373
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "77474e65671d9a155fff6fa12aa2a9dbcdbb8820349756943a3ffc099f00ef38",
+        "ef9f026188b30eed7c5aa95c34aecf9d4c63c930f3987cbd74d58c05d14ee8ef"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/internal/serialization.rs": {
+      "sha256": "b40d403181a8381bda2fc86e03db019a44e6850ed83a30cf4e30d74659c8e7a5",
+      "test_ranges": [
+        [
+          25,
+          40
+        ],
+        [
+          301,
+          438
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "d44d5bcefe8ecd396b86c7ace8d09568827fcbd70606a0035c97f128908fe945",
+        "f7cf88818582afa34e2fdfd9ac6e0f8e52a8755ec4459f1a36c34acb30eb94e9"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/mlkem1024.rs": {
+      "sha256": "aa0fce46e9cb39f2d520b36e657fcdabb3eaee8b6d0aa7ec89e31388fe3efc92",
+      "test_ranges": [
+        [
+          319,
+          402
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "61cfe8a46dcfab988854496800ecd6f30b46e82b2a374e13b8b9f9326033c04f"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/mlkem512.rs": {
+      "sha256": "519e15d0de4c46135ef99ca3defc0af46ace32e124548debcd0212d572ca07f1",
+      "test_ranges": [
+        [
+          319,
+          400
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "c5bea86606f90b34e6f135b304aad0921a6c54a8f7652e913c2a6689c945f7ec"
+      ]
+    },
+    "src/hazardous/kem/ml_kem/mlkem768.rs": {
+      "sha256": "b66e5d96fa883f8e18fbe54074c6b9e975a14aad369241bc871754ae3bcd188d",
+      "test_ranges": [
+        [
+          319,
+          400
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "5acf99ce5559aac12aba089ac67dd6adcaa04159e617aa94e1924ce266869778"
+      ]
+    }
+  },
+  "whole_test_files": [
+    "benches/bench.rs",
+    "src/test_framework/kem_interface.rs",
+    "src/test_framework/mod.rs"
+  ],
+  "gold_patch_sha256": "c97e3a4ff7b5ea2f56f2bd093596d2b9cb75cd6faef10273c4b315b7fd28a5ed",
+  "test_patch_sha256": "8214c93b0ded19b957398f36155c41ebb3dee7c3437725641d957096d620bdad",
+  "shared_paths": [
+    "src/hazardous/kem/ml_kem/internal/fe.rs",
+    "src/hazardous/kem/ml_kem/internal/mod.rs",
+    "src/hazardous/kem/ml_kem/internal/re.rs",
+    "src/hazardous/kem/ml_kem/internal/serialization.rs",
+    "src/hazardous/kem/ml_kem/mlkem1024.rs",
+    "src/hazardous/kem/ml_kem/mlkem512.rs",
+    "src/hazardous/kem/ml_kem/mlkem768.rs"
+  ],
+  "upstream_commit": "4d076b86ac1a160b2a4601107044ca9f8963b679",
+  "reference_evidence": "manual-split-20261114",
+  "image": {
+    "original_id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+    "original_reference": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-527b66886fbb38fd@sha256:8e4a38cbc0d8d6e4ca7beed516e352ba9e6ea719d5f79826a039361532fb4402",
+    "id": "sha256:0c9089653dbb56af1c89f9eebf82a9e0822135ee719912ec18c6a44a65408feb",
+    "local_tag": "pqc-bench/orion-rs__orion-431:manual-split-20261114",
+    "published_reference": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-manual-split-20261114-0c9089653dbb@sha256:49187c8ed5adb287fb4442efe1446d2a7ef6827d5345e1e859394c2c4b21f52f"
+  }
+}

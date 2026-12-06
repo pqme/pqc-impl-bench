@@ -1,0 +1,769 @@
+=== ["git", "rev-parse", "HEAD"] ===
+d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb  /tmp/test.patch
+ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/fix.patch"] ===
+
+=== ["sha256sum", "kem/mlkem/acvp_test.go"] ===
+4f5d243a44c5837ca669475589008089107ceec82ea2b197c0db04effeffb0a3  kem/mlkem/acvp_test.go
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz"] ===
+1daed3c5730a9cf22ab85858173004e66510339352b600abcd969fc2508f06bc  kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz"] ===
+a02dcd5d9112588bd9c309d985bf22a2c4c63bb8393d1c17f6cdb14ed7d83bd9  kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz"] ===
+bf6fd5d18e072342321917f08645bfc6d43bc13f4363634b2d1dd8263f649803  kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz"] ===
+8078b3ede531e54f71aed25e6af1334c8640df54934d3af69433387ae2074b68  kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz
+
+=== ["git", "apply", "--check", "/tmp/individual-cases.patch"] ===
+
+=== ["git", "apply", "/tmp/individual-cases.patch"] ===
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./kem/mlkem"] ===
+
+=== ["bash", "-c", "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem"] ===
+{"Time":"2026-11-11T19:57:12.164286494Z","Action":"start","Package":"github.com/cloudflare/circl/kem/mlkem"}
+{"Time":"2026-11-11T19:57:12.166521449Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP"}
+{"Time":"2026-11-11T19:57:12.166530284Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Output":"=== RUN   TestACVP\n"}
+{"Time":"2026-11-11T19:57:12.166587539Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen"}
+{"Time":"2026-11-11T19:57:12.166605994Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Output":"=== RUN   TestACVP/keyGen\n"}
+{"Time":"2026-11-11T19:57:12.181412739Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_1"}
+{"Time":"2026-11-11T19:57:12.181443237Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_1","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_1\n"}
+{"Time":"2026-11-11T19:57:12.181544579Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_1","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_1 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.181571003Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_1","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.181581427Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_2"}
+{"Time":"2026-11-11T19:57:12.181586Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_2","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_2\n"}
+{"Time":"2026-11-11T19:57:12.181781958Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_2","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_2 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.181801326Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_2","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.181805548Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_3"}
+{"Time":"2026-11-11T19:57:12.181808733Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_3","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_3\n"}
+{"Time":"2026-11-11T19:57:12.181907042Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_3","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_3 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.181914092Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_3","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.18191991Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_4"}
+{"Time":"2026-11-11T19:57:12.181924236Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_4","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_4\n"}
+{"Time":"2026-11-11T19:57:12.182143486Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_4","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_4 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.182149913Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_4","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.182171504Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_5"}
+{"Time":"2026-11-11T19:57:12.182175074Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_5","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_5\n"}
+{"Time":"2026-11-11T19:57:12.182460809Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_5","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_5 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.182490528Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_5","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.182496354Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_6"}
+{"Time":"2026-11-11T19:57:12.182501176Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_6","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_6\n"}
+{"Time":"2026-11-11T19:57:12.182784718Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_6","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_6 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.182803958Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_6","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.182821297Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_7"}
+{"Time":"2026-11-11T19:57:12.182824749Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_7","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_7\n"}
+{"Time":"2026-11-11T19:57:12.182963912Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_7","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_7 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.182983287Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_7","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.182989245Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_8"}
+{"Time":"2026-11-11T19:57:12.182992486Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_8","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_8\n"}
+{"Time":"2026-11-11T19:57:12.183232659Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_8","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_8 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.183238833Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_8","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.183258503Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_9"}
+{"Time":"2026-11-11T19:57:12.183261953Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_9","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_9\n"}
+{"Time":"2026-11-11T19:57:12.183558387Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_9","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_9 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.183564495Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_9","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.183585922Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_10"}
+{"Time":"2026-11-11T19:57:12.183589704Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_10","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_10\n"}
+{"Time":"2026-11-11T19:57:12.183833458Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_10","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_10 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.183839843Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_10","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.183845412Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_11"}
+{"Time":"2026-11-11T19:57:12.183848786Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_11","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_11\n"}
+{"Time":"2026-11-11T19:57:12.184113926Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_11","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_11 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.184121427Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_11","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.18412498Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_12"}
+{"Time":"2026-11-11T19:57:12.184127575Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_12","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_12\n"}
+{"Time":"2026-11-11T19:57:12.18434573Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_12","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_12 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.18435107Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_12","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.184374028Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_13"}
+{"Time":"2026-11-11T19:57:12.184376643Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_13","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_13\n"}
+{"Time":"2026-11-11T19:57:12.184589293Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_13","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_13 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.184595276Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_13","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.18459984Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_14"}
+{"Time":"2026-11-11T19:57:12.184602575Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_14","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_14\n"}
+{"Time":"2026-11-11T19:57:12.184844706Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_14","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_14 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.184852679Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_14","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.184856182Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_15"}
+{"Time":"2026-11-11T19:57:12.184858657Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_15","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_15\n"}
+{"Time":"2026-11-11T19:57:12.185001745Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_15","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_15 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.185008216Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_15","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.185029058Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_16"}
+{"Time":"2026-11-11T19:57:12.185032413Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_16","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_16\n"}
+{"Time":"2026-11-11T19:57:12.185303719Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_16","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_16 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.185313975Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_16","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.185319128Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_17"}
+{"Time":"2026-11-11T19:57:12.185322468Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_17","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_17\n"}
+{"Time":"2026-11-11T19:57:12.185445429Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_17","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_17 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.185467257Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_17","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.185490348Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_18"}
+{"Time":"2026-11-11T19:57:12.185495151Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_18","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_18\n"}
+{"Time":"2026-11-11T19:57:12.185681211Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_18","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_18 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.185703344Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_18","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.185708919Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_19"}
+{"Time":"2026-11-11T19:57:12.18571215Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_19","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_19\n"}
+{"Time":"2026-11-11T19:57:12.185906242Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_19","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_19 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.185928061Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_19","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.185946638Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_20"}
+{"Time":"2026-11-11T19:57:12.185950146Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_20","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_20\n"}
+{"Time":"2026-11-11T19:57:12.186126064Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_20","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_20 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.186133291Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_20","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.186138947Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_21"}
+{"Time":"2026-11-11T19:57:12.186142352Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_21","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_21\n"}
+{"Time":"2026-11-11T19:57:12.186431119Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_21","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_21 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.186440932Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_21","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.186446576Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_22"}
+{"Time":"2026-11-11T19:57:12.186450739Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_22","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_22\n"}
+{"Time":"2026-11-11T19:57:12.186702871Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_22","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_22 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.18671237Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_22","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.186716829Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_23"}
+{"Time":"2026-11-11T19:57:12.186720172Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_23","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_23\n"}
+{"Time":"2026-11-11T19:57:12.186980876Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_23","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_23 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.187001633Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_23","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.187007668Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_24"}
+{"Time":"2026-11-11T19:57:12.187010885Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_24","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_24\n"}
+{"Time":"2026-11-11T19:57:12.18725555Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_24","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_24 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.187278941Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_24","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.187285617Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_25"}
+{"Time":"2026-11-11T19:57:12.187304207Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_25","Output":"=== RUN   TestACVP/keyGen/TgID_1/TcID_25\n"}
+{"Time":"2026-11-11T19:57:12.187635359Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_25","Output":"--- PASS: TestACVP/keyGen/TgID_1/TcID_25 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.187645949Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_1/TcID_25","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.187859975Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_26"}
+{"Time":"2026-11-11T19:57:12.187881662Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_26","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_26\n"}
+{"Time":"2026-11-11T19:57:12.188162445Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_26","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_26 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.18817166Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_26","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.188178006Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_27"}
+{"Time":"2026-11-11T19:57:12.188229125Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_27","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_27\n"}
+{"Time":"2026-11-11T19:57:12.188526248Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_27","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_27 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.188547707Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_27","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.188553431Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_28"}
+{"Time":"2026-11-11T19:57:12.188569509Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_28","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_28\n"}
+{"Time":"2026-11-11T19:57:12.188848339Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_28","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_28 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.18885558Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_28","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.188861282Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_29"}
+{"Time":"2026-11-11T19:57:12.188864603Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_29","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_29\n"}
+{"Time":"2026-11-11T19:57:12.18912874Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_29","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_29 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.189135902Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_29","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.189141519Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_30"}
+{"Time":"2026-11-11T19:57:12.189144718Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_30","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_30\n"}
+{"Time":"2026-11-11T19:57:12.189428052Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_30","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_30 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.189434949Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_30","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.189440382Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_31"}
+{"Time":"2026-11-11T19:57:12.189443587Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_31","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_31\n"}
+{"Time":"2026-11-11T19:57:12.18970721Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_31","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_31 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.189713304Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_31","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.189731598Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_32"}
+{"Time":"2026-11-11T19:57:12.189735138Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_32","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_32\n"}
+{"Time":"2026-11-11T19:57:12.19005173Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_32","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_32 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.190059119Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_32","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.190064642Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_33"}
+{"Time":"2026-11-11T19:57:12.190068216Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_33","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_33\n"}
+{"Time":"2026-11-11T19:57:12.190268897Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_33","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_33 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.190291648Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_33","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.190309879Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_34"}
+{"Time":"2026-11-11T19:57:12.190313327Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_34","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_34\n"}
+{"Time":"2026-11-11T19:57:12.190630871Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_34","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_34 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.190653193Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_34","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.190657793Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_35"}
+{"Time":"2026-11-11T19:57:12.190675716Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_35","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_35\n"}
+{"Time":"2026-11-11T19:57:12.19097804Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_35","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_35 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.190987105Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_35","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.19099373Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_36"}
+{"Time":"2026-11-11T19:57:12.190996561Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_36","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_36\n"}
+{"Time":"2026-11-11T19:57:12.191286924Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_36","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_36 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.191307953Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_36","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.191312893Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_37"}
+{"Time":"2026-11-11T19:57:12.191315512Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_37","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_37\n"}
+{"Time":"2026-11-11T19:57:12.191575731Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_37","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_37 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.191589922Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_37","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.191593779Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_38"}
+{"Time":"2026-11-11T19:57:12.19159612Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_38","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_38\n"}
+{"Time":"2026-11-11T19:57:12.191814406Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_38","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_38 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.191823442Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_38","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.191828089Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_39"}
+{"Time":"2026-11-11T19:57:12.191831808Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_39","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_39\n"}
+{"Time":"2026-11-11T19:57:12.192092051Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_39","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_39 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.19209978Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_39","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.192103835Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_40"}
+{"Time":"2026-11-11T19:57:12.192119213Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_40","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_40\n"}
+{"Time":"2026-11-11T19:57:12.192465249Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_40","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_40 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.192485946Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_40","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.192489724Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_41"}
+{"Time":"2026-11-11T19:57:12.192492178Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_41","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_41\n"}
+{"Time":"2026-11-11T19:57:12.192892958Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_41","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_41 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.192900658Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_41","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.192917129Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_42"}
+{"Time":"2026-11-11T19:57:12.192919608Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_42","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_42\n"}
+{"Time":"2026-11-11T19:57:12.193221381Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_42","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_42 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.193230828Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_42","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.1932353Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_43"}
+{"Time":"2026-11-11T19:57:12.19323893Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_43","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_43\n"}
+{"Time":"2026-11-11T19:57:12.193459305Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_43","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_43 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.193466833Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_43","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.193484604Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_44"}
+{"Time":"2026-11-11T19:57:12.19348831Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_44","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_44\n"}
+{"Time":"2026-11-11T19:57:12.193777368Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_44","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_44 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.193785252Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_44","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.193804811Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_45"}
+{"Time":"2026-11-11T19:57:12.193816127Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_45","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_45\n"}
+{"Time":"2026-11-11T19:57:12.194071653Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_45","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_45 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.194093075Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_45","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.194097694Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_46"}
+{"Time":"2026-11-11T19:57:12.194100974Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_46","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_46\n"}
+{"Time":"2026-11-11T19:57:12.194259648Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_46","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_46 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.194281136Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_46","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.194284358Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_47"}
+{"Time":"2026-11-11T19:57:12.194286651Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_47","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_47\n"}
+{"Time":"2026-11-11T19:57:12.194620335Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_47","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_47 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.194628446Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_47","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.194631991Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_48"}
+{"Time":"2026-11-11T19:57:12.194634584Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_48","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_48\n"}
+{"Time":"2026-11-11T19:57:12.195005211Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_48","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_48 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.195026962Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_48","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.19503172Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_49"}
+{"Time":"2026-11-11T19:57:12.195048085Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_49","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_49\n"}
+{"Time":"2026-11-11T19:57:12.195365921Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_49","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_49 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.195373935Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_49","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.195392833Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_50"}
+{"Time":"2026-11-11T19:57:12.195396093Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_50","Output":"=== RUN   TestACVP/keyGen/TgID_2/TcID_50\n"}
+{"Time":"2026-11-11T19:57:12.19567885Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_50","Output":"--- PASS: TestACVP/keyGen/TgID_2/TcID_50 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.195686685Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_2/TcID_50","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.195878221Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_51"}
+{"Time":"2026-11-11T19:57:12.195885543Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_51","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_51\n"}
+{"Time":"2026-11-11T19:57:12.196305236Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_51","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_51 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.196313439Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_51","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.196317139Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_52"}
+{"Time":"2026-11-11T19:57:12.196319832Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_52","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_52\n"}
+{"Time":"2026-11-11T19:57:12.196693598Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_52","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_52 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.19670146Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_52","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.196717992Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_53"}
+{"Time":"2026-11-11T19:57:12.196721837Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_53","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_53\n"}
+{"Time":"2026-11-11T19:57:12.197075728Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_53","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_53 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.197084318Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_53","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.197087782Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_54"}
+{"Time":"2026-11-11T19:57:12.197090171Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_54","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_54\n"}
+{"Time":"2026-11-11T19:57:12.1979156Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_54","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_54 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.197937593Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_54","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.197962833Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_55"}
+{"Time":"2026-11-11T19:57:12.197966949Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_55","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_55\n"}
+{"Time":"2026-11-11T19:57:12.198287676Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_55","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_55 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.198294195Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_55","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.198313151Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_56"}
+{"Time":"2026-11-11T19:57:12.198316556Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_56","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_56\n"}
+{"Time":"2026-11-11T19:57:12.198604643Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_56","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_56 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.198609636Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_56","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.198628744Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_57"}
+{"Time":"2026-11-11T19:57:12.198631259Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_57","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_57\n"}
+{"Time":"2026-11-11T19:57:12.198912038Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_57","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_57 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.198919395Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_57","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.198922823Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_58"}
+{"Time":"2026-11-11T19:57:12.198940853Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_58","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_58\n"}
+{"Time":"2026-11-11T19:57:12.199240884Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_58","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_58 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.199248239Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_58","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.199266249Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_59"}
+{"Time":"2026-11-11T19:57:12.199269234Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_59","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_59\n"}
+{"Time":"2026-11-11T19:57:12.19953487Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_59","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_59 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.199542421Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_59","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.199545975Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_60"}
+{"Time":"2026-11-11T19:57:12.199548577Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_60","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_60\n"}
+{"Time":"2026-11-11T19:57:12.199784168Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_60","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_60 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.199804737Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_60","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.199809541Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_61"}
+{"Time":"2026-11-11T19:57:12.199811987Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_61","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_61\n"}
+{"Time":"2026-11-11T19:57:12.200148096Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_61","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_61 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.200155516Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_61","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.200173104Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_62"}
+{"Time":"2026-11-11T19:57:12.200175831Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_62","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_62\n"}
+{"Time":"2026-11-11T19:57:12.200420092Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_62","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_62 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.200427535Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_62","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.200431022Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_63"}
+{"Time":"2026-11-11T19:57:12.20043347Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_63","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_63\n"}
+{"Time":"2026-11-11T19:57:12.200714906Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_63","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_63 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.200722482Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_63","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.200742267Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_64"}
+{"Time":"2026-11-11T19:57:12.200745Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_64","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_64\n"}
+{"Time":"2026-11-11T19:57:12.201080986Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_64","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_64 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.201088561Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_64","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.201091939Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_65"}
+{"Time":"2026-11-11T19:57:12.201094632Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_65","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_65\n"}
+{"Time":"2026-11-11T19:57:12.201362651Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_65","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_65 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.201370062Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_65","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.20138864Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_66"}
+{"Time":"2026-11-11T19:57:12.201391398Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_66","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_66\n"}
+{"Time":"2026-11-11T19:57:12.201643839Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_66","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_66 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.201650763Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_66","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.201656634Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_67"}
+{"Time":"2026-11-11T19:57:12.201660673Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_67","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_67\n"}
+{"Time":"2026-11-11T19:57:12.201948326Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_67","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_67 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.201981917Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_67","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.201991659Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_68"}
+{"Time":"2026-11-11T19:57:12.201997747Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_68","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_68\n"}
+{"Time":"2026-11-11T19:57:12.202258396Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_68","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_68 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.20226616Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_68","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.202269599Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_69"}
+{"Time":"2026-11-11T19:57:12.202272115Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_69","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_69\n"}
+{"Time":"2026-11-11T19:57:12.202570184Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_69","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_69 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.202577662Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_69","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.202581111Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_70"}
+{"Time":"2026-11-11T19:57:12.202583517Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_70","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_70\n"}
+{"Time":"2026-11-11T19:57:12.20291833Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_70","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_70 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.202925897Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_70","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.202929546Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_71"}
+{"Time":"2026-11-11T19:57:12.202933001Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_71","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_71\n"}
+{"Time":"2026-11-11T19:57:12.203217855Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_71","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_71 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.203225421Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_71","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.203228932Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_72"}
+{"Time":"2026-11-11T19:57:12.203231337Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_72","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_72\n"}
+{"Time":"2026-11-11T19:57:12.203478711Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_72","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_72 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.203491181Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_72","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.203496713Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_73"}
+{"Time":"2026-11-11T19:57:12.203499117Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_73","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_73\n"}
+{"Time":"2026-11-11T19:57:12.203765206Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_73","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_73 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.203773218Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_73","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.203778954Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_74"}
+{"Time":"2026-11-11T19:57:12.203782315Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_74","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_74\n"}
+{"Time":"2026-11-11T19:57:12.204145568Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_74","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_74 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.204152942Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_74","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.204156444Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_75"}
+{"Time":"2026-11-11T19:57:12.204158991Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_75","Output":"=== RUN   TestACVP/keyGen/TgID_3/TcID_75\n"}
+{"Time":"2026-11-11T19:57:12.204433962Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_75","Output":"--- PASS: TestACVP/keyGen/TgID_3/TcID_75 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.204442641Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen/TgID_3/TcID_75","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.204453385Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Output":"--- PASS: TestACVP/keyGen (0.04s)\n"}
+{"Time":"2026-11-11T19:57:12.204461524Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Elapsed":0.04}
+{"Time":"2026-11-11T19:57:12.204469255Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap"}
+{"Time":"2026-11-11T19:57:12.204473829Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Output":"=== RUN   TestACVP/encapDecap\n"}
+{"Time":"2026-11-11T19:57:12.214793122Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_1"}
+{"Time":"2026-11-11T19:57:12.214801421Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_1","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_1\n"}
+{"Time":"2026-11-11T19:57:12.214816705Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_1","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_1 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.214825169Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_1","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.214847285Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_2"}
+{"Time":"2026-11-11T19:57:12.214850962Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_2","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_2\n"}
+{"Time":"2026-11-11T19:57:12.214944706Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_2","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_2 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.214950657Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_2","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.214963281Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_3"}
+{"Time":"2026-11-11T19:57:12.214966727Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_3","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_3\n"}
+{"Time":"2026-11-11T19:57:12.215046444Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_3","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_3 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215054376Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_3","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215075838Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_4"}
+{"Time":"2026-11-11T19:57:12.215082782Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_4","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_4\n"}
+{"Time":"2026-11-11T19:57:12.215162749Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_4","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_4 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215168353Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_4","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215173783Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_5"}
+{"Time":"2026-11-11T19:57:12.215180254Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_5","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_5\n"}
+{"Time":"2026-11-11T19:57:12.215256172Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_5","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_5 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215262895Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_5","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215269827Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_6"}
+{"Time":"2026-11-11T19:57:12.215274584Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_6","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_6\n"}
+{"Time":"2026-11-11T19:57:12.215365381Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_6","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_6 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215371419Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_6","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215379589Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_7"}
+{"Time":"2026-11-11T19:57:12.21538452Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_7","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_7\n"}
+{"Time":"2026-11-11T19:57:12.2154681Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_7","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_7 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215475437Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_7","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215482636Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_8"}
+{"Time":"2026-11-11T19:57:12.215487276Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_8","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_8\n"}
+{"Time":"2026-11-11T19:57:12.215560717Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_8","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_8 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215567041Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_8","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215573892Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_9"}
+{"Time":"2026-11-11T19:57:12.215577567Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_9","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_9\n"}
+{"Time":"2026-11-11T19:57:12.215662804Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_9","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_9 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215667051Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_9","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215672162Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_10"}
+{"Time":"2026-11-11T19:57:12.215674652Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_10","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_10\n"}
+{"Time":"2026-11-11T19:57:12.2157735Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_10","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_10 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.215780851Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_10","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215786201Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_11"}
+{"Time":"2026-11-11T19:57:12.215789596Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_11","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_11\n"}
+{"Time":"2026-11-11T19:57:12.215889768Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_11","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_11 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.21589692Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_11","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.215903966Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_12"}
+{"Time":"2026-11-11T19:57:12.215907472Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_12","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_12\n"}
+{"Time":"2026-11-11T19:57:12.215998406Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_12","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_12 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216002991Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_12","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216008408Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_13"}
+{"Time":"2026-11-11T19:57:12.216010813Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_13","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_13\n"}
+{"Time":"2026-11-11T19:57:12.216096218Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_13","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_13 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216103537Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_13","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216110609Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_14"}
+{"Time":"2026-11-11T19:57:12.216116501Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_14","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_14\n"}
+{"Time":"2026-11-11T19:57:12.216191874Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_14","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_14 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216198121Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_14","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216205576Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_15"}
+{"Time":"2026-11-11T19:57:12.2162099Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_15","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_15\n"}
+{"Time":"2026-11-11T19:57:12.216293276Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_15","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_15 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216298619Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_15","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216304035Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_16"}
+{"Time":"2026-11-11T19:57:12.216307467Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_16","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_16\n"}
+{"Time":"2026-11-11T19:57:12.216421074Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_16","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_16 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216426346Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_16","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216431662Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_17"}
+{"Time":"2026-11-11T19:57:12.216435096Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_17","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_17\n"}
+{"Time":"2026-11-11T19:57:12.21653179Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_17","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_17 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216539264Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_17","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216544657Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_18"}
+{"Time":"2026-11-11T19:57:12.216547999Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_18","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_18\n"}
+{"Time":"2026-11-11T19:57:12.216657592Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_18","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_18 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216664937Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_18","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216684062Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_19"}
+{"Time":"2026-11-11T19:57:12.216687573Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_19","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_19\n"}
+{"Time":"2026-11-11T19:57:12.216798323Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_19","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_19 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216817763Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_19","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216823323Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_20"}
+{"Time":"2026-11-11T19:57:12.216826756Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_20","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_20\n"}
+{"Time":"2026-11-11T19:57:12.216911002Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_20","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_20 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.216918059Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_20","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.216924445Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_21"}
+{"Time":"2026-11-11T19:57:12.216929956Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_21","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_21\n"}
+{"Time":"2026-11-11T19:57:12.217019414Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_21","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_21 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.217040159Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_21","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.217045693Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_22"}
+{"Time":"2026-11-11T19:57:12.21704907Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_22","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_22\n"}
+{"Time":"2026-11-11T19:57:12.21713113Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_22","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_22 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.217137768Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_22","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.217144741Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_23"}
+{"Time":"2026-11-11T19:57:12.217149863Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_23","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_23\n"}
+{"Time":"2026-11-11T19:57:12.217259453Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_23","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_23 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.217279325Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_23","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.217286378Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_24"}
+{"Time":"2026-11-11T19:57:12.217291193Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_24","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_24\n"}
+{"Time":"2026-11-11T19:57:12.217369388Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_24","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_24 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.217376347Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_24","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.21738411Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_25"}
+{"Time":"2026-11-11T19:57:12.217404472Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_25","Output":"=== RUN   TestACVP/encapDecap/TgID_1/TcID_25\n"}
+{"Time":"2026-11-11T19:57:12.217471649Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_25","Output":"--- PASS: TestACVP/encapDecap/TgID_1/TcID_25 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.217478317Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_1/TcID_25","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.219669663Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_26"}
+{"Time":"2026-11-11T19:57:12.219676317Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_26","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_26\n"}
+{"Time":"2026-11-11T19:57:12.219854083Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_26","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_26 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.219880669Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_26","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.219887495Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_27"}
+{"Time":"2026-11-11T19:57:12.219891399Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_27","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_27\n"}
+{"Time":"2026-11-11T19:57:12.219988224Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_27","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_27 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220009492Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_27","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220030887Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_28"}
+{"Time":"2026-11-11T19:57:12.220049002Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_28","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_28\n"}
+{"Time":"2026-11-11T19:57:12.220163037Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_28","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_28 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220169286Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_28","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.2201772Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_29"}
+{"Time":"2026-11-11T19:57:12.220180699Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_29","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_29\n"}
+{"Time":"2026-11-11T19:57:12.220292232Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_29","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_29 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220298699Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_29","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220304222Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_30"}
+{"Time":"2026-11-11T19:57:12.220307813Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_30","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_30\n"}
+{"Time":"2026-11-11T19:57:12.220420333Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_30","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_30 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220426146Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_30","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220447437Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_31"}
+{"Time":"2026-11-11T19:57:12.22045239Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_31","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_31\n"}
+{"Time":"2026-11-11T19:57:12.220585897Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_31","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_31 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220593958Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_31","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220600088Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_32"}
+{"Time":"2026-11-11T19:57:12.220603401Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_32","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_32\n"}
+{"Time":"2026-11-11T19:57:12.220729509Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_32","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_32 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220751221Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_32","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220757674Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_33"}
+{"Time":"2026-11-11T19:57:12.220761246Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_33","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_33\n"}
+{"Time":"2026-11-11T19:57:12.220876609Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_33","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_33 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.220886403Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_33","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.220892908Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_34"}
+{"Time":"2026-11-11T19:57:12.220896585Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_34","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_34\n"}
+{"Time":"2026-11-11T19:57:12.221055584Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_34","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_34 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221063379Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_34","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221082226Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_35"}
+{"Time":"2026-11-11T19:57:12.221085768Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_35","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_35\n"}
+{"Time":"2026-11-11T19:57:12.221181109Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_35","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_35 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221188727Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_35","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221194545Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_36"}
+{"Time":"2026-11-11T19:57:12.221198146Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_36","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_36\n"}
+{"Time":"2026-11-11T19:57:12.221286538Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_36","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_36 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221293686Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_36","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221312954Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_37"}
+{"Time":"2026-11-11T19:57:12.22131643Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_37","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_37\n"}
+{"Time":"2026-11-11T19:57:12.221423718Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_37","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_37 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221431676Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_37","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221437704Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_38"}
+{"Time":"2026-11-11T19:57:12.22144247Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_38","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_38\n"}
+{"Time":"2026-11-11T19:57:12.221520869Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_38","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_38 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221527815Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_38","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221533371Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_39"}
+{"Time":"2026-11-11T19:57:12.221536724Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_39","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_39\n"}
+{"Time":"2026-11-11T19:57:12.221617131Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_39","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_39 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221624428Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_39","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221630445Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_40"}
+{"Time":"2026-11-11T19:57:12.22163382Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_40","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_40\n"}
+{"Time":"2026-11-11T19:57:12.221758395Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_40","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_40 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221765423Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_40","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221771292Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_41"}
+{"Time":"2026-11-11T19:57:12.221774721Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_41","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_41\n"}
+{"Time":"2026-11-11T19:57:12.22191727Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_41","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_41 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.221924513Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_41","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.221930262Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_42"}
+{"Time":"2026-11-11T19:57:12.22193359Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_42","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_42\n"}
+{"Time":"2026-11-11T19:57:12.222051914Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_42","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_42 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222071326Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_42","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222076809Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_43"}
+{"Time":"2026-11-11T19:57:12.22208012Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_43","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_43\n"}
+{"Time":"2026-11-11T19:57:12.222161836Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_43","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_43 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222181858Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_43","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222187314Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_44"}
+{"Time":"2026-11-11T19:57:12.222190625Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_44","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_44\n"}
+{"Time":"2026-11-11T19:57:12.222283938Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_44","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_44 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222290662Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_44","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222299205Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_45"}
+{"Time":"2026-11-11T19:57:12.222302143Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_45","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_45\n"}
+{"Time":"2026-11-11T19:57:12.222411698Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_45","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_45 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222419386Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_45","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222425148Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_46"}
+{"Time":"2026-11-11T19:57:12.22242848Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_46","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_46\n"}
+{"Time":"2026-11-11T19:57:12.222506661Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_46","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_46 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222513712Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_46","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.22251935Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_47"}
+{"Time":"2026-11-11T19:57:12.2225227Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_47","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_47\n"}
+{"Time":"2026-11-11T19:57:12.222628976Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_47","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_47 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.22263579Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_47","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222641436Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_48"}
+{"Time":"2026-11-11T19:57:12.222645019Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_48","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_48\n"}
+{"Time":"2026-11-11T19:57:12.22276975Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_48","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_48 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222776585Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_48","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222782283Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_49"}
+{"Time":"2026-11-11T19:57:12.222785683Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_49","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_49\n"}
+{"Time":"2026-11-11T19:57:12.222912394Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_49","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_49 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.222919225Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_49","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.222924812Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_50"}
+{"Time":"2026-11-11T19:57:12.22292823Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_50","Output":"=== RUN   TestACVP/encapDecap/TgID_2/TcID_50\n"}
+{"Time":"2026-11-11T19:57:12.223113319Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_50","Output":"--- PASS: TestACVP/encapDecap/TgID_2/TcID_50 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.223120418Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_2/TcID_50","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.224405737Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_51"}
+{"Time":"2026-11-11T19:57:12.224412743Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_51","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_51\n"}
+{"Time":"2026-11-11T19:57:12.224596155Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_51","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_51 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.224619554Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_51","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.224624606Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_52"}
+{"Time":"2026-11-11T19:57:12.224627982Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_52","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_52\n"}
+{"Time":"2026-11-11T19:57:12.224712444Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_52","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_52 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.224721481Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_52","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.224729344Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_53"}
+{"Time":"2026-11-11T19:57:12.224734557Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_53","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_53\n"}
+{"Time":"2026-11-11T19:57:12.224892219Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_53","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_53 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.224899739Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_53","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.224905761Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_54"}
+{"Time":"2026-11-11T19:57:12.224909179Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_54","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_54\n"}
+{"Time":"2026-11-11T19:57:12.225102956Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_54","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_54 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.225122606Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_54","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.225128318Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_55"}
+{"Time":"2026-11-11T19:57:12.225131547Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_55","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_55\n"}
+{"Time":"2026-11-11T19:57:12.225360294Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_55","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_55 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.225366573Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_55","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.225386502Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_56"}
+{"Time":"2026-11-11T19:57:12.225391064Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_56","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_56\n"}
+{"Time":"2026-11-11T19:57:12.225607334Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_56","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_56 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.225615302Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_56","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.22563392Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_57"}
+{"Time":"2026-11-11T19:57:12.225636642Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_57","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_57\n"}
+{"Time":"2026-11-11T19:57:12.225852193Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_57","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_57 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.225859776Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_57","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.225879715Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_58"}
+{"Time":"2026-11-11T19:57:12.225882768Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_58","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_58\n"}
+{"Time":"2026-11-11T19:57:12.226100149Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_58","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_58 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.226105409Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_58","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.226123243Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_59"}
+{"Time":"2026-11-11T19:57:12.22612577Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_59","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_59\n"}
+{"Time":"2026-11-11T19:57:12.226282214Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_59","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_59 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.226287534Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_59","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.226291966Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_60"}
+{"Time":"2026-11-11T19:57:12.226294354Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_60","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_60\n"}
+{"Time":"2026-11-11T19:57:12.22648711Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_60","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_60 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.226492749Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_60","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.226498216Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_61"}
+{"Time":"2026-11-11T19:57:12.226501615Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_61","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_61\n"}
+{"Time":"2026-11-11T19:57:12.226765147Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_61","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_61 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.226772957Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_61","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.226777135Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_62"}
+{"Time":"2026-11-11T19:57:12.226780538Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_62","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_62\n"}
+{"Time":"2026-11-11T19:57:12.227049821Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_62","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_62 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.22705728Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_62","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.227075243Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_63"}
+{"Time":"2026-11-11T19:57:12.227079191Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_63","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_63\n"}
+{"Time":"2026-11-11T19:57:12.227177268Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_63","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_63 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.227182732Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_63","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.227187429Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_64"}
+{"Time":"2026-11-11T19:57:12.227190235Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_64","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_64\n"}
+{"Time":"2026-11-11T19:57:12.227385591Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_64","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_64 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.227390836Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_64","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.227685888Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_65"}
+{"Time":"2026-11-11T19:57:12.227691788Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_65","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_65\n"}
+{"Time":"2026-11-11T19:57:12.227890586Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_65","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_65 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.227910013Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_65","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.227915902Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_66"}
+{"Time":"2026-11-11T19:57:12.227933476Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_66","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_66\n"}
+{"Time":"2026-11-11T19:57:12.228146642Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_66","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_66 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.228151953Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_66","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.228156543Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_67"}
+{"Time":"2026-11-11T19:57:12.228159077Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_67","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_67\n"}
+{"Time":"2026-11-11T19:57:12.228381561Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_67","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_67 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.228387197Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_67","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.228392518Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_68"}
+{"Time":"2026-11-11T19:57:12.228395718Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_68","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_68\n"}
+{"Time":"2026-11-11T19:57:12.228696312Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_68","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_68 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.228702585Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_68","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.22870668Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_69"}
+{"Time":"2026-11-11T19:57:12.228710202Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_69","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_69\n"}
+{"Time":"2026-11-11T19:57:12.228959572Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_69","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_69 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.22896607Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_69","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.22898234Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_70"}
+{"Time":"2026-11-11T19:57:12.228984801Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_70","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_70\n"}
+{"Time":"2026-11-11T19:57:12.2292403Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_70","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_70 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.229248043Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_70","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.229251548Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_71"}
+{"Time":"2026-11-11T19:57:12.229254481Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_71","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_71\n"}
+{"Time":"2026-11-11T19:57:12.229440243Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_71","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_71 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.229447978Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_71","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.229465779Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_72"}
+{"Time":"2026-11-11T19:57:12.22946908Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_72","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_72\n"}
+{"Time":"2026-11-11T19:57:12.229606523Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_72","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_72 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.229612907Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_72","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.229618875Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_73"}
+{"Time":"2026-11-11T19:57:12.229623226Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_73","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_73\n"}
+{"Time":"2026-11-11T19:57:12.229828859Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_73","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_73 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.229835368Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_73","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.229840955Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_74"}
+{"Time":"2026-11-11T19:57:12.229844367Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_74","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_74\n"}
+{"Time":"2026-11-11T19:57:12.230039387Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_74","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_74 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.230044278Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_74","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.230048466Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_75"}
+{"Time":"2026-11-11T19:57:12.230050907Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_75","Output":"=== RUN   TestACVP/encapDecap/TgID_3/TcID_75\n"}
+{"Time":"2026-11-11T19:57:12.230325164Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_75","Output":"--- PASS: TestACVP/encapDecap/TgID_3/TcID_75 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.230332793Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_3/TcID_75","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.230783123Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_76"}
+{"Time":"2026-11-11T19:57:12.230790392Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_76","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_76\n"}
+{"Time":"2026-11-11T19:57:12.230851586Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_76","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_76 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.230872936Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_76","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.230882359Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_77"}
+{"Time":"2026-11-11T19:57:12.230887686Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_77","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_77\n"}
+{"Time":"2026-11-11T19:57:12.230925006Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_77","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_77 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.230946392Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_77","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.230977356Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_78"}
+{"Time":"2026-11-11T19:57:12.230984585Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_78","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_78\n"}
+{"Time":"2026-11-11T19:57:12.231039158Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_78","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_78 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231049561Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_78","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231056063Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_79"}
+{"Time":"2026-11-11T19:57:12.231059988Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_79","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_79\n"}
+{"Time":"2026-11-11T19:57:12.231107923Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_79","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_79 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231115427Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_79","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231122568Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_80"}
+{"Time":"2026-11-11T19:57:12.23112613Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_80","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_80\n"}
+{"Time":"2026-11-11T19:57:12.231174177Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_80","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_80 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231181361Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_80","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231187238Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_81"}
+{"Time":"2026-11-11T19:57:12.231191116Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_81","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_81\n"}
+{"Time":"2026-11-11T19:57:12.231245419Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_81","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_81 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231254085Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_81","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231258743Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_82"}
+{"Time":"2026-11-11T19:57:12.231262098Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_82","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_82\n"}
+{"Time":"2026-11-11T19:57:12.231307887Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_82","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_82 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231314745Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_82","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231321537Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_83"}
+{"Time":"2026-11-11T19:57:12.231326572Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_83","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_83\n"}
+{"Time":"2026-11-11T19:57:12.231386291Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_83","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_83 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.23139318Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_83","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231401361Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_84"}
+{"Time":"2026-11-11T19:57:12.231404868Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_84","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_84\n"}
+{"Time":"2026-11-11T19:57:12.231454069Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_84","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_84 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231460933Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_84","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.231466547Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_85"}
+{"Time":"2026-11-11T19:57:12.231469918Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_85","Output":"=== RUN   TestACVP/encapDecap/TgID_4/TcID_85\n"}
+{"Time":"2026-11-11T19:57:12.231517645Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_85","Output":"--- PASS: TestACVP/encapDecap/TgID_4/TcID_85 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.231523433Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_4/TcID_85","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233203251Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_86"}
+{"Time":"2026-11-11T19:57:12.233209991Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_86","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_86\n"}
+{"Time":"2026-11-11T19:57:12.233299706Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_86","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_86 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233308576Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_86","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233314776Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_87"}
+{"Time":"2026-11-11T19:57:12.233319988Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_87","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_87\n"}
+{"Time":"2026-11-11T19:57:12.233326947Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_87","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_87 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233333167Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_87","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233340519Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_88"}
+{"Time":"2026-11-11T19:57:12.233344326Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_88","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_88\n"}
+{"Time":"2026-11-11T19:57:12.233405039Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_88","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_88 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233412995Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_88","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233421784Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_89"}
+{"Time":"2026-11-11T19:57:12.233426261Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_89","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_89\n"}
+{"Time":"2026-11-11T19:57:12.233457379Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_89","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_89 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.23347592Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_89","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233483436Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_90"}
+{"Time":"2026-11-11T19:57:12.233488301Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_90","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_90\n"}
+{"Time":"2026-11-11T19:57:12.233532221Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_90","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_90 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233538396Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_90","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.23354383Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_91"}
+{"Time":"2026-11-11T19:57:12.233547591Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_91","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_91\n"}
+{"Time":"2026-11-11T19:57:12.233600692Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_91","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_91 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233609765Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_91","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233616018Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_92"}
+{"Time":"2026-11-11T19:57:12.233620277Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_92","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_92\n"}
+{"Time":"2026-11-11T19:57:12.233665508Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_92","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_92 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233671815Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_92","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233677369Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_93"}
+{"Time":"2026-11-11T19:57:12.233681329Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_93","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_93\n"}
+{"Time":"2026-11-11T19:57:12.233727225Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_93","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_93 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233734508Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_93","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233740019Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_94"}
+{"Time":"2026-11-11T19:57:12.23374345Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_94","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_94\n"}
+{"Time":"2026-11-11T19:57:12.233781885Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_94","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_94 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233792216Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_94","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.233799798Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_95"}
+{"Time":"2026-11-11T19:57:12.233803438Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_95","Output":"=== RUN   TestACVP/encapDecap/TgID_5/TcID_95\n"}
+{"Time":"2026-11-11T19:57:12.233852392Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_95","Output":"--- PASS: TestACVP/encapDecap/TgID_5/TcID_95 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.233858473Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_5/TcID_95","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236090052Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_96"}
+{"Time":"2026-11-11T19:57:12.236095082Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_96","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_96\n"}
+{"Time":"2026-11-11T19:57:12.236152214Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_96","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_96 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236176838Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_96","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236189061Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_97"}
+{"Time":"2026-11-11T19:57:12.236207697Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_97","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_97\n"}
+{"Time":"2026-11-11T19:57:12.236320211Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_97","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_97 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236326603Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_97","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236332035Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_98"}
+{"Time":"2026-11-11T19:57:12.236335284Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_98","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_98\n"}
+{"Time":"2026-11-11T19:57:12.23643103Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_98","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_98 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236436784Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_98","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236455034Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_99"}
+{"Time":"2026-11-11T19:57:12.236458433Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_99","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_99\n"}
+{"Time":"2026-11-11T19:57:12.236543438Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_99","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_99 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236550826Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_99","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236557028Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_100"}
+{"Time":"2026-11-11T19:57:12.236560455Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_100","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_100\n"}
+{"Time":"2026-11-11T19:57:12.236607035Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_100","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_100 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236612849Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_100","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236618431Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_101"}
+{"Time":"2026-11-11T19:57:12.236621831Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_101","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_101\n"}
+{"Time":"2026-11-11T19:57:12.236682536Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_101","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_101 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236688548Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_101","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236694032Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_102"}
+{"Time":"2026-11-11T19:57:12.236697464Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_102","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_102\n"}
+{"Time":"2026-11-11T19:57:12.236817518Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_102","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_102 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236823462Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_102","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.23682927Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_103"}
+{"Time":"2026-11-11T19:57:12.236832686Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_103","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_103\n"}
+{"Time":"2026-11-11T19:57:12.236883901Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_103","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_103 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236890083Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_103","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.23689556Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_104"}
+{"Time":"2026-11-11T19:57:12.236898994Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_104","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_104\n"}
+{"Time":"2026-11-11T19:57:12.23696548Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_104","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_104 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.236971383Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_104","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.236977012Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_105"}
+{"Time":"2026-11-11T19:57:12.236980374Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_105","Output":"=== RUN   TestACVP/encapDecap/TgID_6/TcID_105\n"}
+{"Time":"2026-11-11T19:57:12.237034577Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_105","Output":"--- PASS: TestACVP/encapDecap/TgID_6/TcID_105 (0.00s)\n"}
+{"Time":"2026-11-11T19:57:12.237042028Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap/TgID_6/TcID_105","Elapsed":0}
+{"Time":"2026-11-11T19:57:12.237046917Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Output":"--- PASS: TestACVP/encapDecap (0.03s)\n"}
+{"Time":"2026-11-11T19:57:12.237052332Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Elapsed":0.03}
+{"Time":"2026-11-11T19:57:12.237058846Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Output":"--- PASS: TestACVP (0.07s)\n"}
+{"Time":"2026-11-11T19:57:12.237066515Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Elapsed":0.07}
+{"Time":"2026-11-11T19:57:12.23707291Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Output":"PASS\n"}
+{"Time":"2026-11-11T19:57:12.237709416Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Output":"ok  \tgithub.com/cloudflare/circl/kem/mlkem\t0.073s\n"}
+{"Time":"2026-11-11T19:57:12.238529357Z","Action":"pass","Package":"github.com/cloudflare/circl/kem/mlkem","Elapsed":0.074}

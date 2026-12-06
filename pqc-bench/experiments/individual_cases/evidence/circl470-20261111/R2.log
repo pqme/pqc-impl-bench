@@ -1,0 +1,49 @@
+=== ["git", "rev-parse", "HEAD"] ===
+d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb  /tmp/test.patch
+ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["sha256sum", "kem/mlkem/acvp_test.go"] ===
+4f5d243a44c5837ca669475589008089107ceec82ea2b197c0db04effeffb0a3  kem/mlkem/acvp_test.go
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz"] ===
+1daed3c5730a9cf22ab85858173004e66510339352b600abcd969fc2508f06bc  kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz"] ===
+a02dcd5d9112588bd9c309d985bf22a2c4c63bb8393d1c17f6cdb14ed7d83bd9  kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz"] ===
+bf6fd5d18e072342321917f08645bfc6d43bc13f4363634b2d1dd8263f649803  kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz
+
+=== ["sha256sum", "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz"] ===
+8078b3ede531e54f71aed25e6af1334c8640df54934d3af69433387ae2074b68  kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz
+
+=== ["git", "apply", "--check", "/tmp/individual-cases.patch"] ===
+
+=== ["git", "apply", "/tmp/individual-cases.patch"] ===
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./kem/mlkem"] ===
+
+=== ["bash", "-c", "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem"] ===
+{"Time":"2026-11-11T19:57:03.796004287Z","Action":"start","Package":"github.com/cloudflare/circl/kem/mlkem"}
+{"Time":"2026-11-11T19:57:03.798337735Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP"}
+{"Time":"2026-11-11T19:57:03.798363749Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Output":"=== RUN   TestACVP\n"}
+{"Time":"2026-11-11T19:57:03.798452748Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen"}
+{"Time":"2026-11-11T19:57:03.798457187Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Output":"=== RUN   TestACVP/keyGen\n"}
+{"Time":"2026-11-11T19:57:03.813525892Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Output":"    acvp_test.go:135: No such scheme: ML-KEM-512\n"}
+{"Time":"2026-11-11T19:57:03.813545999Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Output":"--- FAIL: TestACVP/keyGen (0.02s)\n"}
+{"Time":"2026-11-11T19:57:03.813554939Z","Action":"fail","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/keyGen","Elapsed":0.02}
+{"Time":"2026-11-11T19:57:03.813579637Z","Action":"run","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap"}
+{"Time":"2026-11-11T19:57:03.8135847Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Output":"=== RUN   TestACVP/encapDecap\n"}
+{"Time":"2026-11-11T19:57:03.824187843Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Output":"    acvp_test.go:191: No such scheme: ML-KEM-512\n"}
+{"Time":"2026-11-11T19:57:03.824215709Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Output":"--- FAIL: TestACVP/encapDecap (0.01s)\n"}
+{"Time":"2026-11-11T19:57:03.824232574Z","Action":"fail","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP/encapDecap","Elapsed":0.01}
+{"Time":"2026-11-11T19:57:03.824239804Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Output":"--- FAIL: TestACVP (0.03s)\n"}
+{"Time":"2026-11-11T19:57:03.824259625Z","Action":"fail","Package":"github.com/cloudflare/circl/kem/mlkem","Test":"TestACVP","Elapsed":0.03}
+{"Time":"2026-11-11T19:57:03.824265295Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Output":"FAIL\n"}
+{"Time":"2026-11-11T19:57:03.825051806Z","Action":"output","Package":"github.com/cloudflare/circl/kem/mlkem","Output":"FAIL\tgithub.com/cloudflare/circl/kem/mlkem\t0.029s\n"}
+{"Time":"2026-11-11T19:57:03.825061856Z","Action":"fail","Package":"github.com/cloudflare/circl/kem/mlkem","Elapsed":0.029}

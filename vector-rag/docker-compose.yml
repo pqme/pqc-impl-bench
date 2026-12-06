@@ -1,0 +1,12 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.6  # pinned; matches qdrant-client 1.12.x
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+    volumes:
+      - qdrant_data_v1_12:/qdrant/storage
+
+volumes:
+  # A new volume for the pinned version; the older qdrant_data (written by `latest`) is untouched.
+  qdrant_data_v1_12:

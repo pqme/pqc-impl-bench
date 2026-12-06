@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "FIPS-203-ML-KEM-final.pdf": {
+      "markdown": "FIPS-203-ML-KEM-final.md",
+      "markdown_sha256": "b7a7ccf50032e1603c9f9a3c315d0e4bfcc428ccbaf54e56154ffcc7b52087c8",
+      "pdf": "FIPS-203-ML-KEM-final.pdf",
+      "pdf_sha256": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+      "source": "/Users/reviewer/dev/research/pqcimpl-bench/pqc-bench/inference/specs/final/FIPS-203-ML-KEM-final.pdf"
+    },
+    "FIPS-204-ML-DSA-final.pdf": {
+      "markdown": "FIPS-204-ML-DSA-final.md",
+      "markdown_sha256": "720d92bb0ad6a14f1556ae01c81eff334ac427ed443c599133eb5173df98a980",
+      "pdf": "FIPS-204-ML-DSA-final.pdf",
+      "pdf_sha256": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+      "source": "/Users/reviewer/dev/research/pqcimpl-bench/pqc-bench/inference/specs/final/FIPS-204-ML-DSA-final.pdf"
+    },
+    "FIPS-205-SLH-DSA-final.pdf": {
+      "markdown": "FIPS-205-SLH-DSA-final.md",
+      "markdown_sha256": "6665539a95bc91b63fa7aae7cd7e62a04c132528088a012b451e0600f657d455",
+      "pdf": "FIPS-205-SLH-DSA-final.pdf",
+      "pdf_sha256": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d",
+      "source": "/Users/reviewer/dev/research/pqcimpl-bench/pqc-bench/inference/specs/final/FIPS-205-SLH-DSA-final.pdf"
+    }
+  }
+}

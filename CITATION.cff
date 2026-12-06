@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper below."
+title: "PQCImplement-Bench replication package"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Saha Dip"
+    given-names: "Souhardya"
+  - family-names: "Fakorede"
+    given-names: "Moshood A."
+  - family-names: "Siddique"
+    given-names: "A. B."
+  - family-names: "Farooq"
+    given-names: "Umar"
+license: MIT
+abstract: "A benchmark of 15 post-quantum cryptography implementation tasks from 14 pull requests, with PR-test correctness and NIST ACVP conformance evaluation."
+repository-code: "https://github.com/pqme/pqc-impl-bench"
+url: "https://github.com/pqme/pqc-impl-bench"
+preferred-citation:
+  type: article
+  title: "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries"
+  authors:
+    - family-names: "Saha Dip"
+      given-names: "Souhardya"
+    - family-names: "Fakorede"
+      given-names: "Moshood A."
+    - family-names: "Siddique"
+      given-names: "A. B."
+    - family-names: "Farooq"
+      given-names: "Umar"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.03088v1"

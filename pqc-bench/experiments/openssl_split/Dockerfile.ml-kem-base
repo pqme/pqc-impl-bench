@@ -1,0 +1,8 @@
+# Standalone ML-KEM base: pinned upstream ML-DSA-complete revision.
+# The all-task builder in replication/build_images.py also embeds frozen patches.
+FROM debian@sha256:9344f8b8992482f80cba753f323adeaf17690076c095ccff6cc9536be98185dc
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates build-essential perl && rm -rf /var/lib/apt/lists/*
+WORKDIR /repo
+RUN git init && git remote add origin https://github.com/openssl/openssl.git && git fetch origin 1c2ac86c44e520114a884d33e1e7fbb0db7b7fba && git checkout --detach 1c2ac86c44e520114a884d33e1e7fbb0db7b7fba
+RUN ./Configure no-shared no-docs && make errors && make -j4
+RUN git reset --hard 1c2ac86c44e520114a884d33e1e7fbb0db7b7fba

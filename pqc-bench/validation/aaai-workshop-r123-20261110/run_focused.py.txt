@@ -1,0 +1,92 @@
+"""Reproduce the workshop's focused R1/R2/R3 run, without uploading images."""
+import csv
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+RUN = Path(__file__).resolve().parent
+BENCH = RUN.parents[2]
+sys.path.insert(0, str(BENCH))
+from pqc_bench.suite.helpers import atomic_json, run_logged, utc_now
+from pqc_bench.suite.images import image_metadata, image_ready_for_suite
+from pqc_bench.suite.results import read_suite_result
+from pqc_bench.recipes import get_recipe
+from pqc_bench.parse import get_parser
+from pqc_bench.docker_runner import verify_image_patches
+
+MANIFEST = BENCH / 'instances.jsonl'
+PLAN = json.loads((RUN / 'plan.json').read_text())
+
+def summaries(results):
+    atomic_json(RUN/'summary.json',results)
+    table=[]
+    for r in results:
+        report=r['focused'].get('report') or {}
+        table.append(dict(instance_id=r['instance_id'],status=r['status'],
+            r1_count=report.get('r1_count'),r2_count=report.get('r2_count'),r3_count=report.get('r3_count'),
+            **r['focused']['phase_exit_codes'],valid=report.get('valid'),
+            image_id=(r.get('image') or {}).get('id'),base_verified=r.get('base_verified'),
+            targets_match=r.get('targets_match'),ghcr_tag=r.get('ghcr_tag')))
+    if table:
+        with (RUN/'summary.csv').open('w',newline='') as f:
+            w=csv.DictWriter(f,fieldnames=list(table[0]));w.writeheader();w.writerows(table)
+
+with MANIFEST.open('rb') as f: manifest_sha=hashlib.file_digest(f,'sha256').hexdigest()
+meta={'started_at':utc_now(),'manifest':str(MANIFEST),'manifest_sha256':manifest_sha,
+      'scope':'focused PR tests','phases':['r1_base','r2_test_patch','r3_test_and_fix'],
+      'push':False,'instances':[p['instance_id'] for p in PLAN]}
+if (RUN/'run.json').exists():
+    old=json.loads((RUN/'run.json').read_text());assert old['manifest_sha256']==manifest_sha
+    meta=old
+else: atomic_json(RUN/'run.json',meta)
+results=[]
+for index,p in enumerate(PLAN,1):
+    iid=p['instance_id'];folder=RUN/'instances'/iid;result_path=folder/'result.json'
+    if result_path.exists():
+        results.append(json.loads(result_path.read_text()));summaries(results);continue
+    if shutil.disk_usage(RUN).free < 3*1024**3:
+        raise SystemExit('Stopped before next build: less than 3 GiB free; resume after freeing space.')
+    print(f'[{index}/14] {iid}',flush=True)
+    folder.mkdir(parents=True,exist_ok=True);work=folder/'focused'
+    started=utc_now()
+    command=[sys.executable,str(BENCH/'run_instance.py'),'--jsonl',str(MANIFEST),'--instance-id',iid,'--workdir',str(work)]
+    exit_code=run_logged(command,folder/'runner.log')
+    result={'instance_id':iid,'base_commit':p['base_commit'],'recipe_digest':p['recipe_digest'],
+            'started_at':started,'finished_at':utc_now(),'local_image':p['local_image'],
+            'focused':read_suite_result(work,exit_code,p['focused_command']),
+            'image':None,'base_verified':False,'targets_match':False,'status':'failed'}
+    if image_ready_for_suite(work,(folder/'runner.log').read_text()):
+        try:
+            verify_image_patches(work,p['local_image'])
+            probe=subprocess.run(['docker','run','--rm',p['local_image'],'bash','-c',
+                'git rev-parse HEAD && git status --porcelain --untracked-files=no'],text=True,capture_output=True,check=True)
+            (folder/'base-verification.log').write_text(probe.stdout+probe.stderr)
+            result['base_verified']=probe.stdout.strip()==p['base_commit']
+            if result['base_verified']:
+                immutable=p['ghcr_tags'][0]+'-aaai-20261110'
+                subprocess.run(['docker','tag',p['local_image'],immutable],check=True)
+                result['ghcr_tag']=immutable
+                result['image']=image_metadata(immutable)
+        except Exception as exc:result['image_error']=str(exc)
+    recipe=get_recipe(p['repo'],iid);parse=get_parser(recipe.parser)
+    for phase in meta['phases']:
+        log=work/(phase+'.log')
+        if log.exists():atomic_json(folder/(phase+'.tests.json'),parse(log.read_text()))
+    with MANIFEST.open() as stream:
+        row=next(r for l in stream if (r:=json.loads(l))['instance_id']==iid)
+    report=result['focused'].get('report')
+    if report:
+        from pqc_bench.report import fix_enabled_targets
+        cats=report['categories']
+        result['targets_match']=(set(cats['FAIL_TO_PASS']+fix_enabled_targets(cats))==set(row['FAIL_TO_PASS'])
+                                 and set(cats['PASS_TO_PASS'])==set(row['PASS_TO_PASS']))
+    if exit_code==0 and result['base_verified'] and result['targets_match']:
+        result['status']='complete'
+    atomic_json(result_path,result);results.append(result);summaries(results)
+    print(f"[record] {iid}: {result['status']}",flush=True)
+meta['finished_at']=utc_now();meta['complete_count']=sum(r['status']=='complete' for r in results)
+atomic_json(RUN/'run.json',meta)
+print(f"Finished: {meta['complete_count']}/14 complete",flush=True)

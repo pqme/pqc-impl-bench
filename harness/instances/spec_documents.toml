@@ -1,0 +1,23 @@
+# Specification documents each instance may see (spec_search filter / spec files).
+# Only the finalized FIPS standards are used. Mapping cross-checked against the algorithms each
+# task names and the original per-instance spec_context (2026-11-14).
+#
+# CryptoLib4Pascal-115 gets all three: its task adds ML-KEM, ML-DSA and SLH-DSA, although the
+# detailed requirements and graded cases cover ML-DSA.
+
+[documents]
+"RustCrypto__signatures-877" = ["FIPS-204-ML-DSA-final.pdf"]
+"Xor-el__CryptoLib4Pascal-115" = ["FIPS-203-ML-KEM-final.pdf", "FIPS-204-ML-DSA-final.pdf", "FIPS-205-SLH-DSA-final.pdf"]
+"cloudflare__circl-470" = ["FIPS-203-ML-KEM-final.pdf"]
+"cloudflare__circl-480" = ["FIPS-204-ML-DSA-final.pdf"]
+"cloudflare__circl-512" = ["FIPS-205-SLH-DSA-final.pdf"]
+"open-quantum-safe__liboqs-1919" = ["FIPS-204-ML-DSA-final.pdf"]
+"open-quantum-safe__liboqs-2175" = ["FIPS-205-SLH-DSA-final.pdf"]
+"openjdk__jdk-21478" = ["FIPS-203-ML-KEM-final.pdf"]
+"openjdk__jdk-21364" = ["FIPS-204-ML-DSA-final.pdf"]
+"openssl__openssl-26715-a" = ["FIPS-204-ML-DSA-final.pdf"]
+"openssl__openssl-26715-b" = ["FIPS-203-ML-KEM-final.pdf"]
+"orion-rs__orion-431" = ["FIPS-203-ML-KEM-final.pdf"]
+"orion-rs__orion-654" = ["FIPS-204-ML-DSA-final.pdf"]
+"randombit__botan-3893" = ["FIPS-203-ML-KEM-final.pdf"]
+"vlang__v-26711" = ["FIPS-204-ML-DSA-final.pdf"]

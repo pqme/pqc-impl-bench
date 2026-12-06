@@ -1,0 +1,43 @@
+=== exit_code: 4
+=== stdout ===
+
+no tests ran in 0.02s
+
+=== stderr ===
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' in any of [<Module tests/test_acvp_vectors.py>])
+
+ERROR: not found: /repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]
+(no name '/repo/tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]' in any of [<Module tests/test_acvp_vectors.py>])
+
+

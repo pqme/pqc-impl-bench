@@ -1,0 +1,61 @@
+{
+  "revision": "pr-fixed-inputs-v1",
+  "instances": [
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "catalog_sha256": "d87956cf163c3867ad6fb3ae81caa23246caf68c74e1105a23c2c2f703aabc9d",
+      "counts": {
+        "PASSED": 4158
+      },
+      "fixed_seed_cases": 2898,
+      "random_inputs_manifest_sha256": "da01fa3b1f1052b56bf59e8c05820b22abc5ccc98e63224205713e975f8bd6ce",
+      "random_input_trace_sha256": "2b371e43b6c5bc3b1198273450a902951c30568d6926ec7c43d25c52aaffcadf",
+      "streams_used": 7239,
+      "gold_candidate_trace_identical": true,
+      "gold_candidate_verdicts_identical": true,
+      "candidate_kind": "gold-patch-as-candidate (workflow validation, not model-generated)",
+      "negative_control_counts": {
+        "PASSED": 4083,
+        "FAILED": 1,
+        "NOT_RUN": 74
+      }
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "catalog_sha256": "31e16f1c286e1fa35021cbda6f559cb900a94c11fbda6a2cb7b5d744c264dd32",
+      "counts": {
+        "PASSED": 4908
+      },
+      "fixed_seed_cases": 4908,
+      "random_inputs_manifest_sha256": "02c78655d71ecde6f52c55885a6b086b9ff2afb819b15316c22b6df91781a4e2",
+      "random_input_trace_sha256": "5838e56b18dfa63fafd4e8ff8ca0a5f36f83bcba058085053aaf7b124a8fb641",
+      "streams_used": 4956,
+      "gold_candidate_trace_identical": true,
+      "gold_candidate_verdicts_identical": true,
+      "candidate_kind": "gold-patch-as-candidate (workflow validation, not model-generated)",
+      "negative_control_counts": {
+        "PASSED": 4499,
+        "NOT_RUN": 408,
+        "FAILED": 1
+      }
+    },
+    {
+      "instance_id": "openssl__openssl-26715",
+      "catalog_sha256": "630e442c7944a45329f51a8e4f627089df33ed86059f44d210e7eedeaea2ac9b",
+      "counts": {
+        "PASSED": 54
+      },
+      "fixed_seed_cases": 39,
+      "random_inputs_manifest_sha256": "6f968d11e40a62cba26a330eb1c7c86aae061792344cf5ae645587f348d77137",
+      "random_input_trace_sha256": "e6769b8c73ccc4eea92a8f4c010c3e839a0d4c984f0458a06d6a3aa41f4a81dc",
+      "streams_used": 234,
+      "gold_candidate_trace_identical": true,
+      "gold_candidate_verdicts_identical": true,
+      "candidate_kind": "gold-patch-as-candidate (workflow validation, not model-generated)",
+      "negative_control_counts": {
+        "PASSED": 53,
+        "FAILED": 1
+      }
+    }
+  ]
+}

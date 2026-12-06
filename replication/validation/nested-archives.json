@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "leaf_files_scanned": 1847,
+  "archives_opened": 23,
+  "expanded_bytes_scanned": 897185643,
+  "issues": [],
+  "scope": "All tracked historical archives and retrieval snapshot; recursive contents, member names and ownership metadata.",
+  "grading_integrity": "All 15 references reconstructed; only archive SHA changed. 70 patch members and numeric/boolean/null results in 317 JSON members preserved.",
+  "identity_rules": "Private identifiers supplied externally; not distributed.",
+  "archives_rewritten": 12,
+  "text_members_redacted": 16,
+  "bytecode_files_removed": 8,
+  "patch_members_preserved": 70,
+  "json_results_preserved": 317
+}

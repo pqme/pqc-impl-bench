@@ -1,0 +1,17 @@
+[
+  {
+    "path": "reference.tar.gz",
+    "sha256": "058f96dfba657a724c9fa3fdb11cd4b95f9b8ad9e6e63d99f87ec8ba0cb5670d",
+    "bytes": 5039782
+  },
+  {
+    "path": "negative-controls.tar.gz",
+    "sha256": "0a7b243a95d73137eee6575898e675d269393e1ee6c57552d7b60103ebaaebfd",
+    "bytes": 2921419
+  },
+  {
+    "path": "candidate-mode-smoke.tar.gz",
+    "sha256": "3570fa030f3e0bd3740f38ef932f14771e30a048886ba78bd094a627e30f7a5f",
+    "bytes": 81487
+  }
+]

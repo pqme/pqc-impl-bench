@@ -1,0 +1,56 @@
+[
+  {
+    "instance_id": "RustCrypto__signatures-877",
+    "exit_code": 1,
+    "image": "pqc-bench/rustcrypto__signatures-877:v0",
+    "patch": "external-mu.patch"
+  },
+  {
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "exit_code": 0,
+    "image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+    "patch": "external-mu.patch"
+  },
+  {
+    "instance_id": "cloudflare__circl-470",
+    "exit_code": 0,
+    "image": "pqc-bench/cloudflare__circl-470:v0",
+    "patch": "decapsulation-key-check.patch"
+  },
+  {
+    "instance_id": "cloudflare__circl-480",
+    "exit_code": 0,
+    "image": "pqc-bench/cloudflare__circl-480:v0",
+    "patch": "external-mu.patch"
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "exit_code": 0,
+    "image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+    "patch": "external-mu.patch"
+  },
+  {
+    "instance_id": "openjdk__jdk-21364",
+    "exit_code": 0,
+    "image": "pqc-bench/openjdk__jdk-21364:v0",
+    "patch": "external-mu.patch"
+  },
+  {
+    "instance_id": "orion-rs__orion-431",
+    "exit_code": 0,
+    "image": "pqc-bench/orion-rs__orion-431:v0",
+    "patch": "decapsulation-key-bytes.patch"
+  },
+  {
+    "instance_id": "orion-rs__orion-654",
+    "exit_code": 0,
+    "image": "pqc-bench/orion-rs__orion-654:v0",
+    "patch": "internal-api.patch"
+  },
+  {
+    "instance_id": "randombit__botan-3893",
+    "exit_code": 0,
+    "image": "pqc-bench/randombit__botan-3893:v0",
+    "patch": "expanded-private-keys.patch"
+  }
+]

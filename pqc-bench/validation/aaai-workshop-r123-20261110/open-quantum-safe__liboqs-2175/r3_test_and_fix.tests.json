@@ -1,0 +1,14 @@
+{
+  "test_sig::SLH_DSA_PURE_SHA2_128F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHA2_128S": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHA2_192F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHA2_192S": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHA2_256F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHA2_256S": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_128F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_128S": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_192F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_192S": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_256F": "PASSED",
+  "test_sig::SLH_DSA_PURE_SHAKE_256S": "PASSED"
+}

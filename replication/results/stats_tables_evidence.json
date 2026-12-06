@@ -1,0 +1,436 @@
+{
+  "summary": {
+    "closed_pr_records": 111996,
+    "github_recorded_merges": 58646,
+    "without_merge_record": 53350,
+    "selected_from_merges": 11,
+    "additional_verified_integrations": 3,
+    "selected_prs": 14,
+    "tasks": 15,
+    "repositories": 9,
+    "languages": 7,
+    "algorithm_families": 3
+  },
+  "selected_pr_membership": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "repo": "RustCrypto/signatures",
+      "pr": 877,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "repo": "Xor-el/CryptoLib4Pascal",
+      "pr": 115,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "cloudflare__circl-470",
+      "repo": "cloudflare/circl",
+      "pr": 470,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "repo": "cloudflare/circl",
+      "pr": 480,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "repo": "cloudflare/circl",
+      "pr": 512,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "repo": "open-quantum-safe/liboqs",
+      "pr": 1919,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "repo": "open-quantum-safe/liboqs",
+      "pr": 2175,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "repo": "openjdk/jdk",
+      "pr": 21478,
+      "github_recorded_merge": false
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "repo": "openjdk/jdk",
+      "pr": 21364,
+      "github_recorded_merge": false
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "repo": "openssl/openssl",
+      "pr": 26715,
+      "github_recorded_merge": false
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "repo": "openssl/openssl",
+      "pr": 26715,
+      "github_recorded_merge": false
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "repo": "orion-rs/orion",
+      "pr": 431,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "repo": "orion-rs/orion",
+      "pr": 654,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "repo": "randombit/botan",
+      "pr": 3893,
+      "github_recorded_merge": true
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "repo": "vlang/v",
+      "pr": 26711,
+      "github_recorded_merge": true
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": "cloudflare__circl-470",
+      "split": "",
+      "repo": "cloudflare/circl",
+      "pr": 470,
+      "pr_url": "https://github.com/cloudflare/circl/pull/470",
+      "language": "Go",
+      "algorithms": [
+        "ML-KEM"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 435,
+      "patch_files": 18,
+      "patch_added": 1484,
+      "patch_removed": 27
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "split": "",
+      "repo": "cloudflare/circl",
+      "pr": 480,
+      "pr_url": "https://github.com/cloudflare/circl/pull/480",
+      "language": "Go",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 135,
+      "targets": 135,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 82,
+      "patch_added": 2454,
+      "patch_removed": 2171
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "split": "",
+      "repo": "cloudflare/circl",
+      "pr": 512,
+      "pr_url": "https://github.com/cloudflare/circl/pull/512",
+      "language": "Go",
+      "algorithms": [
+        "SLH-DSA"
+      ],
+      "cases": 31,
+      "targets": 31,
+      "skipped": 0,
+      "acvp": 1248,
+      "patch_files": 14,
+      "patch_added": 1780,
+      "patch_removed": 5
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "split": "",
+      "repo": "open-quantum-safe/liboqs",
+      "pr": 1919,
+      "pr_url": "https://github.com/open-quantum-safe/liboqs/pull/1919",
+      "language": "C",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 225,
+      "patch_added": 3513,
+      "patch_removed": 1799
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "split": "",
+      "repo": "open-quantum-safe/liboqs",
+      "pr": 2175,
+      "pr_url": "https://github.com/open-quantum-safe/liboqs/pull/2175",
+      "language": "C",
+      "algorithms": [
+        "SLH-DSA"
+      ],
+      "cases": 4908,
+      "targets": 4908,
+      "skipped": 0,
+      "acvp": 1248,
+      "patch_files": 211,
+      "patch_added": 36706,
+      "patch_removed": 314
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "split": "",
+      "repo": "openjdk/jdk",
+      "pr": 21364,
+      "pr_url": "https://github.com/openjdk/jdk/pull/21364",
+      "language": "Java",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 5,
+      "patch_added": 1496,
+      "patch_removed": 11
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "split": "",
+      "repo": "openjdk/jdk",
+      "pr": 21478,
+      "pr_url": "https://github.com/openjdk/jdk/pull/21478",
+      "language": "Java",
+      "algorithms": [
+        "ML-KEM"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 435,
+      "patch_files": 6,
+      "patch_added": 1887,
+      "patch_removed": 1
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "split": "a",
+      "repo": "openssl/openssl",
+      "pr": 26715,
+      "pr_url": "https://github.com/openssl/openssl/pull/26715",
+      "language": "C",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 47,
+      "targets": 47,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 67,
+      "patch_added": 7854,
+      "patch_removed": 33
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "split": "b",
+      "repo": "openssl/openssl",
+      "pr": 26715,
+      "pr_url": "https://github.com/openssl/openssl/pull/26715",
+      "language": "C",
+      "algorithms": [
+        "ML-KEM"
+      ],
+      "cases": 7,
+      "targets": 7,
+      "skipped": 0,
+      "acvp": 435,
+      "patch_files": 86,
+      "patch_added": 8002,
+      "patch_removed": 331
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "split": "",
+      "repo": "orion-rs/orion",
+      "pr": 431,
+      "pr_url": "https://github.com/orion-rs/orion/pull/431",
+      "language": "Rust",
+      "algorithms": [
+        "ML-KEM"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 435,
+      "patch_files": 13,
+      "patch_added": 2808,
+      "patch_removed": 1
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "split": "",
+      "repo": "orion-rs/orion",
+      "pr": 654,
+      "pr_url": "https://github.com/orion-rs/orion/pull/654",
+      "language": "Rust",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 615,
+      "targets": 336,
+      "skipped": 279,
+      "acvp": 1335,
+      "patch_files": 28,
+      "patch_added": 4876,
+      "patch_removed": 45
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "split": "",
+      "repo": "randombit/botan",
+      "pr": 3893,
+      "pr_url": "https://github.com/randombit/botan/pull/3893",
+      "language": "C++",
+      "algorithms": [
+        "ML-KEM"
+      ],
+      "cases": 225,
+      "targets": 225,
+      "skipped": 0,
+      "acvp": 435,
+      "patch_files": 41,
+      "patch_added": 1333,
+      "patch_removed": 308
+    },
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "split": "",
+      "repo": "RustCrypto/signatures",
+      "pr": 877,
+      "pr_url": "https://github.com/RustCrypto/signatures/pull/877",
+      "language": "Rust",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 180,
+      "targets": 180,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 16,
+      "patch_added": 2828,
+      "patch_removed": 40
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "split": "",
+      "repo": "vlang/v",
+      "pr": 26711,
+      "pr_url": "https://github.com/vlang/v/pull/26711",
+      "language": "V",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 64,
+      "targets": 64,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 10,
+      "patch_added": 1992,
+      "patch_removed": 0
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "split": "",
+      "repo": "Xor-el/CryptoLib4Pascal",
+      "pr": 115,
+      "pr_url": "https://github.com/Xor-el/CryptoLib4Pascal/pull/115",
+      "language": "Pascal",
+      "algorithms": [
+        "ML-DSA"
+      ],
+      "cases": 4158,
+      "targets": 4158,
+      "skipped": 0,
+      "acvp": 1335,
+      "patch_files": 83,
+      "patch_added": 12995,
+      "patch_removed": 1318
+    }
+  ],
+  "pr_totals": {
+    "cases": 11270,
+    "targets": 10991,
+    "skipped": 279,
+    "acvp": 15351,
+    "patch_files": 905,
+    "patch_added": 92008,
+    "patch_removed": 6404
+  },
+  "acvp_by_algorithm": {
+    "ML-KEM": {
+      "profiles": 5,
+      "published": 2175,
+      "graded": 1845,
+      "excluded": 330
+    },
+    "ML-DSA": {
+      "profiles": 8,
+      "published": 10680,
+      "graded": 6225,
+      "excluded": 4455
+    },
+    "SLH-DSA": {
+      "profiles": 2,
+      "published": 2496,
+      "graded": 2160,
+      "excluded": 336
+    }
+  },
+  "acvp_totals": {
+    "profiles": 15,
+    "published": 15351,
+    "graded": 10230,
+    "excluded": 5121
+  },
+  "source_sha256": {
+    "pqc-bench/instances.jsonl": "b4f11413e9327cc7f4c0d4cc5645f62dbb6d03d7a1df51c06ab8f5ba2485f80f",
+    "data/new_data/nist_standard_closed_20261114/run.json": "790755488a55d06844ff151ad269419ca6a9f96e5335541b93dbda71665efa31",
+    "data/new_data/nist_standard_closed_20261114/candidates.jsonl": "3a052ff22546ed5beacb15b5ee7a78fd180f864f52b2b5081d80819484ef310c",
+    "pqc-bench/acvp/findings/coverage.json": "75ccd989080183076ef2de847f4ba636f22712d48873fc3defea10c080173105",
+    "pqc-bench/pqc_bench/acvp/candidate.py": "170004f86ea9f47b48b77504ac9d502c24bed04262785ec0d9927d45fc1c4bd7",
+    "pqc-bench/acvp/vectors/manifest.json": "205a3c2656c202af04287326f028b07212697bbf4c6052768079e32a4517f998",
+    "pqc-bench/grading/individual/cloudflare__circl-470.json": "47d4398b12c272f9a0af7fb86f476f5ac229b28e99356a52f6990a4ca740e58b",
+    "pqc-bench/grading/individual/cloudflare__circl-480.json": "9d2da25dfec7fb2ef99c1411d4009b4788ab6cb4db9ee77ec23afdb9ec401f06",
+    "pqc-bench/grading/individual/cloudflare__circl-512.json": "d290ecfd695349ce0d664784540356da8e5a7deb65567f15d53f23f6a2bfb00d",
+    "pqc-bench/grading/individual/open-quantum-safe__liboqs-1919.json": "0854f8c76edb7d05cb734d977185cb9eb1b8899d542c57f7b560c366ba32e3e5",
+    "pqc-bench/grading/individual/open-quantum-safe__liboqs-2175.json": "86bb22a6e84d0b2f036b7c81e5eb7efbac720409b429eec8efb5fc434b11274f",
+    "pqc-bench/grading/individual/openjdk__jdk-21364.json": "5b690c97e4111d6d59dcb1dddd9c9b371b8a16462b7e347b7edb889c0ae1a4f3",
+    "pqc-bench/grading/individual/openjdk__jdk-21478.json": "0430422fe46eabbfa0db0381cbbc534e3ba0b7a12e249baac5b5ed133e2b4e07",
+    "pqc-bench/grading/individual/openssl__openssl-26715-a.json": "b0cc70f4214209b7088664032d6fe7779a8451a84394a5ea1337eeda2c9af5ad",
+    "pqc-bench/grading/individual/openssl__openssl-26715-b.json": "fe09368b22fb8abd88d1d5753736488d8d9f9cc35f568555fbca45bc7236f543",
+    "pqc-bench/grading/individual/orion-rs__orion-431.json": "cf30638b5c1679f3b1aa97853a41af20dc7f881b645c3d5b1e0cbe515f1f83b5",
+    "pqc-bench/grading/individual/orion-rs__orion-654.json": "78b85b5b4a621ed186fed46bb5d676c323e4d4eab69d526bff6fb34f95f45226",
+    "pqc-bench/grading/individual/randombit__botan-3893.json": "ce43168a344fdeecefcc6795d411448adca04384f0a1983a79d63ee2c2185825",
+    "pqc-bench/grading/individual/RustCrypto__signatures-877.json": "2df8227a3cd32eb9281d35ba0ff55e6bf35287d0225aa5b1eebccb694225b766",
+    "pqc-bench/grading/individual/vlang__v-26711.json": "861469563afb47e1deff8d2b001f208ae8097d8fb88cee6534afb0c32ee2bf35",
+    "pqc-bench/grading/individual/Xor-el__CryptoLib4Pascal-115.json": "7ac544d0a3d3aa1a9f988dca095c8a147b84a3883fe32c4e72b99d1c389189d0"
+  }
+}

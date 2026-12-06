@@ -1,0 +1,73 @@
+{
+  "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:38:51+00:00",
+  "focused": {
+    "command": "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem",
+    "phase_exit_codes": {
+      "r1_base": 1,
+      "r2_test_patch": 1,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+          "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+        ],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 3,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 0,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "cloudflare__circl-470",
+      "number": 470,
+      "r1_count": 0,
+      "r2_count": 3,
+      "r3_count": 3,
+      "remark": "",
+      "repo": "cloudflare/circl",
+      "scraper_FAIL_TO_PASS": [
+        "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+        "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+        "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/cloudflare__circl-470/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-470-d26845f0a83c-8263a62561322afb-aaai-20261110",
+  "image": {
+    "created": "2026-07-21T12:45:30.531625574-05:00",
+    "id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:8e03260b4e579ff2a282cb427d9028c857259f9523da4be29cc6a079cc8abb55"
+    ],
+    "size": 1010836402
+  },
+  "instance_id": "cloudflare__circl-470",
+  "local_image": "pqc-bench/cloudflare__circl-470:v0",
+  "recipe_digest": "sha256:8263a62561322afb",
+  "started_at": "2026-11-11T00:38:35+00:00",
+  "status": "complete",
+  "targets_match": true
+}

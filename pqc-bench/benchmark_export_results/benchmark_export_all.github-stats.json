@@ -1,0 +1,114 @@
+{
+  "open-quantum-safe__liboqs-1919": {
+    "changed_files": 243,
+    "additions": 4129,
+    "deletions": 2081,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/open-quantum-safe/liboqs/pull/1919",
+    "retrieved_at": "2026-11-13T21:20:35.856140+00:00"
+  },
+  "open-quantum-safe__liboqs-2175": {
+    "changed_files": 216,
+    "additions": 36751,
+    "deletions": 337,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/open-quantum-safe/liboqs/pull/2175",
+    "retrieved_at": "2026-11-13T21:20:35.909205+00:00"
+  },
+  "openssl__openssl-26715": {
+    "changed_files": 249,
+    "additions": 44631,
+    "deletions": 826,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/openssl/openssl/pull/26715",
+    "retrieved_at": "2026-11-13T21:20:39.326264+00:00"
+  },
+  "randombit__botan-3893": {
+    "changed_files": 53,
+    "additions": 3095,
+    "deletions": 395,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/randombit/botan/pull/3893",
+    "retrieved_at": "2026-11-13T21:20:39.318039+00:00"
+  },
+  "cloudflare__circl-470": {
+    "changed_files": 26,
+    "additions": 1783,
+    "deletions": 34,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/cloudflare/circl/pull/470",
+    "retrieved_at": "2026-11-13T21:20:42.654328+00:00"
+  },
+  "cloudflare__circl-480": {
+    "changed_files": 133,
+    "additions": 4557,
+    "deletions": 3774,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/cloudflare/circl/pull/480",
+    "retrieved_at": "2026-11-13T21:20:42.717554+00:00"
+  },
+  "cloudflare__circl-512": {
+    "changed_files": 30,
+    "additions": 2806,
+    "deletions": 5,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/cloudflare/circl/pull/512",
+    "retrieved_at": "2026-11-13T21:20:46.046467+00:00"
+  },
+  "openjdk__jdk-21364": {
+    "changed_files": 10,
+    "additions": 3789,
+    "deletions": 12,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/openjdk/jdk/pull/21364",
+    "retrieved_at": "2026-11-13T21:20:49.465260+00:00"
+  },
+  "openjdk__jdk-13987b42": {
+    "changed_files": 10,
+    "additions": 4781,
+    "deletions": 1,
+    "source": "GitHub commit API (saved snapshot)",
+    "url": "https://github.com/openjdk/jdk/commit/13987b4244614d594dc8f94c288eddb6239a066f",
+    "retrieved_at": "2026-11-13T21:20:49.434512+00:00"
+  },
+  "Xor-el__CryptoLib4Pascal-115": {
+    "changed_files": 203,
+    "additions": 77142,
+    "deletions": 1361,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/Xor-el/CryptoLib4Pascal/pull/115",
+    "retrieved_at": "2026-11-13T21:20:52.822632+00:00"
+  },
+  "RustCrypto__signatures-877": {
+    "changed_files": 25,
+    "additions": 5167,
+    "deletions": 41,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/RustCrypto/signatures/pull/877",
+    "retrieved_at": "2026-11-13T21:20:52.923533+00:00"
+  },
+  "orion-rs__orion-431": {
+    "changed_files": 26,
+    "additions": 8376,
+    "deletions": 1,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/orion-rs/orion/pull/431",
+    "retrieved_at": "2026-11-13T21:20:56.202966+00:00"
+  },
+  "orion-rs__orion-654": {
+    "changed_files": 51,
+    "additions": 30240,
+    "deletions": 45,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/orion-rs/orion/pull/654",
+    "retrieved_at": "2026-11-13T21:20:46.068468+00:00"
+  },
+  "vlang__v-26711": {
+    "changed_files": 15,
+    "additions": 2581,
+    "deletions": 0,
+    "source": "GitHub pull API (saved snapshot)",
+    "url": "https://github.com/vlang/v/pull/26711",
+    "retrieved_at": "2026-11-13T21:20:56.366402+00:00"
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "reference": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "catalog_sha256": "b7a2d680e7bba03409110f9f3c49f2bd97db7c2da926a35d10f97f851a023b5d",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 180,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": []
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "catalog_sha256": "482dfd29483f235cba1465f61819499e722713ab3e896414e7cf63dd56dfe2a2",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 4158,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 4158
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 4158,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 4158
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 4158,
+            "PASSED": 4158,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "trial": {
+          "total": 2894,
+          "PASSED": 2894,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        },
+        "vector": {
+          "total": 1264,
+          "PASSED": 1264,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 1260,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 2898,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": [
+        "R1"
+      ]
+    },
+    {
+      "instance_id": "cloudflare__circl-470",
+      "catalog_sha256": "257a75c1950d02aec86abec233916de59a95666483f6db33baefd2cdba7cbed0",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 0,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 180
+      },
+      "blocking_phases": [
+        "R2"
+      ]
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "catalog_sha256": "3a7e54f3bd041a2ced27f6c53fb39a48495f5017b458429dfcb5df22d27f5eed",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 135,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 135
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 135,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 135
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 135,
+            "PASSED": 135,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 135,
+          "PASSED": 135,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 135,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": []
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "catalog_sha256": "5fa77010d81cf449b078cc430178e53bcb7f7008615233b496bf1306b0bc7201",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 31,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 31
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 31,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 31
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 31,
+            "PASSED": 31,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 31,
+          "PASSED": 31,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 31,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": []
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "catalog_sha256": "d3307abc47cadb1f5409604a28f9445bb618b3d9da8f10269a96dc9181a6c1da",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 180,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": [
+        "R1"
+      ]
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "catalog_sha256": "bafe7d08dc09aa9299aab24193c273ee4a407c48fb0aee81d6d4546f17aa30fb",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 4908,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 4908
+          }
+        },
+        "R2": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 4908,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 4908
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 4908,
+            "PASSED": 4908,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "trial": {
+          "total": 4908,
+          "PASSED": 4908,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 0,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 4908,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "instance_id": "openjdk__jdk-13987b42",
+      "catalog_sha256": "33d2e8f43253d682a8aa0a333bae5dad84a86d5b37d81e2cd66d3f1042e89e5b",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 0,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 180
+      },
+      "blocking_phases": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "catalog_sha256": "6153ebfd8b5022fe2f7e6c5ad53881eff8c8cf6caa107b2722dce38df013ce1d",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 0,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 180
+      },
+      "blocking_phases": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "instance_id": "openssl__openssl-26715",
+      "catalog_sha256": "ab0ef4ef6f40d3d08cc27e9afa709e92d34c303ecd9aa93d3250de9ea20bda1f",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 54,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 54
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 54,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 54
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 54,
+            "PASSED": 54,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "scenario": {
+          "total": 54,
+          "PASSED": 54,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [
+        {
+          "id": "30-test_ml_dsa.t::TAP_2",
+          "unit": "executable_invocation",
+          "status": "SKIPPED",
+          "reason": "Skipping FIPS tests"
+        }
+      ],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 15,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 39,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": []
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "catalog_sha256": "33a5e19735011edb2e4f5c16a3779bed9247f729b43ef3f5e9749e80864e5670",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 180,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 180
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 180,
+            "PASSED": 180,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 180,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": [
+        "R1"
+      ]
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "catalog_sha256": "b2772e5e57ec365a19f5a79582a54dea8fce64d7fec3f1593081fc532d1b1d9a",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 615,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 615
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 615,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 615
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 615,
+            "PASSED": 336,
+            "FAILED": 0,
+            "SKIPPED": 279,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 615,
+          "PASSED": 336,
+          "FAILED": 0,
+          "SKIPPED": 279,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 336,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 279
+      },
+      "blocking_phases": [
+        "R1"
+      ]
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "catalog_sha256": "d9d1cad101abcf373c5ee724ea2e3ac57e01608537491e349d8f0613c355c9b1",
+      "phases": {
+        "R1": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 225,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 225
+          }
+        },
+        "R2": {
+          "state": "BUILD_ERROR",
+          "counts": {
+            "total": 225,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 225
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 225,
+            "PASSED": 225,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "vector": {
+          "total": 225,
+          "PASSED": 225,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 225,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "blocking_phases": []
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "catalog_sha256": "a57726ffb67ab993617e9c7a7b39300af92b89836d18474bd213a126baacbdf3",
+      "phases": {
+        "R1": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 64,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 64
+          }
+        },
+        "R2": {
+          "state": "INCOMPLETE",
+          "counts": {
+            "total": 64,
+            "PASSED": 0,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 64
+          }
+        },
+        "R3": {
+          "state": "COMPLETE",
+          "counts": {
+            "total": 64,
+            "PASSED": 64,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      },
+      "units": {
+        "scenario": {
+          "total": 52,
+          "PASSED": 52,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        },
+        "vector": {
+          "total": 12,
+          "PASSED": 12,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0
+        }
+      },
+      "framework_skips": [],
+      "transition_counts": {
+        "STRICT_FAIL_TO_PASS": 0,
+        "PASS_TO_PASS": 0,
+        "PASS_TO_FAIL": 0,
+        "FAIL_TO_FAIL": 0,
+        "FIX_ENABLED_CANDIDATE": 0,
+        "SKIP_TO_PASS": 0,
+        "ERROR_TO_PASS": 0,
+        "BASE_PASSING": 0,
+        "UNCONTROLLED": 0,
+        "INCONCLUSIVE": 64
+      },
+      "blocking_phases": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "negative_controls": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "catalog_sha256": "d2c335a7e4b38d82adc0e066a0c2fa4738f651c25a192e33e3b161b324843ee5",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 105,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 74
+      }
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "catalog_sha256": "61ffbb22eb53e7f7abe246e9b2ca8c72b7252e5207792728dc71cc94d1e577c4",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 4158,
+        "PASSED": 4083,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 74
+      }
+    },
+    {
+      "instance_id": "cloudflare__circl-470",
+      "catalog_sha256": "e629bfef0be91bebdc2e0583489f97d2d092b1fad779069cc469c13a3ad8d7da",
+      "state": "COMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 179,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "catalog_sha256": "0b5d81ec78861e833db3baa627b6c655f242880acb82bce6a5771ae1bd2e0d52",
+      "state": "COMPLETE",
+      "counts": {
+        "total": 135,
+        "PASSED": 134,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "catalog_sha256": "49767f5a26ff6a5a929b0a83cfb9ab3b78179f43ff27f47e3b7c2ac1e52584dd",
+      "state": "COMPLETE",
+      "counts": {
+        "total": 31,
+        "PASSED": 30,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "catalog_sha256": "516cffabe4f6be604d3a690fc45fb09dfafcca53798dac6fe41926a3b9df3ce0",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 155,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 24
+      }
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "catalog_sha256": "f533c95c10390c2d1fb9818a1e781d43899c682b54f2b87a9e47874ad8561ff7",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 4908,
+        "PASSED": 4499,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 408
+      }
+    },
+    {
+      "instance_id": "openjdk__jdk-13987b42",
+      "catalog_sha256": "27a9be8e9469455796a44311084c97bc7794ac639b24cdeffd47f250368d36d7",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 105,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 74
+      }
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "catalog_sha256": "6e5c351c8e6b5b4c9d06b7d94ec2df5099df3941e123b57cb81d099526bc63ee",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 0,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 179
+      }
+    },
+    {
+      "instance_id": "openssl__openssl-26715",
+      "catalog_sha256": "f953ff7436fb70173e4e13ee2c540155727cdf1fdb8c0988f9f2c9e96bb9bdb5",
+      "state": "COMPLETE",
+      "counts": {
+        "total": 54,
+        "PASSED": 53,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "catalog_sha256": "6c1dd6800fcb1e5305b337a05ee47efad6da6ff9e5cdea7d4127c9dacde3b78f",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 180,
+        "PASSED": 75,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 104
+      }
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "catalog_sha256": "38791607ade0fe822ec9127059121363c923a570443ff492d24617f9e2a57704",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 615,
+        "PASSED": 261,
+        "FAILED": 1,
+        "SKIPPED": 279,
+        "ERROR": 0,
+        "NOT_RUN": 74
+      }
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "catalog_sha256": "257b70acd530c643a61aae90f0c69a45ae704f72090a121708bc878d8cb26a72",
+      "state": "COMPLETE",
+      "counts": {
+        "total": 225,
+        "PASSED": 224,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "catalog_sha256": "766aaaa9b9c35b9404719ea3116433f49fc6640420a5f35d2903972bbdbfc488",
+      "state": "INCOMPLETE",
+      "counts": {
+        "total": 64,
+        "PASSED": 52,
+        "FAILED": 1,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 11
+      }
+    }
+  ],
+  "candidate_mode_smoke": [
+    {
+      "kind": "gold-patch-as-candidate",
+      "counts": {
+        "total": 180,
+        "PASSED": 180,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "kind": "empty-candidate",
+      "counts": {
+        "total": 180,
+        "PASSED": 0,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 180
+      },
+      "state": "INCOMPLETE"
+    }
+  ]
+}

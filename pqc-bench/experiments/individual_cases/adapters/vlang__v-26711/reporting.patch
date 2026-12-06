@@ -1,0 +1,279 @@
+--- a/vlib/x/crypto/mldsa/mldsa_test.v
++++ b/vlib/x/crypto/mldsa/mldsa_test.v
+@@ -33,7 +33,10 @@
+ fn test_keygen_sign_verify() {
+ 	assert test_vecs.len > 0, 'no test vectors loaded'
+ 
+-	for tv in test_vecs {
++	for pqc_index, tv in test_vecs {
++pqc_id := 'test_keygen_sign_verify/Vector_${pqc_index}'
++pqc_event('case_start', pqc_id, '')
++
+ 		kind := parse_kind(tv.kind)
+ 		seed := hex.decode(tv.seed) or { panic(err) }
+ 		msg := hex.decode(tv.msg) or { panic(err) }
+@@ -44,19 +47,24 @@
+ 		pk := sk.public_key()
+ 
+ 		pk_hash := sha256.sum(pk.bytes())
+-		assert pk_hash[..] == expected_pk_hash, 'pk hash mismatch for ${tv.kind} seed=${tv.seed[..16]}...'
++		assert pqc_check(pk_hash[..] == expected_pk_hash, pqc_id), 'pk hash mismatch for ${tv.kind} seed=${tv.seed[..16]}...'
+ 
+ 		sig := sk.sign(msg, deterministic: true, context: tv.context) or { panic(err) }
+ 		sig_hash := sha256.sum(sig)
+-		assert sig_hash[..] == expected_sig_hash, 'sig hash mismatch for ${tv.kind} seed=${tv.seed[..16]}...'
++		assert pqc_check(sig_hash[..] == expected_sig_hash, pqc_id), 'sig hash mismatch for ${tv.kind} seed=${tv.seed[..16]}...'
+ 
+ 		verified := pk.verify(msg, sig, context: tv.context) or { panic(err) }
+-		assert verified, 'verify returned false for ${tv.kind} seed=${tv.seed[..16]}...'
+-	}
++		assert pqc_check(verified, pqc_id), 'verify returned false for ${tv.kind} seed=${tv.seed[..16]}...'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_verify_rejects_bad_signature() {
+ 	for kind in [Kind.ml_dsa_44, .ml_dsa_65, .ml_dsa_87] {
++pqc_id := 'test_verify_rejects_bad_signature/${kind}'
++pqc_event('case_start', pqc_id, '')
++
+ 		seed := []u8{len: 32, init: 0x00}
+ 		sk := PrivateKey.from_seed(seed, kind) or { panic(err) }
+ 		pk := sk.public_key()
+@@ -68,12 +76,17 @@
+ 		bad_sig[10] ^= 0xff
+ 
+ 		result := pk.verify(msg, bad_sig) or { false }
+-		assert result == false, 'verify should reject tampered sig for ${kind}'
+-	}
++		assert pqc_check(result == false, pqc_id), 'verify should reject tampered sig for ${kind}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_verify_rejects_wrong_message() {
+ 	for kind in [Kind.ml_dsa_44, .ml_dsa_65, .ml_dsa_87] {
++pqc_id := 'test_verify_rejects_wrong_message/${kind}'
++pqc_event('case_start', pqc_id, '')
++
+ 		seed := []u8{len: 32, init: 0x01}
+ 		sk := PrivateKey.from_seed(seed, kind) or { panic(err) }
+ 		pk := sk.public_key()
+@@ -82,12 +95,17 @@
+ 		sig := sk.sign(msg, deterministic: true) or { panic(err) }
+ 
+ 		result := pk.verify('I love strawberries'.bytes(), sig) or { false }
+-		assert result == false, 'verify should reject wrong message for ${kind}'
+-	}
++		assert pqc_check(result == false, pqc_id), 'verify should reject wrong message for ${kind}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_verify_rejects_wrong_context() {
+ 	for kind in [Kind.ml_dsa_44, .ml_dsa_65, .ml_dsa_87] {
++pqc_id := 'test_verify_rejects_wrong_context/${kind}'
++pqc_event('case_start', pqc_id, '')
++
+ 		seed := []u8{len: 32, init: 0x02}
+ 		sk := PrivateKey.from_seed(seed, kind) or { panic(err) }
+ 		pk := sk.public_key()
+@@ -96,12 +114,17 @@
+ 		sig := sk.sign(msg, deterministic: true, context: 'some context a') or { panic(err) }
+ 
+ 		result := pk.verify(msg, sig, context: 'another context b') or { false }
+-		assert result == false, 'verify should reject wrong context for ${kind}'
+-	}
++		assert pqc_check(result == false, pqc_id), 'verify should reject wrong context for ${kind}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_public_key_roundtrip() {
+ 	for kind in [Kind.ml_dsa_44, .ml_dsa_65, .ml_dsa_87] {
++pqc_id := 'test_public_key_roundtrip/${kind}'
++pqc_event('case_start', pqc_id, '')
++
+ 		seed := []u8{len: 32, init: 0x03}
+ 		sk := PrivateKey.from_seed(seed, kind) or { panic(err) }
+ 		pk := sk.public_key()
+@@ -110,11 +133,13 @@
+ 		sig := sk.sign(msg, deterministic: true) or { panic(err) }
+ 
+ 		pk2 := PublicKey.from_bytes(pk.bytes(), kind) or { panic(err) }
+-		assert pk.equal(&pk2), 'roundtripped public key not equal'
++		assert pqc_check(pk.equal(&pk2), pqc_id), 'roundtripped public key not equal'
+ 
+ 		verified := pk2.verify(msg, sig) or { panic(err) }
+-		assert verified, 'verify failed after public key roundtrip for ${kind}'
+-	}
++		assert pqc_check(verified, pqc_id), 'verify failed after public key roundtrip for ${kind}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_prehash_sign_verify() {
+@@ -134,43 +159,66 @@
+ 		msg := 'prehash test message'.bytes()
+ 
+ 		for ph in prehashes {
++pqc_id := 'test_prehash_sign_verify/${kind}/${ph}'
++pqc_event('case_start', pqc_id, '')
++
+ 			sig := sk.sign(msg, deterministic: true, prehash: ph) or { panic(err) }
+ 			verified := pk.verify(msg, sig, prehash: ph) or { panic(err) }
+-			assert verified, 'prehash verify failed for ${kind} ${ph}'
++			assert pqc_check(verified, pqc_id), 'prehash verify failed for ${kind} ${ph}'
+ 
+ 			// pure verify must reject a prehashed sig
+ 			pure_result := pk.verify(msg, sig) or { false }
+-			assert pure_result == false, 'pure verify should reject prehash signature for ${kind} ${ph}'
+-		}
++			assert pqc_check(pure_result == false, pqc_id), 'pure verify should reject prehash signature for ${kind} ${ph}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ 	}
+ }
+ 
+ fn test_field_to_montgomery_roundtrip() {
+-	for val in [u32(0), 1, 2, 100, 1000, q - 1] {
++	for pqc_value_index, val in [u32(0), 1, 2, 100, 1000, q - 1] {
++pqc_id := 'test_field_to_montgomery_roundtrip/ValueCase_${pqc_value_index}'
++pqc_event('case_start', pqc_id, '')
++
+ 		m := field_to_montgomery(val) or { panic(err) }
+ 		back := field_from_montgomery(m)
+-		assert back == val, 'roundtrip failed for ${val}: got ${back}'
+-	}
++		assert pqc_check(back == val, pqc_id), 'roundtrip failed for ${val}: got ${back}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_field_add_sub() {
++pqc_id := 'test_field_add_sub/scenario'
++pqc_event('case_start', pqc_id, '')
++
+ 	a := field_to_montgomery(100) or { panic(err) }
+ 	b := field_to_montgomery(200) or { panic(err) }
+ 	sum := field_add(a, b)
+-	assert field_from_montgomery(sum) == 300
++	assert pqc_check(field_from_montgomery(sum) == 300, pqc_id)
+ 
+ 	diff := field_sub(sum, b)
+-	assert field_from_montgomery(diff) == 100
++	assert pqc_check(field_from_montgomery(diff) == 100, pqc_id)
++
++pqc_event('case_result', pqc_id, 'PASSED')
+ }
+ 
+ fn test_field_mul() {
++pqc_id := 'test_field_mul/scenario'
++pqc_event('case_start', pqc_id, '')
++
+ 	a := field_to_montgomery(1000) or { panic(err) }
+ 	b := field_to_montgomery(2000) or { panic(err) }
+ 	prod := field_montgomery_mul(a, b)
+-	assert field_from_montgomery(prod) == (1000 * 2000) % q
++	assert pqc_check(field_from_montgomery(prod) == (1000 * 2000) % q, pqc_id)
++
++pqc_event('case_result', pqc_id, 'PASSED')
+ }
+ 
+ fn test_ntt_inverse_ntt_roundtrip() {
++pqc_id := 'test_ntt_inverse_ntt_roundtrip/scenario'
++pqc_event('case_start', pqc_id, '')
++
+ 	mut f := RingElement{}
+ 	for i in 0 .. n {
+ 		f[i] = field_to_montgomery(u32(i % 100)) or { panic(err) }
+@@ -178,11 +226,16 @@
+ 	ntt_f := ntt(f)
+ 	back := inverse_ntt(ntt_f)
+ 	for i in 0 .. n {
+-		assert field_from_montgomery(back[i]) == field_from_montgomery(f[i]), 'NTT roundtrip failed at index ${i}'
+-	}
++		assert pqc_check(field_from_montgomery(back[i]) == field_from_montgomery(f[i]), pqc_id), 'NTT roundtrip failed at index ${i}'
++	}
++
++pqc_event('case_result', pqc_id, 'PASSED')
+ }
+ 
+ fn test_ntt_mul_is_polynomial_product() {
++pqc_id := 'test_ntt_mul_is_polynomial_product/scenario'
++pqc_event('case_start', pqc_id, '')
++
+ 	// (1 + x)^2 ?= x^2 + 2x + 1
+ 	mut a := RingElement{}
+ 	a[0] = field_to_montgomery(1) or { panic(err) }
+@@ -192,30 +245,52 @@
+ 	prod_ntt := ntt_mul(a_ntt, a_ntt)
+ 	prod := inverse_ntt(prod_ntt)
+ 
+-	assert field_from_montgomery(prod[0]) == 1, 'expected x^2'
+-	assert field_from_montgomery(prod[1]) == 2, 'expected 2x'
+-	assert field_from_montgomery(prod[2]) == 1, 'expected 1'
++	assert pqc_check(field_from_montgomery(prod[0]) == 1, pqc_id), 'expected x^2'
++	assert pqc_check(field_from_montgomery(prod[1]) == 2, pqc_id), 'expected 2x'
++	assert pqc_check(field_from_montgomery(prod[2]) == 1, pqc_id), 'expected 1'
+ 
+ 	for i in 3 .. n {
+-		assert field_from_montgomery(prod[i]) == 0, 'expected 0 at index ${i}, got ${field_from_montgomery(prod[i])}'
+-	}
++		assert pqc_check(field_from_montgomery(prod[i]) == 0, pqc_id), 'expected 0 at index ${i}, got ${field_from_montgomery(prod[i])}'
++	}
++
++pqc_event('case_result', pqc_id, 'PASSED')
+ }
+ 
+ fn test_power2_round() {
+-	for val in [u32(0), 1, 100, 1000, q / 2, q - 1] {
++	for pqc_value_index, val in [u32(0), 1, 100, 1000, q / 2, q - 1] {
++pqc_id := 'test_power2_round/ValueCase_${pqc_value_index}'
++pqc_event('case_start', pqc_id, '')
++
+ 		r := field_to_montgomery(val) or { panic(err) }
+ 		hi, lo := power2_round(r)
+ 		reconstructed := field_add(field_to_montgomery(u32(hi) << d) or { panic(err) },
+ 			lo)
+-		assert field_from_montgomery(reconstructed) == val, 'power2_round failed for ${val}'
+-	}
++		assert pqc_check(field_from_montgomery(reconstructed) == val, pqc_id), 'power2_round failed for ${val}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
+ }
+ 
+ fn test_private_key_roundtrip() {
+ 	for kind in [Kind.ml_dsa_44, .ml_dsa_65, .ml_dsa_87] {
++pqc_id := 'test_private_key_roundtrip/${kind}'
++pqc_event('case_start', pqc_id, '')
++
+ 		seed := []u8{len: 32, init: 0x04}
+ 		sk := PrivateKey.from_seed(seed, kind) or { panic(err) }
+ 		sk2 := PrivateKey.from_seed(sk.seed(), kind) or { panic(err) }
+-		assert sk.equal(&sk2), 'roundtripped private key not equal for ${kind}'
+-	}
+-}
++		assert pqc_check(sk.equal(&sk2), pqc_id), 'roundtripped private key not equal for ${kind}'
++
++pqc_event('case_result', pqc_id, 'PASSED')
++}
++}
++
++fn pqc_event(event string, id string, status string) {
++    mut file := os.open_append('/tmp/pqc-individual.events') or { panic(err) }
++    file.writeln('PQC_CASE_EVENT {"event":"${event}","id":"vlang__v-26711::${id}","status":"${status}"}') or { panic(err) }
++    file.close()
++}
++fn pqc_check(ok bool, id string) bool {
++    if !ok { pqc_event('case_result', id, 'FAILED') }
++    return ok
++}

@@ -1,0 +1,77 @@
+# ACVP drivers for openssl/openssl.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-KEM-keyGen-FIPS203"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mlkem-keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-b"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+[vector_sets."ML-KEM-encapDecap-FIPS203"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mlkem-encapdecap {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-b"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+[vector_sets."ML-KEM-encapDecap-FIPS203-tr1"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mlkem-encapdecap {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-b"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-keyGen-FIPS204"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mldsa-keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-a"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigGen-FIPS204"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mldsa-siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-a"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigVer-FIPS204"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mldsa-sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-a"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+# TR1 seed keys are expanded by the full-scope candidate adapter.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1"]
+source = "openssl/openssl/pqc_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh mldsa-siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "openssl__openssl-26715-a"
+interface_note = "Uses public EVP APIs with the algorithm names and provider parameters declared in the enforced issue Interface."
+
+scope_note = "Same scope as ML-DSA-sigGen-FIPS204, restricted to expanded keys. Seed-format cases need the full-scope candidate adapter; see TR1.md."
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1".group_filter]
+keyFormat = ["expanded"]

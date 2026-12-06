@@ -1,0 +1,85 @@
+{
+  "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:52:53+00:00",
+  "focused": {
+    "command": "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap",
+    "phase_exit_codes": {
+      "r1_base": 1,
+      "r2_test_patch": 1,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-1024",
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-512",
+          "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-768",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-1024",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-512",
+          "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-768",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-1024",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-512",
+          "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-768"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 9,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "randombit__botan-3893",
+      "number": 3893,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 9,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 9 \u2014 the target was unavailable or execution stopped before the test ran). The 9 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "randombit/botan",
+      "scraper_FAIL_TO_PASS": [
+        "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-1024",
+        "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-512",
+        "ml_kem_acvp_kat_encap::PQC ACVP KAT for ML-KEM Encap with parameters ML-KEM-768",
+        "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-1024",
+        "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-512",
+        "ml_kem_acvp_kat_keygen::PQC ACVP KAT for ML-KEM KeyGen with parameters ML-KEM-768",
+        "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-1024",
+        "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-512",
+        "ml_kem_kat::PQC KAT for ML-KEM with parameters ML-KEM-768"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/randombit__botan-3893/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:randombit__botan-3893-4996790e966e-fdbee0370ea701ec-aaai-20261110",
+  "image": {
+    "created": "2026-07-27T14:05:24.510837017-05:00",
+    "id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:9b6bae8a3dcf6cfa2c211c7d701efb1c6dec302db3f72af4b715088a757ce0b7"
+    ],
+    "size": 717123584
+  },
+  "instance_id": "randombit__botan-3893",
+  "local_image": "pqc-bench/randombit__botan-3893:v0",
+  "recipe_digest": "sha256:fdbee0370ea701ec",
+  "started_at": "2026-11-11T00:51:21+00:00",
+  "status": "complete",
+  "targets_match": true
+}

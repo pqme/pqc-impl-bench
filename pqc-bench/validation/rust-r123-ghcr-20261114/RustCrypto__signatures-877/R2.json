@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "RustCrypto__signatures-877",
+  "catalog_sha256": "2e1df64cf41c88aa6d892a98a4995b7432f277bff2c98f894a2b040749f1b6a8",
+  "phase": "R2",
+  "state": "BUILD_ERROR",
+  "exit_code": 101,
+  "execution_stage": "build",
+  "log_sha256": "b43aff8969c138af6321ef1e808e40d86edad8b224645f2644c78aa07265b8fe",
+  "adapter": "events",
+  "recorded_at": "2026-11-15T02:52:13.115213+00:00",
+  "provenance": {
+    "image_id": "sha256:06d0b8d2abebbf379289ea8d9f4bc0c9266713cc2e30185d6cf957d175ef7186",
+    "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "test_patch_sha256": "76db47d736cd7db4e7c2ea47a0f79dc1e19a0ccc1bc36192dcc90078572e5469",
+    "implementation_patch_sha256": "8ca21d792f8231190b47d6cf5d1fe660bfd4e877071e21b5828e572c94bb9413",
+    "implementation": "gold",
+    "selection_command": "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1",
+    "build_command": "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast --no-run",
+    "test_command": "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1",
+    "network": "none",
+    "adapter_patch_sha256": "a85087565e5b3d2e5c3f72098a8b98818f59ecafd8bfe3d8a832dcc2fbf13efe",
+    "reporting_overlay_applied": true,
+    "dependency_fetch_network": "bridge; disconnected before build/test",
+    "cargo_lock_sha256": "f29a21a79a4601f5f811154310a2b32fae78fc4b35ebf244dbf1b8266d2effed",
+    "command_exit_code": 101
+  },
+  "errors": [],
+  "counts": {
+    "NOT_RUN": 180
+  },
+  "cases": {
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_1": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_10": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_11": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_12": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_13": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_14": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_15": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_16": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_17": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_18": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_19": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_2": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_20": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_21": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_22": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_23": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_24": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_25": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_3": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_4": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_5": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_6": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_7": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_8": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_1/TcID_9": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_26": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_27": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_28": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_29": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_30": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_31": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_32": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_33": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_34": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_35": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_36": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_37": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_38": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_39": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_40": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_41": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_42": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_43": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_44": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_45": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_46": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_47": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_48": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_49": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_2/TcID_50": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_51": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_52": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_53": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_54": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_55": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_56": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_57": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_58": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_59": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_60": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_61": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_62": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_63": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_64": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_65": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_66": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_67": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_68": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_69": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_70": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_71": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_72": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_73": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_74": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::keyGen/TgID_3/TcID_75": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_1": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_10": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_2": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_3": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_4": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_5": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_6": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_7": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_8": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_1/TcID_9": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_11": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_12": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_13": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_14": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_15": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_16": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_17": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_18": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_19": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_2/TcID_20": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_21": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_22": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_23": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_24": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_25": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_26": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_27": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_28": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_29": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_3/TcID_30": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_31": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_32": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_33": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_34": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_35": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_36": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_37": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_38": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_39": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_4/TcID_40": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_41": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_42": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_43": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_44": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_45": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_46": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_47": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_48": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_49": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_5/TcID_50": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_51": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_52": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_53": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_54": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_55": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_56": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_57": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_58": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_59": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigGen/TgID_6/TcID_60": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_1": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_10": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_11": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_12": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_13": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_14": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_15": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_2": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_3": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_4": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_5": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_6": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_7": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_8": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_1/TcID_9": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_16": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_17": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_18": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_19": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_20": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_21": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_22": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_23": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_24": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_25": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_26": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_27": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_28": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_29": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_2/TcID_30": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_31": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_32": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_33": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_34": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_35": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_36": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_37": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_38": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_39": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_40": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_41": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_42": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_43": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_44": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "RustCrypto__signatures-877::sigVer/TgID_3/TcID_45": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    }
+  }
+}

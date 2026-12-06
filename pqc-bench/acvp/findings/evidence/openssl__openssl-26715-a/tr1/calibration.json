@@ -1,0 +1,35 @@
+{
+  "instance_id": "openssl__openssl-26715-a",
+  "branch": "acvp-tr1-openssl-26715-a",
+  "vectors_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "reference": {
+    "passed": 1335,
+    "published": 1335,
+    "not_run": 0,
+    "errored": 0,
+    "report": "gold.json"
+  },
+  "tr1": {
+    "seed": 360,
+    "expanded": 360,
+    "passed": 720
+  },
+  "negative_control": {
+    "mutation": "flip the first bit of every seed input; retain original expected signatures",
+    "seed_failed": 360,
+    "expanded_passed": 360,
+    "report": "seed-bit-flip.json"
+  },
+  "checks": {
+    "focused_tests": 46,
+    "focused_subtests": 44,
+    "harness_import": true,
+    "harness_published_cases": 1335,
+    "other_manifest_fields_unchanged": true,
+    "staged_driver_digests_match_calibration": true
+  },
+  "adapter": "pqc_bench/acvp/seed_adapters/openssl.py",
+  "adapter_sha256": "4a81cd7213f469301a49a64bd5c04058929e3b1ee608486ddabe9cd05204e459",
+  "raw_gold_artifacts": "/tmp/pqc-tr1-evidence/openssl-26715-a-gold",
+  "raw_control_artifacts": "/tmp/pqc-tr1-evidence/openssl-26715-a-seed-control"
+}

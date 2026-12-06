@@ -1,0 +1,44 @@
+{
+  "instance_id": "cloudflare__circl-470",
+  "experimental": true,
+  "scope": "Modified build with the patched key handling; NOT frozen gold conformance.",
+  "checked_at": "2026-11-03T06:40:01.299132+00:00",
+  "image": "pqc-bench/cloudflare__circl-470:v0",
+  "image_id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+  "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+  "gold_patch_sha256": "ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec",
+  "acvp_patch": "acvp/patches/cloudflare__circl-470/decapsulation-key-check.patch",
+  "patch_sha256": "49f01c4bb4e4401cd8767b1ff80e48a2650753de7fc57e8e35a056c814530f26",
+  "injected_drivers": {},
+  "registry_overrides": {},
+  "runner_sha256": "b4dfbfc7e66688e241fe94cd277a5c485385289c95dee3bd76c0ff93dfbb8fc6",
+  "experiment_script_sha256": "44cfebc55e6053e752eb10668e3b137d4738ac8e10224dbfbe2d9655a9f39d04",
+  "vectors_commits": {
+    "ML-KEM-keyGen-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203-tr1": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "damaged_ek_encapDecap": {
+      "total": 30,
+      "passed": 30
+    },
+    "damaged_hash_encapDecap": {
+      "total": 30,
+      "passed": 30
+    },
+    "enabled_encapDecap": {
+      "total": 60,
+      "passed": 60
+    },
+    "registered_scope_encapDecap": {
+      "total": 300,
+      "passed": 300
+    },
+    "registered_scope_keyGen": {
+      "total": 75,
+      "passed": 75
+    }
+  },
+  "failures": []
+}

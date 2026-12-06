@@ -1,0 +1,61 @@
+{
+  "instance_id": "open-quantum-safe__liboqs-2175",
+  "repo": "open-quantum-safe/liboqs",
+  "number": 2175,
+  "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "",
+  "r1_count": 12,
+  "r2_count": 12,
+  "r3_count": 12,
+  "counts": {
+    "FAIL_TO_PASS": 12,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 0,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [
+      "test_sig::SLH_DSA_PURE_SHA2_128F",
+      "test_sig::SLH_DSA_PURE_SHA2_128S",
+      "test_sig::SLH_DSA_PURE_SHA2_192F",
+      "test_sig::SLH_DSA_PURE_SHA2_192S",
+      "test_sig::SLH_DSA_PURE_SHA2_256F",
+      "test_sig::SLH_DSA_PURE_SHA2_256S",
+      "test_sig::SLH_DSA_PURE_SHAKE_128F",
+      "test_sig::SLH_DSA_PURE_SHAKE_128S",
+      "test_sig::SLH_DSA_PURE_SHAKE_192F",
+      "test_sig::SLH_DSA_PURE_SHAKE_192S",
+      "test_sig::SLH_DSA_PURE_SHAKE_256F",
+      "test_sig::SLH_DSA_PURE_SHAKE_256S"
+    ],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "test_sig::SLH_DSA_PURE_SHA2_128F",
+    "test_sig::SLH_DSA_PURE_SHA2_128S",
+    "test_sig::SLH_DSA_PURE_SHA2_192F",
+    "test_sig::SLH_DSA_PURE_SHA2_192S",
+    "test_sig::SLH_DSA_PURE_SHA2_256F",
+    "test_sig::SLH_DSA_PURE_SHA2_256S",
+    "test_sig::SLH_DSA_PURE_SHAKE_128F",
+    "test_sig::SLH_DSA_PURE_SHAKE_128S",
+    "test_sig::SLH_DSA_PURE_SHAKE_192F",
+    "test_sig::SLH_DSA_PURE_SHAKE_192S",
+    "test_sig::SLH_DSA_PURE_SHAKE_256F",
+    "test_sig::SLH_DSA_PURE_SHAKE_256S"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

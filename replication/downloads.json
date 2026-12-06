@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": "dataset",
+      "group": "dataset",
+      "targets": [
+        "pqc-bench/instances.jsonl",
+        "pqc-bench/instances.direct_pqc.implementations.nist_standard.jsonl"
+      ],
+      "bytes": 322382408,
+      "sha256": "2ee7622bdd15c1f63f908b5f44b89052c1d5cd6ea656e4fd2d9340d10ccf8638",
+      "encoding": "gzip",
+      "parts": [
+        {
+          "name": "instances.jsonl.gz",
+          "bytes": 180802945,
+          "sha256": "e215fca479ace78717701aeb04ce632238259b89342003941824af93a3d33042"
+        }
+      ]
+    },
+    {
+      "id": "openssl-split",
+      "group": "dataset",
+      "targets": [
+        "pqc-bench/experiments/openssl_split/instances.jsonl"
+      ],
+      "bytes": 17838075,
+      "sha256": "ce1405456200537e494f24feeab3c66508750e90690322e7ea9ad4c2f007c436",
+      "encoding": "gzip",
+      "parts": [
+        {
+          "name": "openssl-split.instances.jsonl.gz",
+          "bytes": 9094388,
+          "sha256": "da6be907ba84c6fcd6123ea91501d6a157ca8cbf589ed4e81c83f8b0e59275a9"
+        }
+      ]
+    },
+    {
+      "id": "snapshot",
+      "group": "snapshot",
+      "targets": [
+        "vector-rag/pqc_specs-bf16.snapshot"
+      ],
+      "bytes": 126482944,
+      "sha256": "1af770564462d57b0408457095a5ad7d91b4e65c0531c16c31c72e3ea29dd270",
+      "encoding": "gzip",
+      "parts": [
+        {
+          "name": "pqc_specs-bf16.snapshot.gz",
+          "bytes": 89813666,
+          "sha256": "86e68f0bb166d700fe46d75cdd715d0d1f0a569765af95369af3ff64dd9fdba0"
+        }
+      ]
+    },
+    {
+      "id": "runs",
+      "group": "runs",
+      "targets": [
+        "replication/release/runs.tar.gz"
+      ],
+      "bytes": 2414515317,
+      "sha256": "85fe416104799e030260a8cd8f191cce0b1451b731e859214b86288dbaed49aa",
+      "encoding": "identity",
+      "parts": [
+        {
+          "name": "runs.tar.gz.part00",
+          "bytes": 1073741824,
+          "sha256": "7ead96c669d640afe5bb792f8d6827d50499e12fa51eabe075d25a928d43a92e"
+        },
+        {
+          "name": "runs.tar.gz.part01",
+          "bytes": 1073741824,
+          "sha256": "1b819833f511c8eed901001e9560cc49e5ab748c18ec16a4bf401e05b3e288fd"
+        },
+        {
+          "name": "runs.tar.gz.part02",
+          "bytes": 267031669,
+          "sha256": "ede6a18f44e0dd91c7bae3486b68aec259a25570b5f612a9365a97517638d329"
+        }
+      ]
+    },
+    {
+      "id": "search-membership",
+      "group": "search",
+      "targets": [
+        "replication/release/search/candidate-membership.jsonl.gz"
+      ],
+      "bytes": 1304950,
+      "sha256": "a984b2d814a448ab539347db8519f74491e41492cd7eff991b5a897a6915a5a5",
+      "encoding": "identity",
+      "parts": [
+        {
+          "name": "candidate-membership.jsonl.gz",
+          "bytes": 1304950,
+          "sha256": "a984b2d814a448ab539347db8519f74491e41492cd7eff991b5a897a6915a5a5"
+        }
+      ]
+    },
+    {
+      "id": "search-config",
+      "group": "search",
+      "targets": [
+        "replication/release/search/search-config.json"
+      ],
+      "bytes": 662,
+      "sha256": "cfa442cbef661f9279685f1d536b8d1f4d257896009663bcbc0ef848aea445c6",
+      "encoding": "identity",
+      "parts": [
+        {
+          "name": "search-config.json",
+          "bytes": 662,
+          "sha256": "cfa442cbef661f9279685f1d536b8d1f4d257896009663bcbc0ef848aea445c6"
+        }
+      ]
+    }
+  ]
+}

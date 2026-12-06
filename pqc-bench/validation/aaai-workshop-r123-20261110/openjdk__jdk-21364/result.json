@@ -1,0 +1,69 @@
+{
+  "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:48:05+00:00",
+  "focused": {
+    "command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-DSA'",
+    "phase_exit_codes": {
+      "r1_base": 0,
+      "r2_test_patch": 2,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [
+          "sun/security/provider/acvp/Launcher.java"
+        ],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 1,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 0,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "openjdk__jdk-21364",
+      "number": 21364,
+      "r1_count": 1,
+      "r2_count": 1,
+      "r3_count": 1,
+      "remark": "",
+      "repo": "openjdk/jdk",
+      "scraper_FAIL_TO_PASS": [
+        "sun/security/provider/acvp/Launcher.java"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/openjdk__jdk-21364/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7b3fb0b1d1fb6c65-aaai-20261110",
+  "image": {
+    "created": "2026-07-23T15:21:19.658556279-05:00",
+    "id": "sha256:f62f15e98407db33237864d7456d1660c607fa4404b96575dc024bd3655a78ac",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:8d20c431414863f49d767c4728b5e5b6bf213ce55f20467eba2dbf7ac3e8fd59"
+    ],
+    "size": 4468546648
+  },
+  "instance_id": "openjdk__jdk-21364",
+  "local_image": "pqc-bench/openjdk__jdk-21364:v0",
+  "recipe_digest": "sha256:7b3fb0b1d1fb6c65",
+  "started_at": "2026-11-11T00:45:46+00:00",
+  "status": "complete",
+  "targets_match": true
+}

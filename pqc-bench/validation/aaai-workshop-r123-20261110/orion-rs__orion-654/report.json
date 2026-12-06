@@ -1,0 +1,43 @@
+{
+  "instance_id": "orion-rs__orion-654",
+  "repo": "orion-rs/orion",
+  "number": 654,
+  "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+  "r1_count": 0,
+  "r2_count": 0,
+  "r3_count": 3,
+  "counts": {
+    "FAIL_TO_PASS": 0,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 3,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [
+      "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+      "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+      "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "dsa::mldsa::nist_mldsa_keygen::test_acvp_mldsa_keygen",
+    "dsa::mldsa::nist_mldsa_siggen::test_acvp_mldsa_siggen",
+    "dsa::mldsa::nist_mldsa_sigver::test_acvp_mldsa_sigver"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

@@ -1,0 +1,771 @@
+{
+  "scope": "Focused PR tests, successful R3 execution; source-derived inner counts, no new test run",
+  "instances": [
+    {
+      "instance_id": "cloudflare__circl-470",
+      "image_id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+      "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+      "test_patch_sha256": "55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb",
+      "fix_patch_sha256": "ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec",
+      "r3_log_sha256": "605e5029e65de4a8d04a10d4cfbecf3fc590a4abf1d36c84171150fd410d4e81",
+      "extracted_source_files": [
+        {
+          "path": "kem/mlkem/acvp_test.go",
+          "sha256": "4f5d243a44c5837ca669475589008089107ceec82ea2b197c0db04effeffb0a3"
+        },
+        {
+          "path": "kem/mlkem/doc.go",
+          "sha256": "02b0f71bc8d9ef548f1dc39e8ed5009a824825e94f47f6d1049f75e1d48837b7"
+        },
+        {
+          "path": "kem/mlkem/mlkem1024/kyber.go",
+          "sha256": "aba754a6584469c0aa8d2da66204cfe48a8884dca88bf903be6b48dcd98e4776"
+        },
+        {
+          "path": "kem/mlkem/mlkem512/kyber.go",
+          "sha256": "8adf3bfb0c21f392584de4aa622204804728d4d548496f6ebd56216e5ab9c444"
+        },
+        {
+          "path": "kem/mlkem/mlkem768/kyber.go",
+          "sha256": "047897b7e85c09b98eaf063022e2131b520774e536682117449c71cb48817c53"
+        },
+        {
+          "path": "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/expectedResults.json.gz",
+          "sha256": "8078b3ede531e54f71aed25e6af1334c8640df54934d3af69433387ae2074b68"
+        },
+        {
+          "path": "kem/mlkem/testdata/ML-KEM-encapDecap-FIPS203/prompt.json.gz",
+          "sha256": "bf6fd5d18e072342321917f08645bfc6d43bc13f4363634b2d1dd8263f649803"
+        },
+        {
+          "path": "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/expectedResults.json.gz",
+          "sha256": "a02dcd5d9112588bd9c309d985bf22a2c4c63bb8393d1c17f6cdb14ed7d83bd9"
+        },
+        {
+          "path": "kem/mlkem/testdata/ML-KEM-keyGen-FIPS203/prompt.json.gz",
+          "sha256": "1daed3c5730a9cf22ab85858173004e66510339352b600abcd969fc2508f06bc"
+        },
+        {
+          "path": "kem/mlkem/testdata/README.md",
+          "sha256": "2b4fb9709e71c651833b74df941b412edcf889f8a21f0348f8e8e92e59699759"
+        }
+      ]
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "image_id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+      "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+      "test_patch_sha256": "88fe7edd905add4b3adf7e14af4423097a6287a7ca573ffc008335135afad518",
+      "fix_patch_sha256": "c3dd44f9470b992ca3a7219f54cacded8cc56bafcf0ac4d0acae4cbdd80fb9d2",
+      "r3_log_sha256": "ec53b279542f4d16292076252a83efd221749574204571dc3f183d61897e23f4",
+      "extracted_source_files": [
+        {
+          "path": "sign/mldsa/doc.go",
+          "sha256": "ad13b26d33f8f24808726ed211c939a9f408e22f8b3140d5ff13f0803b781189"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/acvp_test.go",
+          "sha256": "6bba45aec264d8e04a7493b8ecd03481ec6b86d8cbd6e32bc85675cc78eaee7c"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/dilithium.go",
+          "sha256": "de4ae9239a479ed57b27903191c0d86693e2f91bd4ca6c5ac4ec6449340580b1"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/dilithium.go",
+          "sha256": "0e3c031ba6b779792e1deb27de74d8b0e371ee1617859041cca36ebf582bb2c5"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/dilithium_test.go",
+          "sha256": "bdaa8df974b19e955617a438d1b03d7f3034013029eb149a7a35f0011c3efe94"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/mat.go",
+          "sha256": "12c8d1653c939f79a711abfbe99f9b460fab96074dbbef6eba62087a2c0524dc"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/pack.go",
+          "sha256": "bb78fcf57d6dff9c4c1a262ece7b86539555d881beb104d77898c1a8345d8b6b"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/pack_test.go",
+          "sha256": "d65f84e0d33d6c913873fb4e0f1c698534d8ebf325dd57350f300a191eb20f70"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/params.go",
+          "sha256": "ea2870c9c0982ef05aa6aa160d6a262d42c0406f36b3ebe7123b56769d936321"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/rounding.go",
+          "sha256": "d6a1e0b4479bdc43e527b345de2916415fff72a16ce8d695f7255cefa4a73466"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/rounding_test.go",
+          "sha256": "c86003d2d2f106e3c6179c65124c55c5494c6459c29edeba3c92278bef0463b3"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/sample.go",
+          "sha256": "c5000c78d2c52f800870a6120336bdcf30041d6833c41c859961cdb180fd5fe6"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/sample_test.go",
+          "sha256": "dcc9dba95b30910452129d04edb1098802e26d99654dc9ec249529053774e09d"
+        },
+        {
+          "path": "sign/mldsa/mldsa44/internal/vec.go",
+          "sha256": "a9e9fe3b6619ff3137ccfb75c2600b8f773128cdc8c0dfa738cb76b538535d1d"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/acvp_test.go",
+          "sha256": "a904fb57755e4860c73faddd278890c38dc0e9fc3db85d41e97514a58fa300cf"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/dilithium.go",
+          "sha256": "77c2580033969ad36a5ac930125a40046ba39d842c6895efd0ab4e620a8e30b3"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/dilithium.go",
+          "sha256": "0e3c031ba6b779792e1deb27de74d8b0e371ee1617859041cca36ebf582bb2c5"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/dilithium_test.go",
+          "sha256": "bdaa8df974b19e955617a438d1b03d7f3034013029eb149a7a35f0011c3efe94"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/mat.go",
+          "sha256": "12c8d1653c939f79a711abfbe99f9b460fab96074dbbef6eba62087a2c0524dc"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/pack.go",
+          "sha256": "bb78fcf57d6dff9c4c1a262ece7b86539555d881beb104d77898c1a8345d8b6b"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/pack_test.go",
+          "sha256": "d65f84e0d33d6c913873fb4e0f1c698534d8ebf325dd57350f300a191eb20f70"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/params.go",
+          "sha256": "abd1ab320a04fe013df63a472699e755412e9f903f496e173169203c9bfaaf30"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/rounding.go",
+          "sha256": "d6a1e0b4479bdc43e527b345de2916415fff72a16ce8d695f7255cefa4a73466"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/rounding_test.go",
+          "sha256": "c86003d2d2f106e3c6179c65124c55c5494c6459c29edeba3c92278bef0463b3"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/sample.go",
+          "sha256": "c5000c78d2c52f800870a6120336bdcf30041d6833c41c859961cdb180fd5fe6"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/sample_test.go",
+          "sha256": "dcc9dba95b30910452129d04edb1098802e26d99654dc9ec249529053774e09d"
+        },
+        {
+          "path": "sign/mldsa/mldsa65/internal/vec.go",
+          "sha256": "a9e9fe3b6619ff3137ccfb75c2600b8f773128cdc8c0dfa738cb76b538535d1d"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/acvp_test.go",
+          "sha256": "dc7ef0bc29101f815de4f5c5a8d5b95f58a6f9d8bbaa76a36f0a377753eaba06"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/dilithium.go",
+          "sha256": "400ec1220facffe82051d1eee5357e48822fbbbe5435277e6b286d730a950683"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/dilithium.go",
+          "sha256": "0e3c031ba6b779792e1deb27de74d8b0e371ee1617859041cca36ebf582bb2c5"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/dilithium_test.go",
+          "sha256": "bdaa8df974b19e955617a438d1b03d7f3034013029eb149a7a35f0011c3efe94"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/mat.go",
+          "sha256": "12c8d1653c939f79a711abfbe99f9b460fab96074dbbef6eba62087a2c0524dc"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/pack.go",
+          "sha256": "bb78fcf57d6dff9c4c1a262ece7b86539555d881beb104d77898c1a8345d8b6b"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/pack_test.go",
+          "sha256": "d65f84e0d33d6c913873fb4e0f1c698534d8ebf325dd57350f300a191eb20f70"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/params.go",
+          "sha256": "7aeec4c29716be70275b81c99a039f5f233f82c2532a53bacdba0f897b326e83"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/rounding.go",
+          "sha256": "d6a1e0b4479bdc43e527b345de2916415fff72a16ce8d695f7255cefa4a73466"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/rounding_test.go",
+          "sha256": "c86003d2d2f106e3c6179c65124c55c5494c6459c29edeba3c92278bef0463b3"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/sample.go",
+          "sha256": "c5000c78d2c52f800870a6120336bdcf30041d6833c41c859961cdb180fd5fe6"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/sample_test.go",
+          "sha256": "dcc9dba95b30910452129d04edb1098802e26d99654dc9ec249529053774e09d"
+        },
+        {
+          "path": "sign/mldsa/mldsa87/internal/vec.go",
+          "sha256": "a9e9fe3b6619ff3137ccfb75c2600b8f773128cdc8c0dfa738cb76b538535d1d"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/expectedResults.json.gz",
+          "sha256": "6610d3ee647e68bca5b098af431b62b3e61843cd9ecc46535c814f24162167c6"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-keyGen-FIPS204/prompt.json.gz",
+          "sha256": "65781f7ecd4a04b94619dc9d57949ca53271fc5bcdd98e98a9e806fd28f8b87f"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/expectedResults.json.gz",
+          "sha256": "b939ff9ccda36f2311183bf54d854e25d00c7394201eb1e80e012bf16f6b3566"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-sigGen-FIPS204/prompt.json.gz",
+          "sha256": "e2f3d4fa75d60a64ada79df346d27d8b14225abdc5a783c8ca3bd272e78d9623"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-sigVer-FIPS204/expectedResults.json.gz",
+          "sha256": "9bf2f5de7992e8b6a372b822b65f72458f8ed69c9a674f1e77eabb634c419c83"
+        },
+        {
+          "path": "sign/mldsa/testdata/ML-DSA-sigVer-FIPS204/prompt.json.gz",
+          "sha256": "b16c3b41f8d9a4dfb057670899ebd95f59974ffd652937cf5cc57d76cc149dcc"
+        }
+      ]
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "image_id": "sha256:d4e3f4a72dfceb76a0e8dd36a040e01a3e2ad15de752d6c1f79c71951175779a",
+      "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+      "test_patch_sha256": "cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb",
+      "fix_patch_sha256": "5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8",
+      "r3_log_sha256": "56bc2f015263987762f16bac11a976d331ab4dd726cdd4feb56770efb8e127d1",
+      "extracted_source_files": [
+        {
+          "path": "sign/slhdsa/acvp_test.go",
+          "sha256": "d3e631b8154dfe72f4275433f14afcfa59c39d820d65e5002c38f35f7ec1056e"
+        },
+        {
+          "path": "sign/slhdsa/testdata/keyGen_prompt.json.zip",
+          "sha256": "21952c13cdf0cb438d51226d741cdfe89e172c91f0a0be3f9bd5a8e107af4a29"
+        },
+        {
+          "path": "sign/slhdsa/testdata/keyGen_results.json.zip",
+          "sha256": "ca0b1390bb0b9d461d6197a7a4411972f45ec33e477f50170fc0bfb17a528af9"
+        },
+        {
+          "path": "sign/slhdsa/testdata/sigGen_prompt.json.zip",
+          "sha256": "05396c408e92f7097eec82aec401dc1f81b3883377d744bd4e4f3ca1abc2f763"
+        },
+        {
+          "path": "sign/slhdsa/testdata/sigGen_results.json.zip",
+          "sha256": "574b93596f445645816e5e9c5dee01c7225f835f3a9948d52fd3f16591e9eaa6"
+        },
+        {
+          "path": "sign/slhdsa/testdata/verify_prompt.json.zip",
+          "sha256": "3b466eb52adda64293ce4169eb83ba35c35d5772b5930cacc301bd608f2cef03"
+        },
+        {
+          "path": "sign/slhdsa/testdata/verify_results.json.zip",
+          "sha256": "618e542187a14c27bb54830f2562779cb6101fccbbe6b38c13cd10cb79395cc4"
+        }
+      ]
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "image_id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+      "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+      "test_patch_sha256": "779c3fa45f5f6f0ea2067f50c09dc4efddc69f66338dd145f15a7d620ca6736d",
+      "fix_patch_sha256": "2c69d1d0cb5551fa5c7ddea9dbbf5c0ae4e3767b22a358a4d495b63c2fd8b3bf",
+      "r3_log_sha256": "6a16b27f621f51074fbbd3c5db3389325b0155bff05d69f4b5dcb9d9642202de",
+      "extracted_source_files": [
+        {
+          "path": "tests/ACVP_Vectors/ML-DSA-keyGen-FIPS204/internalProjection.json",
+          "sha256": "2313cda283d8e7ebd196c04a211c30fd9c471f99ae7e1af844e75683071a4043"
+        },
+        {
+          "path": "tests/ACVP_Vectors/ML-DSA-sigGen-FIPS204/internalProjection.json",
+          "sha256": "f4004278e7dcf0ddaaad3dcef06dd2445ec8b488e546cc376e1b9bcdfd9802de"
+        },
+        {
+          "path": "tests/ACVP_Vectors/ML-DSA-sigVer-FIPS204/internalProjection.json",
+          "sha256": "033a8b8a5f45d7a9b158b493efa5502a1fa697b00ee66037e11d84d5a30ab93a"
+        },
+        {
+          "path": "tests/ACVP_Vectors/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+          "sha256": "4b5afd6c7075b1ffebc099a70dcf907b189daadd42921223127732e3ec83c333"
+        },
+        {
+          "path": "tests/ACVP_Vectors/ML-KEM-keyGen-FIPS203/internalProjection.json",
+          "sha256": "0fdca41ed30f49c828af80c73a6424ece3accc1e3430ae14492363aaadeb0e48"
+        },
+        {
+          "path": "tests/ACVP_Vectors/fetch_values.sh",
+          "sha256": "944ba597b792896c7b9901d0e01273998ccf95fd5f58d7cb61fdde48b364b82f"
+        },
+        {
+          "path": "tests/helpers.py",
+          "sha256": "bf0301647b9dd4d655b44273e8a15794c99de0867a48c95a6b34dff48e310e0d"
+        },
+        {
+          "path": "tests/test_acvp_vectors.py",
+          "sha256": "2f8f90f1614dc97cadd12e6c3da372da9227e399b04cdff7ede1479643c23cd0"
+        },
+        {
+          "path": "tests/vectors_sig.c",
+          "sha256": "d41b8823c7591702aca9d78f14443baf199809881fe9eebd3d9b937d0df6126c"
+        }
+      ]
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "image_id": "sha256:55dc4ae77c48bed60e5e86fc26a1a2dbd6057031688cbc9ec1e452cdb9956641",
+      "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+      "test_patch_sha256": "0681e59b19988fecfa1a5135e7b223b946894ef9128bd09bf2e2b5f15a043cda",
+      "fix_patch_sha256": "b674ffc9e61efd15d8a2b94cb5d5f853a5ff7c61fd88998dba4533571d056e60",
+      "r3_log_sha256": "6511d6ef596f4a646d40d744cdfc854398e42d06ba197f47eab61c0a96b1f4e2",
+      "extracted_source_files": [
+        {
+          "path": "tests/test_helpers.c",
+          "sha256": "c48253960091d2bf5546b3d0affe8f7a2044d980518f74a71069c86b3efda4ab"
+        },
+        {
+          "path": "tests/test_helpers.h",
+          "sha256": "94cdb00c3624b9544b6f456062b9b2c721d3824222e3b3700ae63a47a8a36e2f"
+        },
+        {
+          "path": "tests/test_sig.c",
+          "sha256": "79451a2936ab843d83e1b39bf80ab13faf75030d8728a7b9903e3d5ff042bd70"
+        }
+      ]
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "image_id": "sha256:8578134e4354b10b81c007f5b6098715fc4a69cf149fca331ed6f9889c58b935",
+      "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+      "test_patch_sha256": "14cb29bf031bdf8b2ad2b4bf655f32553d75ff14abe242726d59a6d7f82497bf",
+      "fix_patch_sha256": "0e6cf142732eae0914aa2f3aaa2bf17eb03916999709db5acf4032a8124b978a",
+      "r3_log_sha256": "fca29a40e4347f5c021c34ea25d4d9b06bad9cc70cb3b5dbb7b3a13ce76f449a",
+      "extracted_source_files": [
+        {
+          "path": "test/jdk/sun/security/provider/acvp/Launcher.java",
+          "sha256": "42f9bd0ea6be3701e67371d4a925b8106f8f6f4c765b7358be79fbb8e5313554"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/ML_DSA_Test.java",
+          "sha256": "01e4432369ec959110f2c692b944ace624c744307873860967a24cbd64a64173"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/ML_KEM_Test.java",
+          "sha256": "5bed234afb0728c60dae29e9ef4938d0f58a9bcf44544f6f5d0d1bf638649006"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+          "sha256": "4b5afd6c7075b1ffebc099a70dcf907b189daadd42921223127732e3ec83c333"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+          "sha256": "0fdca41ed30f49c828af80c73a6424ece3accc1e3430ae14492363aaadeb0e48"
+        }
+      ]
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "image_id": "sha256:4dcbc99dcb4e1ce779832e5c30d88195cf0fac923536f49fe29a6e04beb1e2d7",
+      "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+      "test_patch_sha256": "5c32699a6672f5b722a472c1ca7f46ad11b42e02e5bd4df21f659b546d887e84",
+      "fix_patch_sha256": "4728e867a0aaab727e351fcf5b2c51bed501903ae72a8c2e12d1afa39622bc30",
+      "r3_log_sha256": "f06f2694a165ebd1ec7728eaefb83a660a0a7676f39d72a8fea481487b5194c0",
+      "extracted_source_files": [
+        {
+          "path": "test/jdk/sun/security/provider/acvp/Launcher.java",
+          "sha256": "42f9bd0ea6be3701e67371d4a925b8106f8f6f4c765b7358be79fbb8e5313554"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/ML_DSA_Test.java",
+          "sha256": "01e4432369ec959110f2c692b944ace624c744307873860967a24cbd64a64173"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/ML_KEM_Test.java",
+          "sha256": "5bed234afb0728c60dae29e9ef4938d0f58a9bcf44544f6f5d0d1bf638649006"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-DSA-keyGen-FIPS204/internalProjection.json",
+          "sha256": "2313cda283d8e7ebd196c04a211c30fd9c471f99ae7e1af844e75683071a4043"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-DSA-sigGen-FIPS204/internalProjection.json",
+          "sha256": "f4004278e7dcf0ddaaad3dcef06dd2445ec8b488e546cc376e1b9bcdfd9802de"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-DSA-sigVer-FIPS204/internalProjection.json",
+          "sha256": "033a8b8a5f45d7a9b158b493efa5502a1fa697b00ee66037e11d84d5a30ab93a"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+          "sha256": "4b5afd6c7075b1ffebc099a70dcf907b189daadd42921223127732e3ec83c333"
+        },
+        {
+          "path": "test/jdk/sun/security/provider/acvp/data/ML-KEM-keyGen-FIPS203/internalProjection.json",
+          "sha256": "0fdca41ed30f49c828af80c73a6424ece3accc1e3430ae14492363aaadeb0e48"
+        }
+      ]
+    },
+    {
+      "instance_id": "openssl__openssl-26715",
+      "image_id": "sha256:96757c820002aab492e16b64cb05c98860f94e9069068e3dfdfb6a2e6bdf9ee9",
+      "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+      "test_patch_sha256": "c9046eba9202d9946fc39f0f7633576e3b5a1544e8a41d26983e9e26d2040495",
+      "fix_patch_sha256": "ee4ae83276e4858f17c796abb6b4f141f2a5f21fc81ad0c7f3e64413a6dec309",
+      "r3_log_sha256": "491ba1a71254c4510af74a0671749739c4743067d97ea41a8b37b651453eaaf9",
+      "extracted_source_files": [
+        {
+          "path": "test/ml_dsa.inc",
+          "sha256": "1b0fcdcd7d6ef352cfa29cdb155443bce6a8271c939a1cc19bba3473b633918c"
+        },
+        {
+          "path": "test/ml_dsa_test.c",
+          "sha256": "1db378b2f9fcd4303ecbfdb50927fe3cd58582b180033c12d22043fd96eb84d4"
+        },
+        {
+          "path": "test/ml_kem_evp_extra_test.c",
+          "sha256": "c72203e529a1528d53ff61798258b37455f69167e07e720ed510368ab9ba71dc"
+        },
+        {
+          "path": "test/ml_kem_internal_test.c",
+          "sha256": "bbcc20a58ed44a9a8eeb33e2c03fe4f8fcc11f6fb22c2d924b2107c3055e36f4"
+        },
+        {
+          "path": "test/recipes/03-test_evp_extra_ml_kem.t",
+          "sha256": "09c730b95accd0fbbd81778261271a51c55e20afc77dad56485fe858240ea3ba"
+        },
+        {
+          "path": "test/recipes/03-test_internal_ml_kem.t",
+          "sha256": "53595c01a5d39f04264fded4951b789768c3436a82f2efaab361590eb840d94a"
+        },
+        {
+          "path": "test/recipes/30-test_ml_dsa.t",
+          "sha256": "41b5920a16a144940a8f664a8403cd8ca55f4560cd57e0cd7a9b6ae0a9c7a641"
+        }
+      ]
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "image_id": "sha256:0c9089653dbb56af1c89f9eebf82a9e0822135ee719912ec18c6a44a65408feb",
+      "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+      "test_patch_sha256": "8214c93b0ded19b957398f36155c41ebb3dee7c3437725641d957096d620bdad",
+      "fix_patch_sha256": "c97e3a4ff7b5ea2f56f2bd093596d2b9cb75cd6faef10273c4b315b7fd28a5ed",
+      "r3_log_sha256": "5b769825c7ebd26f77d23c7b775f96f9a487eff62448944e2b78ef69c7d87bae",
+      "extracted_source_files": [
+        {
+          "path": "tests/kem/mlkem/mod.rs",
+          "sha256": "3cd6f5d37f275386210be0b65adc0efbad251f1b54e705511dfefec4d75eabe2"
+        },
+        {
+          "path": "tests/kem/mlkem/nist_encap_decap.rs",
+          "sha256": "099a7278df2e93cf593656927ccee5ab98e9ebada7b1fc9c828ef1a05c50dbc0"
+        },
+        {
+          "path": "tests/kem/mlkem/nist_keygen.rs",
+          "sha256": "1e5db9a20909f16c29f416805eddf651c28a9f568a6e2bef4562e4193dc726d0"
+        },
+        {
+          "path": "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+          "sha256": "1e9508626e3f36f7878dc5924153e721934bb567129cee9363d7923805987c2b"
+        },
+        {
+          "path": "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json",
+          "sha256": "3fc239bdc5e08e3413f1e0ada4b48e43fd7bc6e71a4744e80c718c8c73480d49"
+        }
+      ],
+      "patch_split_review": "patch_splits/orion-rs__orion-431.json",
+      "r3_evidence": "experiments/individual_cases/evidence/manual-split-20261114/reference.tar.gz#reference/orion-rs__orion-431/R3.log"
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "image_id": "sha256:2849f1bec2a7bdccbe0966c6767ab0a8ce0f059c17a4a6eb9092ecda3c558d4e",
+      "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+      "test_patch_sha256": "7a70641a8e139a1ae1cfebc3d7ef387da94d88a723b579d58bfdf67ba5f36036",
+      "fix_patch_sha256": "a3e5e0129e41b9ddc498b75cc551f5b2184c71c39c44d1dc82791aa12599e23e",
+      "r3_log_sha256": "30259e8c733f79a33f7caf9f522630f2d914baf4216f9dae7ee013db2cd94751",
+      "extracted_source_files": [
+        {
+          "path": "tests/dsa/mldsa/c2sp_wycheproof.rs",
+          "sha256": "6473a5613f8acf8787cc37e21e0fd686bb99bb05b6f2a4fffc0034c0b533f114"
+        },
+        {
+          "path": "tests/dsa/mldsa/mod.rs",
+          "sha256": "5a42d19340b75b28ebcec2424cf20d436c7fa8ae7734ce401b452402f852563a"
+        },
+        {
+          "path": "tests/dsa/mldsa/nist_mldsa_keygen.rs",
+          "sha256": "46087555cc97cbefe50d382b0025bb25f765dd4a3c4dffc7903f57e8047bd6cc"
+        },
+        {
+          "path": "tests/dsa/mldsa/nist_mldsa_siggen.rs",
+          "sha256": "03d85e987556b4bd8a9e2d590dba4bf6ee932b302495286040cc6eb5fc223a8a"
+        },
+        {
+          "path": "tests/dsa/mldsa/nist_mldsa_sigver.rs",
+          "sha256": "ab460e8a44c9cf7ba64f516a9d5db6e8f108324c93b27483c8237bf858481782"
+        },
+        {
+          "path": "tests/test_data/third_party/nist/ML-DSA/ml_dsa_keygen_internalProjection.json",
+          "sha256": "e67ee6540d40e11506c3c4e3b1f79fc1cefcd49820db99fc61f87cc8ba463baf"
+        },
+        {
+          "path": "tests/test_data/third_party/nist/ML-DSA/ml_dsa_siggen_internalProjection.json",
+          "sha256": "72dcaf5f69853ca267ccd16af9cb40949786aca0fcfbf05d1ebeba132b93af22"
+        },
+        {
+          "path": "tests/test_data/third_party/nist/ML-DSA/ml_dsa_sigver_internalProjection.json",
+          "sha256": "a41362abd3391b4858cf5d04556b6662881b0ac90eebf886c5c7271b0baf69d5"
+        }
+      ],
+      "patch_split_review": "patch_splits/orion-rs__orion-654.json",
+      "r3_evidence": "experiments/individual_cases/evidence/manual-split-20261114/reference.tar.gz#reference/orion-rs__orion-654/R3.log"
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "image_id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+      "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+      "test_patch_sha256": "0a00f60a86e9e846f9671b57b757d9f87250c176d5e4f5416a6a5f402e796698",
+      "fix_patch_sha256": "ace856504046380908671d4b8a6bb7f9df365c5e8262412b9692f0441e4f525a",
+      "r3_log_sha256": "8f6ed845c0db4ef117c2e071c59815309f197b3ba177a1f919091f8503ba32dd",
+      "extracted_source_files": [
+        {
+          "path": "src/tests/data/pubkey/ml_kem.vec",
+          "sha256": "4970a99932844b81621fde88cf7bb7d12f381e5f4c59f380bf3c0765c5593a27"
+        },
+        {
+          "path": "src/tests/data/pubkey/ml_kem_acvp_encap.vec",
+          "sha256": "c7f4f86216932db33c7e89616814b4bd68a3bffba813f0c2449372017f1b4872"
+        },
+        {
+          "path": "src/tests/data/pubkey/ml_kem_acvp_keygen.vec",
+          "sha256": "0a5a3d86dda5e8862a13efe599c80498e63175d5305c11d58bede1719f7bcd3f"
+        },
+        {
+          "path": "src/tests/test_kyber.cpp",
+          "sha256": "7c639b3876bc05bb98e9ae0ca0122b3a0a58b232433ea8bc93d26e7df4a82202"
+        },
+        {
+          "path": "src/tests/test_pubkey_pqc.h",
+          "sha256": "34be05e96f5a1b3d70f3031f626bf7675805bc3d82e7a5aa06bb7ecd4a5801f7"
+        }
+      ]
+    },
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "image_id": "sha256:06d0b8d2abebbf379289ea8d9f4bc0c9266713cc2e30185d6cf957d175ef7186",
+      "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+      "test_patch_sha256": "00430db5e2c44048c662ed67c9a54ce5b3464c6bf6e10870319dd1913155b65d",
+      "fix_patch_sha256": "127cfacb748c44c683b1da38e5667c9f77de0af9580bcecd190b138608123778",
+      "r3_log_sha256": "4704c529f10580c16fbc4d88c95ca816a8acc38273a909104c11e4cb78dfac30",
+      "extracted_source_files": [
+        {
+          "path": "ml-dsa/tests/README.md",
+          "sha256": "2d9719e40a994d570027a009526486418ea990a4e7d03e22555dfc705954c3ff"
+        },
+        {
+          "path": "ml-dsa/tests/key-gen.json",
+          "sha256": "2313cda283d8e7ebd196c04a211c30fd9c471f99ae7e1af844e75683071a4043"
+        },
+        {
+          "path": "ml-dsa/tests/key-gen.rs",
+          "sha256": "615808c1e6c9005453396838fe4f7f2778bd0f6fef9fb82d6468d3e727491684"
+        },
+        {
+          "path": "ml-dsa/tests/sig-gen.json",
+          "sha256": "f4004278e7dcf0ddaaad3dcef06dd2445ec8b488e546cc376e1b9bcdfd9802de"
+        },
+        {
+          "path": "ml-dsa/tests/sig-gen.rs",
+          "sha256": "956656698eaaec27e39f665384f47fbf7eeb02c3b8a579ea21800a32ef4221bf"
+        },
+        {
+          "path": "ml-dsa/tests/sig-ver.json",
+          "sha256": "033a8b8a5f45d7a9b158b493efa5502a1fa697b00ee66037e11d84d5a30ab93a"
+        },
+        {
+          "path": "ml-dsa/tests/sig-ver.rs",
+          "sha256": "01ec1c3acfa8d91af19d863f6039869b9db60fa3be9aa5cb87408fd6b040d467"
+        }
+      ],
+      "patch_split_review": "patch_splits/RustCrypto__signatures-877.json",
+      "r3_evidence": "experiments/individual_cases/evidence/manual-split-20261114/reference.tar.gz#reference/RustCrypto__signatures-877/R3.log"
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "image_id": "sha256:60587c76bbeee591088bdecd6622fa0a668a743b002a05b26292045eaa85e8c1",
+      "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+      "test_patch_sha256": "c3b147b09063664ac46522d66e9d461e5248305e5542f43b9b3810dee9a89d2a",
+      "fix_patch_sha256": "91a9d3782042123880ce01210996cd51128bb1ff974b57d704f3faf5c9638cf2",
+      "r3_log_sha256": "33beb5bba8c0c46625e3aae9d2f0c60c483747aab7314250f1a4b708b325b4d7",
+      "extracted_source_files": [
+        {
+          "path": "vlib/x/crypto/mldsa/mldsa_test.v",
+          "sha256": "99a56fcfd2c3984b7624130f69eb00a82275b2179e94229b70e339281570c85e"
+        },
+        {
+          "path": "vlib/x/crypto/mldsa/testdata/vectors.json",
+          "sha256": "0fa5c8877adae350d5395c2249745aee206c7c2cd894c56e116b6b48d24c039a"
+        }
+      ]
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "image_id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d",
+      "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+      "test_patch_sha256": "cd9eec73e218d2375684d206e067a7ececd78ea8615153645ebf80583a98b124",
+      "fix_patch_sha256": "d0a71a61a0fa85272ede0b62fac32471d82704779e158ff35b18d6a3482ab73a",
+      "r3_log_sha256": "d5984449cf9851f28850fe417d3822224eeca4e6b004f1125e74f2af8b8c1068",
+      "extracted_source_files": [
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/keyGen_ML-DSA-44.txt",
+          "sha256": "e20c6e5a6257028105d2fe552737bbeaa48246fd6e002b1ccf3489abf0e14a47"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/keyGen_ML-DSA-65.txt",
+          "sha256": "f9523231e165a338d65593a23df340b28647fe01bf541daf26745c2ace00c5fc"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/keyGen_ML-DSA-87.txt",
+          "sha256": "9c44dc74fb3cd5ccc9467f865a2d78838bf752c05a0eee9d73d726d5a7ce01d4"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigGen_ML-DSA-44.txt",
+          "sha256": "fdbcd0a1118e51e76d212d92b5f866e66db73cea2cac706bc5c4061fc3fd4c3c"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigGen_ML-DSA-65.txt",
+          "sha256": "ba3a193d2eb611d20a3e9656802c3e3d968ba9386e603a1bcb9e11f6952d6a85"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigGen_ML-DSA-87.txt",
+          "sha256": "38ebcb4bdd938a8790c1fe5c10f6154a08504db1379818cb5ce2981118c06d32"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigVer_ML-DSA-44.txt",
+          "sha256": "b79ef81606a637536311eafecb93107c93a8d5ce81ff4aa4b3bf6c8d15013742"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigVer_ML-DSA-65.txt",
+          "sha256": "dac937f18389ceb0d92fe81d30a7eb77ec9e940532f0b0b93403c873200d32ba"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Acvp/sigVer_ML-DSA-87.txt",
+          "sha256": "69c220888a1544aba72d49ebc4dd6e9ab373f3cd50201a327e3206fe4eb48abd"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Kat/hashMlDsa44.txt",
+          "sha256": "74a281c4805090cfc21c0aabd584077c99f4f3ab6008e9c965e4b2c8972065f8"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Kat/hashMlDsa44WithContext.txt",
+          "sha256": "acf43b3b33a65ca2d47933a904b2be07c4b3833cbdc41b6d4024e7880e01180d"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Kat/mlDsa44.txt",
+          "sha256": "b0b2eb612407a0108ca342ea6bf657e3d6ba4546a7cc447fab3c9e7de0fae17b"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/Kat/mlDsa44WithContext.txt",
+          "sha256": "d05739f5956e31f21d8affab231f75577fe9969f546894fe7dc61e6f1b80a660"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/ML-DSA-keyGen.txt",
+          "sha256": "577e72819c0b70adad2667655f8d9f2db13d8dbbaa6f1030824ae5d5d9d507b1"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/ML-DSA-sigGen.txt",
+          "sha256": "eef8d194e936914654dbe28ad902cbd983b3ad7bebd1b49e217c199128fa4a47"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/ML-DSA-sigVer.txt",
+          "sha256": "a5baa4296cddd66924fa5e915d10e8f14efcaff1dea27e0e2ce6042e33021d98"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa44.rsp",
+          "sha256": "3f6d155a56543b687430bb112230289b860580f30c4be23def780a6de0cbc426"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa44sha512.rsp",
+          "sha256": "6a09cd2f13a768004e409402689de0cd9dfe0a1a8427fc9c25b25886fe93f031"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa65.rsp",
+          "sha256": "32775122c405a6f2758865ffdaa2e60ba807044c50c88acf0bf240d41fc3a35f"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa65sha512.rsp",
+          "sha256": "7209c4e5496cfde079a2e6154fc06010727f74c9ae61751a3921dd5d198ee9b3"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa87.rsp",
+          "sha256": "d4bbb966be1af1a0172b6ed579b5f4570812c8a294681baa3084b414093e6745"
+        },
+        {
+          "path": "CryptoLib.Tests/Data/Crypto/Pqc/MlDsa/mldsa87sha512.rsp",
+          "sha256": "7e5b7a50e257685c6c6888de4fa019e703c4bccfba87bd7fa4845904a640ce9e"
+        },
+        {
+          "path": "CryptoLib.Tests/src/Crypto/MlDsaTests.pas",
+          "sha256": "d46ad91399a42c04fd9e4616e0b6d379cdcddcfee072070b086212ce828c27fb"
+        },
+        {
+          "path": "CryptoLib.Tests/src/Utils/Parsers/RspTxtVectorParser.pas",
+          "sha256": "e86e3545094239e536d7476f58a04b0589381398fad5b11086cf97a4c2f75957"
+        },
+        {
+          "path": "CryptoLib.Tests/src/Utils/Vectors/PqcTestVectors.pas",
+          "sha256": "9e8fdefac0121a58a3f6199da78bd705e7491752383ff765403cfe80af0f9c54"
+        }
+      ]
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+      "test_patch_sha256": "ee5128700f472515967613931e744990a0169f3fcd63354d047c6a030aa9573f",
+      "extracted_source_files": [
+        {
+          "path": "test/ml_dsa.inc",
+          "sha256": "1b0fcdcd7d6ef352cfa29cdb155443bce6a8271c939a1cc19bba3473b633918c"
+        },
+        {
+          "path": "test/ml_dsa_test.c",
+          "sha256": "1db378b2f9fcd4303ecbfdb50927fe3cd58582b180033c12d22043fd96eb84d4"
+        }
+      ],
+      "note": "Added 2026-11-17 from experiments/openssl_split/source_inventory.json when OpenSSL #26715 was split into -a (ML-DSA) and -b (ML-KEM); the combined entry above is retained as the 2026-11-10 audit record."
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "base_commit": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+      "test_patch_sha256": "65e549aa471f313eb61b3b3e3443b22c88847a39d84abc39087563ec5cce94db",
+      "extracted_source_files": [
+        {
+          "path": "test/ml_kem_evp_extra_test.c",
+          "sha256": "c72203e529a1528d53ff61798258b37455f69167e07e720ed510368ab9ba71dc"
+        },
+        {
+          "path": "test/ml_kem_internal_test.c",
+          "sha256": "bbcc20a58ed44a9a8eeb33e2c03fe4f8fcc11f6fb22c2d924b2107c3055e36f4"
+        }
+      ],
+      "note": "Added 2026-11-17 from experiments/openssl_split/source_inventory.json when OpenSSL #26715 was split into -a (ML-DSA) and -b (ML-KEM); the combined entry above is retained as the 2026-11-10 audit record."
+    }
+  ]
+}

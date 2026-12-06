@@ -1,0 +1,97 @@
+--- a/test/jdk/sun/security/provider/acvp/ML_DSA_Test.java
++++ b/test/jdk/sun/security/provider/acvp/ML_DSA_Test.java
+@@ -33,6 +33,13 @@
+ // JSON spec at https://pages.nist.gov/ACVP/draft-celi-acvp-ml-dsa.html
+ public class ML_DSA_Test {
+ 
++    static synchronized void pqcEvent(String event, String id, String status) throws java.io.IOException {
++        java.nio.file.Files.writeString(java.nio.file.Path.of("/tmp/pqc-individual.events"),
++            "PQC_CASE_EVENT {\"event\":\"" + event + "\",\"id\":\"openjdk__jdk-21364::" + id + "\",\"status\":\"" + status + "\"}\n",
++            java.nio.file.StandardOpenOption.CREATE, java.nio.file.StandardOpenOption.APPEND);
++    }
++
++
+     public static void run(JSONValue kat, Provider provider) throws Exception {
+         var mode = kat.get("mode").asString();
+         switch (mode) {
+@@ -55,6 +62,10 @@
+             var np = new NamedParameterSpec(pname);
+             System.out.println(">> " + pname);
+             for (var c : t.get("tests").asArray()) {
++String pqcId = kat.get("mode").asString() + "/TgID_" + t.get("tgId").asString() + "/TcID_" + c.get("tcId").asString();
++                pqcEvent("case_start", pqcId, "");
++                try {
++
+                 System.out.print(c.get("tcId").asString() + " ");
+                 g.initialize(np, new FixedSecureRandom(toByteArray(c.get("seed").asString())));
+                 var kp = g.generateKeyPair();
+@@ -62,7 +73,14 @@
+                 var sk = f.getKeySpec(kp.getPrivate(), EncodedKeySpec.class).getEncoded();
+                 Asserts.assertEqualsByteArray(pk, toByteArray(c.get("pk").asString()));
+                 Asserts.assertEqualsByteArray(sk, toByteArray(c.get("sk").asString()));
+-            }
++
++                } catch (Exception | AssertionError e) {
++                    pqcEvent("case_result", pqcId, "FAILED");
++                    throw e;
++                }
++                pqcEvent("case_result", pqcId, "PASSED");
++
++}
+             System.out.println();
+         }
+     }
+@@ -76,6 +94,10 @@
+             var det = Boolean.parseBoolean(t.get("deterministic").asString());
+             System.out.println(">> " + pname + " sign");
+             for (var c : t.get("tests").asArray()) {
++String pqcId = kat.get("mode").asString() + "/TgID_" + t.get("tgId").asString() + "/TcID_" + c.get("tcId").asString();
++                pqcEvent("case_start", pqcId, "");
++                try {
++
+                 System.out.print(Integer.parseInt(c.get("tcId").asString()) + " ");
+                 var sk = new PrivateKey() {
+                     public String getAlgorithm() { return pname; }
+@@ -89,7 +111,14 @@
+                 var sig = s.sign();
+                 Asserts.assertEqualsByteArray(
+                         sig, toByteArray(c.get("signature").asString()));
+-            }
++
++                } catch (Exception | AssertionError e) {
++                    pqcEvent("case_result", pqcId, "FAILED");
++                    throw e;
++                }
++                pqcEvent("case_result", pqcId, "PASSED");
++
++}
+             System.out.println();
+         }
+     }
+@@ -107,6 +136,10 @@
+             };
+             System.out.println(">> " + pname + " verify");
+             for (var c : t.get("tests").asArray()) {
++String pqcId = kat.get("mode").asString() + "/TgID_" + t.get("tgId").asString() + "/TcID_" + c.get("tcId").asString();
++                pqcEvent("case_start", pqcId, "");
++                try {
++
+                 System.out.print(c.get("tcId").asString() + " ");
+                 // Only ML-DSA sigVer has negative tests
+                 var expected = Boolean.parseBoolean(c.get("testPassed").asString());
+@@ -119,7 +152,14 @@
+                     actual = false;
+                 }
+                 Asserts.assertEQ(expected, actual);
+-            }
++
++                } catch (Exception | AssertionError e) {
++                    pqcEvent("case_result", pqcId, "FAILED");
++                    throw e;
++                }
++                pqcEvent("case_result", pqcId, "PASSED");
++
++}
+             System.out.println();
+         }
+     }

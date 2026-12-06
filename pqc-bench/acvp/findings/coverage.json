@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "vectors_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "algorithms": {
+    "ML-KEM": {
+      "ML-KEM-keyGen-FIPS203": 75,
+      "ML-KEM-encapDecap-FIPS203": 165,
+      "ML-KEM-encapDecap-FIPS203-tr1": 195
+    },
+    "ML-DSA": {
+      "ML-DSA-keyGen-FIPS204": 75,
+      "ML-DSA-sigGen-FIPS204": 360,
+      "ML-DSA-sigVer-FIPS204": 180
+    },
+    "SLH-DSA": {
+      "SLH-DSA-keyGen-FIPS205": 120,
+      "SLH-DSA-sigGen-FIPS205": 624,
+      "SLH-DSA-sigVer-FIPS205": 504
+    }
+  },
+  "rows": [
+    {
+      "instance_id": "cloudflare__circl-470",
+      "algorithm": "ML-KEM",
+      "finding": "cloudflare__circl-470.md",
+      "finding_sha256": "c0e087708559b792e36cf12c93b4a73594e041a9aabc5a75ab782f2ba4319014",
+      "graded": 375,
+      "excluded_groups": [
+        {
+          "label": "Decapsulation-key checks (both revisions)",
+          "cases": 60
+        }
+      ],
+      "reason": "**Implementation defect.** Imported private keys are checked for length, but not for consistency of the embedded public-key hash.<br>The whole check groups are excluded, including their valid-key cases.",
+      "additional_evidence": "Frozen-gold failures are listed below. Upstream [#507](https://github.com/cloudflare/circl/pull/507) adds the missing hash comparison; the modified-build diagnostic uses that fix.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/cloudflare__circl-470/decapsulation-key-check-experiment.json",
+        "sha256": "4079c8be50cc3bffa823ca62a6b4a9c3e77573c43dd1bda50f96599d5e6eabda",
+        "case_count_keys": [
+          "enabled_encapDecap",
+          "registered_scope_encapDecap",
+          "registered_scope_keyGen"
+        ]
+      },
+      "gold_probes": [
+        {
+          "label": "Decapsulation-key checks",
+          "executed": 60,
+          "passed": 30,
+          "failed": 30
+        }
+      ],
+      "graded_passed": 375
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "algorithm": "ML-KEM",
+      "finding": "openjdk__jdk-21478.md",
+      "finding_sha256": "1854298c2407c2e2e174b9919159d51c08730926452ffc75f9f809301391a7fc",
+      "graded": 435,
+      "excluded_groups": [],
+      "reason": "No exclusions. All cases in the pinned ML-KEM vector sets passed.",
+      "additional_evidence": "\u2014",
+      "graded_passed": 435
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "algorithm": "ML-KEM",
+      "finding": "openssl__openssl-26715-b.md",
+      "finding_sha256": "e647d076ee4d9725bd53ae69fe3d10e069485b760301c1dad86bdb063dcc668d",
+      "graded": 435,
+      "excluded_groups": [],
+      "reason": "No ML-KEM exclusions. Includes expanded-key and seed decapsulation and both key checks.",
+      "additional_evidence": "\u2014",
+      "graded_passed": 435
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "algorithm": "ML-KEM",
+      "finding": "orion-rs__orion-431.md",
+      "finding_sha256": "b416b886d11338d1eb850c16a30c2e4066258ab272d164a6f739e99c4309cf53",
+      "graded": 360,
+      "excluded_groups": [
+        {
+          "label": "Key generation",
+          "cases": 75
+        }
+      ],
+      "reason": "**API limit.** Key generation works, but the private-key type has no byte accessor.<br>The driver cannot compare the expanded private-key output required by ACVP.",
+      "additional_evidence": "The modification forwards an existing private-key byte accessor from the inner type. Registered cases remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/orion-rs__orion-431/decapsulation-key-bytes-experiment.json",
+        "sha256": "373e2736966bff96fde6486c63d219211759977c253dd09e9515fd35739b859a",
+        "case_count_keys": [
+          "enabled_keyGen",
+          "registered_scope_encapDecap"
+        ]
+      },
+      "graded_passed": 360
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "algorithm": "ML-KEM",
+      "finding": "randombit__botan-3893.md",
+      "finding_sha256": "9a08f57db157f36154691192753f9d9ae3fa895f60de9060f71baca8fe365d81",
+      "graded": 240,
+      "excluded_groups": [
+        {
+          "label": "Key generation",
+          "cases": 75
+        },
+        {
+          "label": "Expanded-key decapsulation (both revisions)",
+          "cases": 60
+        },
+        {
+          "label": "Decapsulation-key checks (both revisions)",
+          "cases": 60
+        }
+      ],
+      "reason": "**Key-format limit.** The interface imports/exports a seed rather than expanded private-key bytes.<br>Expanded-key imports are rejected, and keyGen cannot return the required private-key representation.",
+      "additional_evidence": "The diagnostic applies upstream\u2019s expanded-private-key support. Registered cases remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/randombit__botan-3893/expanded-private-keys-experiment.json",
+        "sha256": "10929aed6e380d3e5c94c4fc569ac248e124fd027fe678c97ce8f4ec41410385",
+        "case_count_keys": [
+          "enabled_encapDecap",
+          "enabled_keyGen",
+          "registered_scope_encapDecap"
+        ]
+      },
+      "graded_passed": 240
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "algorithm": "ML-DSA",
+      "finding": "vlang__v-26711.md",
+      "finding_sha256": "0b3f6cbba1cb2bc9c8babfc2053e4de3f1cfb1af34e19fa7a7a62df1803baa05",
+      "graded": 615,
+      "excluded_groups": [],
+      "reason": "No exclusions. Internal, precomputed-mu and pre-hash groups passed.<br>A mutation check confirms that results respond to implementation changes.",
+      "additional_evidence": "\u2014",
+      "graded_passed": 615
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "algorithm": "ML-DSA",
+      "finding": "openssl__openssl-26715-a.md",
+      "finding_sha256": "00ad1153f7718dad12ad80a690ea55ae7640db191296efd1f57abca175ae9c2c",
+      "graded": 615,
+      "excluded_groups": [],
+      "reason": "No ML-DSA exclusions. Internal, precomputed-mu and HashML-DSA groups all pass; the driver prepares the pre-hash input.",
+      "additional_evidence": "\u2014",
+      "graded_passed": 615
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "algorithm": "ML-DSA",
+      "finding": "orion-rs__orion-654.md",
+      "finding_sha256": "111cf18147e5013ac2d401ca80b3968cb559b9567a27ac44d952c5292e523ca8",
+      "graded": 345,
+      "excluded_groups": [
+        {
+          "label": "Internal message input (sigGen 90 + sigVer 45)",
+          "cases": 135
+        },
+        {
+          "label": "External pre-hash (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**Visibility + contract/driver limits.** Internal operations sit behind a crate-private parent module; a byte-oriented API makes them callable.<br>The adapter uses native pre-hash for 104 cases and prepares the hashed input for the other 31.",
+      "additional_evidence": "Byte-oriented functions delegate to native internal operations without exposing their generic types. The diagnostic preserves registered results and checks altered-input controls.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/orion-rs__orion-654/full-scope-experiment.json",
+        "sha256": "6b3421a53fb3c6b7cd1be60b415c32bd2722afff70248a04695deb5d0503565b",
+        "case_count_keys": [
+          "ML-DSA-keyGen-FIPS204",
+          "ML-DSA-sigGen-FIPS204",
+          "ML-DSA-sigVer-FIPS204"
+        ]
+      },
+      "graded_passed": 345
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "algorithm": "ML-DSA",
+      "finding": "cloudflare__circl-480.md",
+      "finding_sha256": "8f9f59a095629a70d798980c3803d27a77efbd318abbb3897af04d46ff41d635",
+      "graded": 480,
+      "excluded_groups": [
+        {
+          "label": "Internal precomputed mu (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**API limit.** Internal calls derive mu from the message and cannot accept a supplied mu.<br>Pre-hash is graded: the driver prepares `M'` and signs it through `unsafeSignInternal`.",
+      "additional_evidence": "The modification accepts supplied mu in the native signer/verifier. Registered results remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/cloudflare__circl-480/external-mu-experiment.json",
+        "sha256": "5282d8d974554624efdba5b24626a8803c96c81df61c98ca9a200fc07e32e5ca",
+        "case_count_keys": [
+          "external_mu_sigGen",
+          "external_mu_sigVer",
+          "registered_scope_keyGen",
+          "registered_scope_sigGen",
+          "registered_scope_sigVer"
+        ]
+      },
+      "graded_passed": 480
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "algorithm": "ML-DSA",
+      "finding": "openjdk__jdk-21364.md",
+      "finding_sha256": "4f391ad92c46bdea28dbe6b862bf7d7dfdff634490e6ef612d8f97227de9e707",
+      "graded": 480,
+      "excluded_groups": [
+        {
+          "label": "Internal precomputed mu (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**API limit.** Internal calls always compute mu themselves.<br>The adapter now prepares all 135 pre-hash inputs; they pass without changing the JDK implementation.",
+      "additional_evidence": "Experimental overloads accept supplied mu. Registered results remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/openjdk__jdk-21364/external-mu-experiment.json",
+        "sha256": "2145ab7f56b064d272f657c5fb1f9ffc5dd4113a9a8316c1368b3ee7de8cb93f",
+        "case_count_keys": [
+          "unchanged_scope_keyGen",
+          "unchanged_scope_sigGen",
+          "external_mu_sigGen",
+          "unchanged_scope_sigVer",
+          "external_mu_sigVer"
+        ]
+      },
+      "graded_passed": 480
+    },
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "algorithm": "ML-DSA",
+      "finding": "RustCrypto__signatures-877.md",
+      "finding_sha256": "f2d89cc834828bdef1811a13a26cdb515794810eb0095742c41ef8808bbbabc2",
+      "graded": 480,
+      "excluded_groups": [
+        {
+          "label": "Internal precomputed mu (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**API limit.** A private helper computes mu, and no entry point accepts a precomputed value.<br>Pre-hash is graded through `sign_internal` on a driver-prepared `M'`.",
+      "additional_evidence": "The modification accepts supplied mu in the native signer/verifier. Registered results remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/RustCrypto__signatures-877/external-mu-experiment.json",
+        "sha256": "f0ab39434cef7cd394c2da057a99dd41769eb11d9288ea1b684a32a50e0f76b1",
+        "case_count_keys": [
+          "external_mu_sigGen",
+          "external_mu_sigVer",
+          "registered_scope_keyGen",
+          "registered_scope_sigGen",
+          "registered_scope_sigVer"
+        ]
+      },
+      "graded_passed": 480
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "algorithm": "ML-DSA",
+      "finding": "Xor-el__CryptoLib4Pascal-115.md",
+      "finding_sha256": "947ef9b572cfac4fd162bdbd759715b2c4f52d65535b1ae2dba2c5dcf377e062",
+      "graded": 480,
+      "excluded_groups": [
+        {
+          "label": "Internal precomputed mu (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**API limit.** `SignRaw`/`VerifyRaw` derive mu from the message and accept no supplied value.<br>Pre-hash is graded through those same entry points; the library's SHA-512-only HashML-DSA is not used.",
+      "additional_evidence": "The modification accepts supplied mu. Deterministic and hedged message-input modes are both covered; registered results remain passing.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/Xor-el__CryptoLib4Pascal-115/external-mu-experiment.json",
+        "sha256": "256546b5a8f83777b985f9dd719e644d694435aa96724b247e005ac724f3552f",
+        "case_count_keys": [
+          "external_mu_sigGen",
+          "external_mu_sigVer",
+          "registered_scope_keyGen",
+          "registered_scope_sigGen",
+          "registered_scope_sigVer"
+        ]
+      },
+      "graded_passed": 480
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "algorithm": "ML-DSA",
+      "finding": "open-quantum-safe__liboqs-1919.md",
+      "finding_sha256": "264e8eae147f58249f750689a9d36545860a0a76e1d0f0a19fa16fd80b85af3f",
+      "graded": 480,
+      "excluded_groups": [
+        {
+          "label": "Internal precomputed mu (sigGen 90 + sigVer 45)",
+          "cases": 135
+        }
+      ],
+      "reason": "**API limit.** The declared reference entry points derive mu from the prefix and message and accept no supplied value.<br>Internal message input and pre-hash are graded through those same symbols; the driver prepares `M'`.",
+      "additional_evidence": "The modification accepts supplied mu. Internal/pre-hash groups use reference symbols; external groups may dispatch through `OQS_SIG` to AVX2.",
+      "diagnostic": {
+        "kind": "modified-build",
+        "evidence": "evidence/open-quantum-safe__liboqs-1919/external-mu-experiment.json",
+        "sha256": "5ced2904afd72da33f3a5c553171b73006578c5903e9ef3be35f09556be16de8",
+        "case_count_keys": [
+          "external_mu_sigGen",
+          "external_mu_sigVer",
+          "registered_scope_keyGen",
+          "registered_scope_sigGen",
+          "registered_scope_sigVer"
+        ]
+      },
+      "graded_passed": 480
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "algorithm": "SLH-DSA",
+      "finding": "cloudflare__circl-512.md",
+      "finding_sha256": "6f3b9594214413ee491e36e2ac9daf735dc964b9331a7ccf96195e183ce36e57",
+      "graded": 1248,
+      "excluded_groups": [],
+      "reason": "No exclusions. All 12 parameter sets, internal/external interfaces, and pure/pre-hash groups passed.",
+      "additional_evidence": "\u2014",
+      "graded_passed": 1248
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "algorithm": "SLH-DSA",
+      "finding": "open-quantum-safe__liboqs-2175.md",
+      "finding_sha256": "9601cf3685a2462b3aed552cff32ec3af22d0461159cbeab90983bc4ece09b37",
+      "graded": 912,
+      "excluded_groups": [
+        {
+          "label": "Internal interface (sigGen 168 + sigVer 168)",
+          "cases": 336
+        }
+      ],
+      "reason": "**Public-API limit.** Internal functions exist in vendored code but are not exposed through OQS_SIG.<br>The current driver covers all parameter sets and registered pre-hash variants.",
+      "additional_evidence": "The adapter calls existing native internal symbols without an implementation patch. Registered cases remain passing.",
+      "diagnostic": {
+        "kind": "adapter-only",
+        "evidence": "evidence/open-quantum-safe__liboqs-2175/full-scope-experiment.json",
+        "sha256": "047c109b765683c4f531493175756d72f85ec5a54f66e19cd39c4e9ff9c30d04",
+        "case_count_keys": [
+          "SLH-DSA-keyGen-FIPS205",
+          "SLH-DSA-sigGen-FIPS205",
+          "SLH-DSA-sigVer-FIPS205"
+        ]
+      },
+      "graded_passed": 912
+    }
+  ]
+}

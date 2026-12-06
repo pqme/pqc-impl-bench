@@ -1,0 +1,35 @@
+# Recipe for openjdk/jdk. Rationale and per-instance notes: jdk.md
+base_image = "eclipse-temurin:23-jdk-noble"
+system_packages = [
+  "git",
+  "ca-certificates",
+  "file",
+  "autoconf",
+  "build-essential",
+  "zip",
+  "unzip",
+  "libasound2-dev",
+  "libcups2-dev",
+  "libfontconfig1-dev",
+  "libx11-dev",
+  "libxext-dev",
+  "libxrender-dev",
+  "libxrandr-dev",
+  "libxtst-dev",
+  "libxt-dev",
+  "libffi-dev",
+  "jtreg7",
+]
+repo_url = "https://github.com/openjdk/jdk.git"
+build_commands = [
+  "bash configure --with-boot-jdk=/opt/java/openjdk --with-jtreg=/usr/share/jtreg --with-debug-level=release --with-native-debug-symbols=none --disable-warnings-as-errors --enable-jtreg-failure-handler=no",
+  "make images",
+  "make test-image",
+]
+test_command = "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-DSA'"
+full_test_command = "make test TEST='test/jdk/sun/security/provider' JTREG='JOBS=4'"
+parser = "jtreg"
+language = "generic"
+
+[instances.openjdk__jdk-21478]
+test_command = "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-KEM'"

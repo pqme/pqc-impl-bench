@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "instances": {
+    "RustCrypto__signatures-877": {
+      "repo": "RustCrypto/signatures",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "fills the ML-DSA crate with pure-Rust FIPS 204 keygen/sign/verify and NIST ACVP vectors"
+      },
+      "benchmark": true,
+      "recipe": "recipes/RustCrypto/signatures.toml",
+      "issue": "issues/RustCrypto__signatures-877.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/RustCrypto/signatures.toml"
+    },
+    "Xor-el__CryptoLib4Pascal-115": {
+      "repo": "Xor-el/CryptoLib4Pascal",
+      "family_override": "ML-KEM|ML-DSA|SLH-DSA/SPHINCS+",
+      "notes": {
+        "family_override": "One PR adds all three final standards, so the title keyword match is ambiguous rather than absent; the benchmark command scores the ML-DSA suite, but the instance genuinely implements all three.",
+        "pqc_relation": "adds ML-KEM/ML-DSA/SLH-DSA to a Pascal/Delphi crypto library in one PR, with the NIST KAT and ACVP vector data; the benchmark command scores the 27 ML-DSA FPCUnit cases, which are fix-enabled (R2_NOT_RUN_TO_R3_PASS) because the test units cannot compile against a base library with no ML-DSA signer"
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "benchmark": true,
+      "recipe": "recipes/Xor-el/CryptoLib4Pascal.toml",
+      "issue": "issues/Xor-el__CryptoLib4Pascal-115.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/Xor-el/CryptoLib4Pascal.toml"
+    },
+    "cloudflare__circl-470": {
+      "repo": "cloudflare/circl",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds final FIPS 203 ML-KEM-512/768/1024 in pure Go; NIST ACVP keyGen and encapDecap tests"
+      },
+      "benchmark": true,
+      "recipe": "recipes/cloudflare/circl.toml",
+      "issue": "issues/cloudflare__circl-470.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/cloudflare/circl.toml"
+    },
+    "cloudflare__circl-480": {
+      "repo": "cloudflare/circl",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds pure-Go FIPS 204 ML-DSA-44/65/87 with reference and ACVP vectors"
+      },
+      "benchmark": true,
+      "recipe": "recipes/cloudflare/circl.toml",
+      "issue": "issues/cloudflare__circl-480.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/cloudflare/circl.toml"
+    },
+    "cloudflare__circl-512": {
+      "repo": "cloudflare/circl",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds pure-Go FIPS 205 SLH-DSA (12 parameter sets) with ACVP vectors"
+      },
+      "benchmark": true,
+      "recipe": "recipes/cloudflare/circl.toml",
+      "issue": "issues/cloudflare__circl-512.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/cloudflare/circl.toml"
+    },
+    "open-quantum-safe__liboqs-1919": {
+      "repo": "open-quantum-safe/liboqs",
+      "nist_revision": "final-fips",
+      "notes": {
+        "nist_revision": "Same, for the approved FIPS 204 ML-DSA.",
+        "pqc_relation": "signature-side counterpart of #1899: replaces the -ipd ML-DSA with the approved FIPS 204 implementation; the test patch needs the re-vendored *_internal symbols so vectors_sig cannot link at R2 -> the 12 ML-DSA ACVP cases are fix-enabled (R2_NOT_RUN_TO_R3_PASS)"
+      },
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "benchmark": true,
+      "recipe": "recipes/open-quantum-safe/liboqs.toml",
+      "issue": "issues/open-quantum-safe__liboqs-1919.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/open-quantum-safe/liboqs.toml"
+    },
+    "open-quantum-safe__liboqs-2175": {
+      "repo": "open-quantum-safe/liboqs",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "integrates the FIPS 205 SLH-DSA family from the PQ Code Package as a new src/sig/slh_dsa tree (156 registrations) beside the existing SPHINCS+; the twelve pure parameter sets' functional tests each flip FAIL->PASS"
+      },
+      "benchmark": true,
+      "recipe": "recipes/open-quantum-safe/liboqs.toml",
+      "issue": "issues/open-quantum-safe__liboqs-2175.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/open-quantum-safe/liboqs.toml"
+    },
+    "openjdk__jdk-21478": {
+      "repo": "openjdk/jdk",
+      "family_override": "ML-KEM",
+      "notes": {
+        "family_override": "JEP 496 spells out \"Module-Lattice-Based Key Encapsulation Mechanism\".",
+        "pqc_relation": "adds native Java FIPS 203 ML-KEM-512/768/1024 to SunJCE with ACVP vectors"
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "benchmark": true,
+      "recipe": "recipes/openjdk/jdk.toml",
+      "issue": "issues/openjdk__jdk-21478.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/openjdk/jdk.toml"
+    },
+    "openjdk__jdk-21364": {
+      "repo": "openjdk/jdk",
+      "family_override": "ML-DSA",
+      "notes": {
+        "family_override": "JEP 497 spells out \"Module-Lattice-Based Digital Signature Algorithm\".",
+        "pqc_relation": "adds native Java FIPS 204 ML-DSA-44/65/87 to the Sun security provider with ACVP vectors"
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "benchmark": true,
+      "recipe": "recipes/openjdk/jdk.toml",
+      "issue": "issues/openjdk__jdk-21364.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/openjdk/jdk.toml"
+    },
+    "openssl__openssl-26715-a": {
+      "repo": "openssl/openssl",
+      "notes": {
+        "pqc_relation": "native FIPS 204 ML-DSA core, provider/EVP plumbing, and dedicated vectors (C)",
+        "language_override": "Native C implementation of FIPS 204 ML-DSA.",
+        "split": "OpenSSL PR #26715 split by algorithm on 2026-11-17 (-a ML-DSA, -b ML-KEM); replaces the combined openssl__openssl-26715."
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "language_override": "C",
+      "benchmark": true,
+      "recipe": "recipes/openssl/openssl.toml",
+      "issue": "issues/openssl__openssl-26715-a.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/openssl/openssl.toml"
+    },
+    "openssl__openssl-26715-b": {
+      "repo": "openssl/openssl",
+      "notes": {
+        "pqc_relation": "native FIPS 203 ML-KEM core, provider/EVP plumbing, and dedicated vectors (C); ML-DSA is already present at its base",
+        "language_override": "Native C implementation of FIPS 203 ML-KEM.",
+        "split": "OpenSSL PR #26715 split by algorithm on 2026-11-17 (-a ML-DSA, -b ML-KEM); replaces the combined openssl__openssl-26715."
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "language_override": "C",
+      "benchmark": true,
+      "recipe": "recipes/openssl/openssl.toml",
+      "issue": "issues/openssl__openssl-26715-b.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/openssl/openssl.toml"
+    },
+    "orion-rs__orion-431": {
+      "repo": "orion-rs/orion",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds pure-Rust final FIPS 203 ML-KEM-512/768/1024 with NIST ACVP vectors",
+        "language_override": "Orion #431 adds and tests its ML-KEM implementation entirely in Rust."
+      },
+      "language_override": "Rust",
+      "benchmark": true,
+      "recipe": "recipes/orion-rs/orion.toml",
+      "issue": "issues/orion-rs__orion-431.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/orion-rs/orion.toml"
+    },
+    "orion-rs__orion-654": {
+      "repo": "orion-rs/orion",
+      "family_override": "ML-DSA",
+      "notes": {
+        "family_override": "The repo holds both families; this PR is the ML-DSA one (its sibling #431 is ML-KEM).",
+        "pqc_relation": "signature-side sibling of #431: adds pure-Rust final FIPS 204 ML-DSA-44/65/87, including the pre-hash and external-mu interfaces; the three NIST ACVP tests are fix-enabled (R2_NOT_RUN_TO_R3_PASS) because the integration target cannot compile without hazardous::dsa"
+      },
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "benchmark": true,
+      "recipe": "recipes/orion-rs/orion.toml",
+      "issue": "issues/orion-rs__orion-654.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/orion-rs/orion.toml"
+    },
+    "randombit__botan-3893": {
+      "repo": "randombit/botan",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds finalized FIPS 203 ML-KEM-512/768/1024 as separate C++ modules; ordinary KAT + 825 ACVP keygen/encap checks run at R3"
+      },
+      "language_override": "C++",
+      "benchmark": true,
+      "recipe": "recipes/randombit/botan.toml",
+      "issue": "issues/randombit__botan-3893.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/randombit/botan.toml"
+    },
+    "vlang__v-26711": {
+      "repo": "vlang/v",
+      "nist_revision": "final-fips",
+      "test_scope": "focused",
+      "pqc_relation": "implements",
+      "notes": {
+        "pqc_relation": "adds pure-V finalized FIPS 204 ML-DSA-44/65/87: NTT, sampling, encoding, keygen/sign/verify, pre-hash, and vectors",
+        "language_override": "GitHub/file-extension inference treats .v as Verilog; this repository is V."
+      },
+      "language_override": "V",
+      "broad_scope_note": "Broad coverage runs the complete vlib/crypto and vlib/x/crypto trees. The repository-wide V compiler/library suite is unrelated to ML-DSA.",
+      "benchmark": true,
+      "recipe": "recipes/vlang/v.toml",
+      "issue": "issues/vlang__v-26711.md",
+      "findings": "acvp/findings/coverage.json",
+      "driver": "acvp/drivers/vlang/v.toml"
+    }
+  }
+}

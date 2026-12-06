@@ -1,0 +1,47 @@
+# Recipe for open-quantum-safe/liboqs. Rationale and per-instance notes: liboqs.md
+base_image = "ubuntu:22.04"
+system_packages = ["git", "cmake", "ninja-build", "build-essential", "libssl-dev", "ca-certificates", "python3", "python3-pytest"]
+build_commands = [
+  "cmake -GNinja -B build || true",
+  "cmake --build build || true",
+]
+test_command = '''cmake -GNinja -B build >/dev/null 2>&1 && cmake --build build >/dev/null 2>&1 && for m in $(./build/tests/test_kem 2>&1 | grep -o 'algname:.*' | sed 's/algname://' | tr ',' '\n' | sed 's/ //g'); do if ./build/tests/test_kem "$m" >/dev/null 2>&1; then echo "PASSED test_kem::$m"; else echo "FAILED test_kem::$m"; fi; done; for m in $(./build/tests/test_sig 2>&1 | grep -o 'algname:.*' | sed 's/algname://' | tr ',' '\n' | sed 's/ //g'); do if ./build/tests/test_sig "$m" >/dev/null 2>&1; then echo "PASSED test_sig::$m"; else echo "FAILED test_sig::$m"; fi; done'''
+parser = "pytest"
+
+[instances.open-quantum-safe__liboqs-1919]
+build_commands = [
+  "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release || true",
+  "ninja -C build vectors_kem vectors_sig || true",
+]
+test_command = '''cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' \
+  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]''''
+full_test_command = "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_kem vectors_sig kat_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q -k 'ML-DSA' tests/test_acvp_vectors.py tests/test_kat.py"
+parser = "pytest"
+
+[instances.open-quantum-safe__liboqs-2175]
+build_commands = [
+  "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa_pure_sha2_128s;SIG_slh_dsa_pure_sha2_128f;SIG_slh_dsa_pure_sha2_192s;SIG_slh_dsa_pure_sha2_192f;SIG_slh_dsa_pure_sha2_256s;SIG_slh_dsa_pure_sha2_256f;SIG_slh_dsa_pure_shake_128s;SIG_slh_dsa_pure_shake_128f;SIG_slh_dsa_pure_shake_192s;SIG_slh_dsa_pure_shake_192f;SIG_slh_dsa_pure_shake_256s;SIG_slh_dsa_pure_shake_256f' || true",
+  "ninja -C build test_sig || true",
+]
+test_command = '''cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa_pure_sha2_128s;SIG_slh_dsa_pure_sha2_128f;SIG_slh_dsa_pure_sha2_192s;SIG_slh_dsa_pure_sha2_192f;SIG_slh_dsa_pure_sha2_256s;SIG_slh_dsa_pure_sha2_256f;SIG_slh_dsa_pure_shake_128s;SIG_slh_dsa_pure_shake_128f;SIG_slh_dsa_pure_shake_192s;SIG_slh_dsa_pure_shake_192f;SIG_slh_dsa_pure_shake_256s;SIG_slh_dsa_pure_shake_256f' >/dev/null 2>&1 &&
+ninja -C build test_sig >/dev/null 2>&1 &&
+for m in SLH_DSA_PURE_SHA2_128S SLH_DSA_PURE_SHA2_128F SLH_DSA_PURE_SHA2_192S SLH_DSA_PURE_SHA2_192F SLH_DSA_PURE_SHA2_256S SLH_DSA_PURE_SHA2_256F SLH_DSA_PURE_SHAKE_128S SLH_DSA_PURE_SHAKE_128F SLH_DSA_PURE_SHAKE_192S SLH_DSA_PURE_SHAKE_192F SLH_DSA_PURE_SHAKE_256S SLH_DSA_PURE_SHAKE_256F; do
+  if ./build/tests/test_sig "$m" >/dev/null 2>&1; then echo "PASSED test_sig::$m"; else echo "FAILED test_sig::$m"; fi
+done'''
+full_test_command = '''cmake -GNinja -B build-full -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa' >/dev/null 2>&1 &&
+ninja -C build-full test_sig >/dev/null 2>&1 &&
+for m in $(./build-full/tests/test_sig 2>&1 | grep -o 'algname:.*' | sed 's/algname://' | tr ',' '\n' | sed 's/ //g' | grep '^SLH_DSA_'); do
+  if ./build-full/tests/test_sig "$m" >/dev/null 2>&1; then echo "PASSED test_sig::$m"; else echo "FAILED test_sig::$m"; fi
+done'''
+parser = "pytest"

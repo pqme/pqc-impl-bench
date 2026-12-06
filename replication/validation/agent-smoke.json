@@ -1,0 +1,66 @@
+{
+  "exit_status": "finished",
+  "iterations": 3,
+  "patch_has_marker": true,
+  "patch_files": 1,
+  "patch_paths": [
+    "a/PQCBENCH_OFFLINE_CHECK.txt"
+  ],
+  "tool_calls": [
+    "terminal",
+    "spec_search",
+    "finish"
+  ],
+  "spec_request": {
+    "query": "SLH-DSA WOTS+ chain function",
+    "k": 2,
+    "docs": [
+      "FIPS-203-ML-KEM-final"
+    ],
+    "image": true
+  },
+  "spec_logged": 1,
+  "images_sent_to_model": 0,
+  "image_url_chars": [],
+  "captions": [
+    "[1/1] FIPS-203-ML-KEM-final page 28\n\nAlgorithm 5 chain"
+  ],
+  "gateway_usd": 0.03,
+  "prompt_tokens": 3000,
+  "system_prompt_sent": true,
+  "model_forced": "openai/gpt-6.1-sol",
+  "timings": {
+    "agent_image_build": {
+      "started_at": "2026-11-20T21:10:21.517717+00:00",
+      "seconds": 36.792,
+      "ok": true
+    },
+    "network_start": {
+      "started_at": "2026-11-20T21:11:07.018944+00:00",
+      "seconds": 4.664,
+      "ok": true
+    },
+    "agent_start": {
+      "started_at": "2026-11-20T21:11:11.683249+00:00",
+      "seconds": 10.869,
+      "ok": true
+    },
+    "snapshot": {
+      "started_at": "2026-11-20T21:11:22.552776+00:00",
+      "seconds": 3.583,
+      "ok": true
+    },
+    "agent_run": {
+      "started_at": "2026-11-20T21:11:26.624138+00:00",
+      "seconds": 1.739,
+      "ok": true
+    },
+    "patch_extract": {
+      "started_at": "2026-11-20T21:11:28.363205+00:00",
+      "seconds": 0.236,
+      "ok": true
+    }
+  },
+  "llm_log_bytes": 113065,
+  "left_behind": []
+}

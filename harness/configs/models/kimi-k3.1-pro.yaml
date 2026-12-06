@@ -1,0 +1,17 @@
+# moonshotai/kimi-k3.1-pro (OpenRouter). First-party Moonshot AI endpoint ($2/$10). The cheapest listing ($0.3287/$8.115, Relace) is a third-party fp4 quantization; to use it instead set provider.only to [relace/fp4] and pricing to 0.3287/8.115/0.20, and record the change, since quantized serving can change results.
+# Prices checked on OpenRouter's endpoints API on 2026-11-06; USD per million tokens.
+name: kimi-k3.1-pro
+litellm_model: openrouter/moonshotai/kimi-k3.1-pro
+provider:
+  only: [moonshotai/mxfp4]
+  allow_fallbacks: false
+  require_parameters: true
+pricing:
+  input_per_mtok: 2.0
+  output_per_mtok: 10.0
+  cache_read_per_mtok: 0.2
+input_modalities: [text, image]
+context_tokens: 1048576
+released: 2026-10-23
+temperature: null   # provider default; recorded in run.json
+reasoning_effort: medium

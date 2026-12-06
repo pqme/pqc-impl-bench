@@ -1,0 +1,9 @@
+topic,description
+Whole PR / commit,"Original GitHub API totals with --github-stats, or a saved API snapshot with --github-stats-file; otherwise manifest metadata or blank. Commit-based instances use the commit API."
+Gold patch,"git apply --numstat on the exact manifest patch field. Includes all content retained there, including documentation/configuration."
+Test patch,"git apply --numstat on the exact manifest test_patch field, including fixtures and test support."
+Binary files,Included in changed_files; no textual additions/deletions assigned locally. GitHub may classify a file differently.
+Shared files,"A file modified in both gold and test patches counts in both columns, but only once in the original whole change."
+Comparability,Whole-change totals are sourced independently; curated patches need not sum to GitHub totals. No missing data is replaced with zero.
+Scope,"Separate ACVP, diagnostic, and individual-case reporting patches are excluded. Algorithms describe implementation scope, not necessarily selected test coverage."
+Provenance,Patch SHA-256 values hash the exact UTF-8 manifest strings. API retrieval timestamps are UTC. The manifest is not modified.

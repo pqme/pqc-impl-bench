@@ -1,0 +1,31 @@
+{
+	"tasks": {
+		"search": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/search_prs.ts",
+		"linked-issues": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/filter_linked_issues.ts",
+		"fetch-issues": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/fetch_issues.ts",
+		"classify-pqc-issues": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/classify_pqc_issues.ts",
+		"enrich": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/enrich_patches.ts",
+		"filter-test-prs": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/filter_test_prs.ts",
+		"analytics": "cd .. && deno run --config scraper/deno.json -A scraper/analysis/analyze.ts",
+		"pipeline": "cd .. && deno run --config scraper/deno.json -A scraper/pipeline/pipeline.ts",
+		"check": "cd .. && deno check --config scraper/deno.json scraper/pipeline/search_prs.ts scraper/pipeline/filter_linked_issues.ts scraper/pipeline/fetch_issues.ts scraper/pipeline/classify_pqc_issues.ts scraper/pipeline/enrich_patches.ts scraper/pipeline/filter_test_prs.ts scraper/patches/synthesize_patches_from_raw.ts scraper/patches/recover_missing_patches_from_pr_diff.ts scraper/analysis/analyze.ts scraper/pipeline/pipeline.ts scraper/lib/checkpoint.ts scraper/lib/github.ts scraper/lib/build_query.ts scraper/lib/classify_files.ts scraper/lib/detect_tests.ts scraper/lib/evaluate_issue.ts scraper/keywords.ts",
+		"test": "cd .. && deno test --config scraper/deno.json -A scraper/lib/",
+		"fmt": "cd .. && deno fmt --config scraper/deno.json scraper/",
+		"lint": "cd .. && deno lint --config scraper/deno.json scraper/",
+		"synthesize-patches": "cd .. && deno run --config scraper/deno.json -A scraper/patches/synthesize_patches_from_raw.ts",
+		"recover-missing-patches": "cd .. && deno run --config scraper/deno.json -A scraper/patches/recover_missing_patches_from_pr_diff.ts"
+	},
+	"imports": {
+		"@std/path": "jsr:@std/path@^1.0.0",
+		"@std/dotenv": "jsr:@std/dotenv@^0.225.0",
+		"octokit": "https://esm.sh/octokit@4.1.4"
+	},
+	"fmt": {
+		"useTabs": true,
+		"lineWidth": 100,
+		"indentWidth": 2,
+		"semiColons": true,
+		"singleQuote": false
+	},
+	"lock": false
+}

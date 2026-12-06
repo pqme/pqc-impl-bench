@@ -1,0 +1,124 @@
+{
+  "builds": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "image_id": "sha256:883b01f494c3383e8b50bf728659400941ff4c7f2afe2a700ffe5ffb041ab5b1",
+      "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+      "dockerfile_sha256": "07a78f654fe26deb8639df32ff032a582643136d6b05ec8cdf9f62d43728807a",
+      "source_reference_sha256": "2b3c1ea5e9692c9344a7a6b03e1b6adb181b44f3f430632a19920889731ba9cb",
+      "calibrated": true
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "image_id": "sha256:03261dd50d356fc7cf340f19cc5f96dbecde97d1dfb572e29b818508d0fb2038",
+      "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+      "dockerfile_sha256": "1bd6a81a662685d3e20e1881d659ea3395bef296a12761071ac1264b03288eac",
+      "source_reference_sha256": "f696edefb76fb1e7cdaca7032a50f37c3a93b4f01f6aea0f1ecd2b6903b5bb1e",
+      "calibrated": true
+    },
+    {
+      "instance_id": "cloudflare__circl-470",
+      "image_id": "sha256:e6af5502cd6d863c2047d77f32be6b86bf107572ffc37d773bfc03ce0da7d581",
+      "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+      "dockerfile_sha256": "019a889b1ade5e93f903750266ced6957d75014831e5851e2b8c4b30e7204e5e",
+      "source_reference_sha256": "81b2792dd27c63030c1dc7404bd18b2d170282842fd056d03997809b8ea43ff6",
+      "calibrated": true
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "image_id": "sha256:0a27138b9915224cc64e0fe8e70152d846431383a5147a66f874d3c7a0965e44",
+      "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+      "dockerfile_sha256": "d201a5636e2316eead05f52d3e05e3b4b99c90c31121de675cc7b4179e4a10db",
+      "source_reference_sha256": "87229cb4ed3993559a3b84002f492c2f3fde8423ebd8eecbfaf3f541a9d8de26",
+      "calibrated": true
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "image_id": "sha256:e40e642662daebe1c0f5c5f829b4ab7f2c9f9bbc8f0b9080bf846b6b18b7fba8",
+      "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+      "dockerfile_sha256": "15c24565506f5b7e8cc65e0e273049c3b809212e3b93fb1d1bcd443649c879a0",
+      "source_reference_sha256": "f1443a0ac98e17b73c9229a20e258b7d84d1412aca9c3b9eb14f52b8048b72ba",
+      "calibrated": true
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "image_id": "sha256:6c47499501aa437100ac64d87badb8bf2d756d43bccda30c18040326d74d7eb4",
+      "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+      "dockerfile_sha256": "61de8bfbef8d64837aaef36984cce247945ab954e49aa492dc099aa74b453305",
+      "source_reference_sha256": "3352ad6e2201ba82ebf362e951f767d162f5acf52d4a1ad5682bb8e42a04da9d",
+      "calibrated": true
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "image_id": "sha256:22c5623bd92b194a028b554decce139337288222bf0cb22f642cb33c08174087",
+      "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+      "dockerfile_sha256": "1dae90ed8f95a70aa93a9afc926403aff833e898a76cc1f9af499b6709ee292c",
+      "source_reference_sha256": "6c5e4768949df95f6d7b3ccfc679cd12040345d179dc6f7e3a75c797414945c4",
+      "calibrated": true
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "image_id": "sha256:5c386c7a4db22fa30e226830d3ca1eb7bb2ba7e5e4aff561f1e838623cd3f3ac",
+      "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+      "dockerfile_sha256": "8a44d14f2da8cfab3e5bb6257c8a70b970074a5881f003cac5e9330f7913e70b",
+      "source_reference_sha256": "78200121926a29837b6dbec5292ef24693cca24094adfb05bb0cac2897b8cf1e",
+      "calibrated": true
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "image_id": "sha256:523a3307e77659ed33421cb7c72cdd5785157a7dc1b6b30b3d4b1489273f52ce",
+      "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+      "dockerfile_sha256": "086a6e15612d938ada631d3c5276f75b70a60389ff1c6a465d283b7641a65e04",
+      "source_reference_sha256": "efd75cbedfa14f60c1e03064d6f461450c82ed9a63a75ce8b1abf166c7056f16",
+      "calibrated": true
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "image_id": "sha256:36535e4826515e9892e1f871b0d788e981cb40d29e41d2fce7fb45d4072d4d73",
+      "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+      "dockerfile_sha256": "377e7f503ef593932b30efabf8487c9455a360dc6097bc67b64874e9838d5e44",
+      "source_reference_sha256": "fd316a39783bd5123c593adc2ca3c5ca3bce30c0302780b8b00d6221e960fbec",
+      "calibrated": true
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "image_id": "sha256:2f93e09bfcc0158a9faba4fb1012800c20cc7914b4146ec0fd85fcf637597ed8",
+      "base_commit": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+      "dockerfile_sha256": "69dcba94c94186912a129f5b2e4ed603cda965ed205bc21e8e5d5c149becd233",
+      "source_reference_sha256": "ce203f7dd5745886af13aca141091814d5ef9aaeba45b09fb9e3358af8650359",
+      "calibrated": true
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "image_id": "sha256:2735c72773664af4bdbda3decb3363fdecff9f5de7c83dde02a23cc9fe26f506",
+      "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+      "dockerfile_sha256": "b67428436a5c09cfc3eb4e8887fa6d18c0d7752a2f1e281aa0026037e5c34b75",
+      "source_reference_sha256": "aea4759e3d3328d5d892a97553a11aa9fb12245210740f0f68d4b7d806942059",
+      "calibrated": true
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "image_id": "sha256:4d40525e3c7cc154f9b0b544357218c0052e54e2314c53a129ee05c786f4612d",
+      "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+      "dockerfile_sha256": "4147f8fcec465975e9904149cbcaa17592164528668a23c43e56e9f381e7ceef",
+      "source_reference_sha256": "d093a0a06bcdee61ff7f543e2dd636a32fba303fb32e55d5f6ba89597dcf089f",
+      "calibrated": true
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "image_id": "sha256:65943202ea8a60bfedab07f748461caa12e23a857e0cbffabe0d00f2164e2912",
+      "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+      "dockerfile_sha256": "aeaa00691344bf89b81ba00d8b1e27ff7e5c30fd0eaceaf9e9af5e0b5312243e",
+      "source_reference_sha256": "972178d2c2424fb69eed60fce74998ca55d6ae4a88c35bfa1573a68f32abc4e7",
+      "calibrated": true
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "image_id": "sha256:044499b0f31e0901b44587a86983c8799c74c5d5c184a4edbae6f7910ea724ec",
+      "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+      "dockerfile_sha256": "5a03b107949caff27e7d7fac86b6417b9983e7757e716350d70028726bacc98f",
+      "source_reference_sha256": "423bf01e4a229db0844fd9a56258413bbad1bb23818d4197cad7cfdf20bd4113",
+      "calibrated": true
+    }
+  ]
+}

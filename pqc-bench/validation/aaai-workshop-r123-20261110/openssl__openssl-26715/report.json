@@ -1,0 +1,43 @@
+{
+  "instance_id": "openssl__openssl-26715",
+  "repo": "openssl/openssl",
+  "number": 26715,
+  "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+  "r1_count": 0,
+  "r2_count": 0,
+  "r3_count": 3,
+  "counts": {
+    "FAIL_TO_PASS": 0,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 3,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [
+      "03-test_evp_extra_ml_kem.t",
+      "03-test_internal_ml_kem.t",
+      "30-test_ml_dsa.t"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "03-test_evp_extra_ml_kem.t",
+    "03-test_internal_ml_kem.t",
+    "30-test_ml_dsa.t"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

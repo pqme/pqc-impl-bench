@@ -1,0 +1,14 @@
+FROM {base_image}
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends {system_packages} \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN git clone {repo_url} /repo
+WORKDIR /repo
+RUN git checkout {base_commit}
+
+{build_steps}
+
+COPY test.patch /tmp/test.patch
+COPY fix.patch /tmp/fix.patch

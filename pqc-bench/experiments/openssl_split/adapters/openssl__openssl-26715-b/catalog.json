@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "openssl__openssl-26715-b",
+  "base_commit": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+  "test_patch_sha256": "65e549aa471f313eb61b3b3e3443b22c88847a39d84abc39087563ec5cce94db",
+  "adapter_revision": "workshop-pr-cases-fixed-inputs-v1",
+  "adapter": "events",
+  "adapter_patch_sha256": "b85afd34f59f1b272c5c50d5485f3324f18168e84bd79d7637d7e86ee417a470",
+  "source_files": {
+    "test/ml_kem_internal_test.c": "bbcc20a58ed44a9a8eeb33e2c03fe4f8fcc11f6fb22c2d924b2107c3055e36f4",
+    "test/ml_kem_evp_extra_test.c": "c72203e529a1528d53ff61798258b37455f69167e07e720ed510368ab9ba71dc"
+  },
+  "selection_command": "test -f test/recipes/03-test_internal_ml_kem.t && ./Configure no-shared no-docs && make errors && make -j4 && HARNESS_JOBS=4 make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem'",
+  "cases": [
+    {
+      "id": "openssl__openssl-26715-b::sanity_test/Parameter_0",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ba4b749d271804b9dd705838bb333fafa455e1b9ec863cbe1dfc8118027a71cc",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715-b::sanity_test/Parameter_1",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "986b9fa1dc75f0d255cb5f93c44085ac90ed63dfc783ddbcc4e21e798fa67e98",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715-b::sanity_test/Parameter_2",
+      "parent_id": "test_internal_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "a1ac1c713b38414a0da5038fd2cd5f7178489e36b3d85456c54e726c4b04a7b8",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715-b::test_ml_kem",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "fixed_seed",
+      "input_fingerprint": "7ca05dc1b0ce21473bb342aaf59a1f279c2bb1c731e4f5cb3a541f24674d74b7",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "test": "test_ml_kem"
+      },
+      "seed": "pqc-bench/workshop/pr-randomness/v1"
+    },
+    {
+      "id": "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_0",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f2c3fba23f879a4d00ef6ae8ef313455903a520431edaab2dbcd5223841b3d15",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-512"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_1",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "758084c428b595610e47f5e87b1109c0e84f0a1cf6950b785ed1e4450558151c",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-768"
+      }
+    },
+    {
+      "id": "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_2",
+      "parent_id": "test_evp_extra_ml_kem",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f3b4c5174bc0d30c9871d85fb0e289879655deac4180349928ae523331b4fe7d",
+      "algorithm": "ML-KEM",
+      "operation": "encapDecap",
+      "group": {
+        "parameterSet": "ML-KEM-1024"
+      }
+    }
+  ],
+  "random_inputs": {
+    "revision": "pr-fixed-inputs-v1",
+    "seed": "pqc-bench/workshop/pr-randomness/v1",
+    "generator": "SHAKE256(seed NUL instance_id NUL domain)",
+    "bytes_per_stream": 4096,
+    "streams": {
+      "test_ml_kem/encapsulate/private": "d2f6cac93fac91f1605534803f348b851a9cbd7b888c9dcf849649031d154471",
+      "test_ml_kem/encapsulate/public": "8583b1f6258d27f1bf08ba87f3d66b7752d78501c94335a40953b453e97eea69",
+      "test_ml_kem/keygen/private": "940581aab16201bbefeb9864eaf889121c949f6d21bc42b5a89c5f834fd3f91d",
+      "test_ml_kem/keygen/public": "26dde8ad9fc4692322fcdd616a9b4821f0d6d42d7b691c56933d15c4e8ae8bc5"
+    }
+  }
+}

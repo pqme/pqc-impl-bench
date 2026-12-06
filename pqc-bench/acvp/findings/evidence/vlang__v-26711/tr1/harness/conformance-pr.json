@@ -1,0 +1,1599 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "vlang__v-26711",
+  "status": "VALID",
+  "resolved": true,
+  "reference_sha256": "423bf01e4a229db0844fd9a56258413bbad1bb23818d4197cad7cfdf20bd4113",
+  "catalog_sha256": "a57726ffb67ab993617e9c7a7b39300af92b89836d18474bd213a126baacbdf3",
+  "result_sha256": "c389653a75e328b62dec3fa4b6720db87804e7e1968d4a855830be4daff6d0da",
+  "implementation": "candidate",
+  "implementation_patch_sha256": "c575a3f7b87b3a0a6aee323f635d9c51a8f586b28ba8c3bb90bd765fdd2d773c",
+  "state": "COMPLETE",
+  "diagnostics": [],
+  "targets": {
+    "FAIL_TO_PASS": {
+      "total": 64,
+      "PASSED": 64,
+      "FAILED": 0,
+      "SKIPPED": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0,
+      "pass_rate": 1.0
+    },
+    "PASS_TO_PASS": {
+      "total": 0,
+      "PASSED": 0,
+      "FAILED": 0,
+      "SKIPPED": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0,
+      "pass_rate": null
+    }
+  },
+  "counts": {
+    "total": 64,
+    "PASSED": 64,
+    "FAILED": 0,
+    "SKIPPED": 0,
+    "ERROR": 0,
+    "NOT_RUN": 0
+  },
+  "operations": [
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "counts": {
+        "total": 12,
+        "PASSED": 12,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "counts": {
+        "total": 21,
+        "PASSED": 21,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_private_key_roundtrip",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_public_key_roundtrip",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_bad_signature",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_context",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_message",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_field_add_sub",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_field_mul",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "counts": {
+        "total": 6,
+        "PASSED": 6,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_ntt_inverse_ntt_roundtrip",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_ntt_mul_is_polynomial_product",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "counts": {
+        "total": 6,
+        "PASSED": 6,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    }
+  ],
+  "groups": [
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_field_add_sub",
+      "operation": "test_field_add_sub",
+      "test": "test_field_add_sub",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_field_mul",
+      "operation": "test_field_mul",
+      "test": "test_field_mul",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_field_to_montgomery_roundtrip",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "test": "test_field_to_montgomery_roundtrip",
+      "counts": {
+        "total": 6,
+        "PASSED": 6,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "mode": "test_keygen_sign_verify",
+      "operation": "test_keygen_sign_verify",
+      "test": "test_keygen_sign_verify",
+      "counts": {
+        "total": 12,
+        "PASSED": 12,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_ntt_inverse_ntt_roundtrip",
+      "operation": "test_ntt_inverse_ntt_roundtrip",
+      "test": "test_ntt_inverse_ntt_roundtrip",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_ntt_mul_is_polynomial_product",
+      "operation": "test_ntt_mul_is_polynomial_product",
+      "test": "test_ntt_mul_is_polynomial_product",
+      "counts": {
+        "total": 1,
+        "PASSED": 1,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "arithmetic",
+      "mode": "test_power2_round",
+      "operation": "test_power2_round",
+      "test": "test_power2_round",
+      "counts": {
+        "total": 6,
+        "PASSED": 6,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_prehash_sign_verify",
+      "operation": "test_prehash_sign_verify",
+      "test": "test_prehash_sign_verify",
+      "counts": {
+        "total": 21,
+        "PASSED": 21,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_private_key_roundtrip",
+      "operation": "test_private_key_roundtrip",
+      "test": "test_private_key_roundtrip",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_public_key_roundtrip",
+      "operation": "test_public_key_roundtrip",
+      "test": "test_public_key_roundtrip",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_verify_rejects_bad_signature",
+      "operation": "test_verify_rejects_bad_signature",
+      "test": "test_verify_rejects_bad_signature",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_verify_rejects_wrong_context",
+      "operation": "test_verify_rejects_wrong_context",
+      "test": "test_verify_rejects_wrong_context",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    },
+    {
+      "fixture": null,
+      "algorithm": "ML-DSA",
+      "mode": "test_verify_rejects_wrong_message",
+      "operation": "test_verify_rejects_wrong_message",
+      "test": "test_verify_rejects_wrong_message",
+      "counts": {
+        "total": 3,
+        "PASSED": 3,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "vlang__v-26711::test_field_add_sub/scenario",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+      "input_fingerprint": "8df6579ecb42c280d428159718fdb20d4802ea9efe79e811217071e8bd7f84b7",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_add_sub",
+      "group": {
+        "test": "test_field_add_sub"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_mul/scenario",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+      "input_fingerprint": "b21378bb5b85bc736ed00d2d1e8b50e17b89952f615668fc5e1f79fb77828fd9",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_mul",
+      "group": {
+        "test": "test_field_mul"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_0",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "65e1282145f861ced443dfd0b1bb721b38c5a9a0b6e54b346d9dd8904a26a6c5",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "u32(0)"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_1",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "be993d9688d117d3b66e2a86614d63a07f6b06f05055f9b53068680f6120d3a4",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "1"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_2",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "91b9913526c58634a1b101e54cc4edeb73a7bf25b1dc9b8a3bada4b635457fbc",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "2"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_3",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "4605ac39f944040f9b6cef1989978c257836a6ec33ea1b7954075f93d7eaaa31",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "100"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_4",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "658b7903485788b62a8274ac32ba8970cdac8be6875d347b1cf8ef9c2d4a410f",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "1000"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_field_to_montgomery_roundtrip/ValueCase_5",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "input_fingerprint": "08b2b6a3291ebae9333278d14ccaa58f491bea8f6ffb63d519a51f85cf1f75d0",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_field_to_montgomery_roundtrip",
+      "group": {
+        "test": "test_field_to_montgomery_roundtrip"
+      },
+      "case_parameters": {
+        "value_expression": "q - 1"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_0",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "f197ec815009bb7625e4cccf74738ded6631a10dec0878ea5e86ee0e59c023e6",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_1",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "4dd5360996e3b8f8329457b9465b14f7c70a904423ed186ba5a60ff3e3cc35ee",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_10",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "6370b491e699c8e0eadfb0e413ab8e1ea2f5c269c02eea5e0ef026655e7fcf31",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_11",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "0fcf850befc5b15c5d76fad9ee9d26248bcca4b9bd4426f12536d0a9fc5fde34",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_2",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "2e3ed9715db1880267d204997aa9a36dcb443e472fba03edf1cb64eb9e0df980",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_3",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "17ef9017a6df1c604fa0f50830c0fd2631da7eaa3b22a64c8dffbf8ce7102b43",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_4",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "7e997d0f7c508891c45648f57cb60b5845f73c8bd23da7b750d64bb22a715748",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_5",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "20cb9005928f3006fa5512772657743098f90d56fea3f18dc19ec68a250477c1",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_6",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "c6286b9908efea0b61e6f98882cd45efb8fe19c3761be361f06ef3a34f03273c",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_7",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "c8abdd151b762e80179874645328e93176127459dedf74d4a53a22687cd9ddf1",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_8",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "5ce9c0f9e0b129d50b53ea3ded7469c12368bf5b090f1d487728d1cc0f5f98cb",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_keygen_sign_verify/Vector_9",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "input_fingerprint": "cf3e72ccce5a306eaac62fada7f3e0ae42eb143745a24fe48368df07ec1baf48",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "fixture": "vlib/x/crypto/mldsa/testdata/vectors.json",
+      "algorithm": "ML-DSA",
+      "operation": "test_keygen_sign_verify",
+      "group": {
+        "test": "test_keygen_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_ntt_inverse_ntt_roundtrip/scenario",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+      "input_fingerprint": "97d866bfc025e6a4fde6e8267570afb8675d28aab026554c528149ad67e4adcd",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_ntt_inverse_ntt_roundtrip",
+      "group": {
+        "test": "test_ntt_inverse_ntt_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_ntt_mul_is_polynomial_product/scenario",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+      "input_fingerprint": "6f91db70dacf103a06b61f54d6703d47297b198d93858554db260fdbf5375474",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_ntt_mul_is_polynomial_product",
+      "group": {
+        "test": "test_ntt_mul_is_polynomial_product"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_0",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "65e1282145f861ced443dfd0b1bb721b38c5a9a0b6e54b346d9dd8904a26a6c5",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "u32(0)"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_1",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "be993d9688d117d3b66e2a86614d63a07f6b06f05055f9b53068680f6120d3a4",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "1"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_2",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "4605ac39f944040f9b6cef1989978c257836a6ec33ea1b7954075f93d7eaaa31",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "100"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_3",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "658b7903485788b62a8274ac32ba8970cdac8be6875d347b1cf8ef9c2d4a410f",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "1000"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_4",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "ad6059d10a5382a97d4b4fad7ac700949c8a602a40cb23920a210d6dcb861958",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "q / 2"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_power2_round/ValueCase_5",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "input_fingerprint": "08b2b6a3291ebae9333278d14ccaa58f491bea8f6ffb63d519a51f85cf1f75d0",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "arithmetic",
+      "operation": "test_power2_round",
+      "group": {
+        "test": "test_power2_round"
+      },
+      "case_parameters": {
+        "value_expression": "q - 1"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/sha2_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "7a53beeea8dfdff6b5cce0245d3d3453db73b4d6671f6c35db462e0e2368ca6f",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/sha2_384",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "4b0c875aad4d6aaa9fc0517e9387406111d7b3ce6d6fc642b30ed6d26be30af7",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/sha2_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "2dbdf5ed7d47c3bf894f11ffccee891a3aed84104d4c13962c10e711c8887a55",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/sha3_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "2d36a86ad1b2c4599f68c44f3d508aec3fa59d0f740581d5e77211b8eda30957",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/sha3_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "23593eea724e46c719d903309559479eef3e776e519bc31de05af610a38409fe",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/shake_128",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "2f9b94941d03cbfce22f95cfe52391cd51061d8dbc607ce3aae37f141f83708f",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_44/shake_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "28f4a998ff3b8a5580c6843f22b46257018f22445045e63d5a6b1381a2089359",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/sha2_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "5a5c6eac298bf26feb43a68f087a375c6aa6bdb963d131920287a88edbaf77dc",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/sha2_384",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "6afaa76fff0d69028d68d7e36eb49f1be6afcde3b3188edfe1a82c58c818f6f7",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/sha2_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "3e55189806b4e9503ec4d070bbef481553df22d2cc11baf36e617579b09b0d37",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/sha3_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "1ec4fced52eb430dd48998aee65c38cd95bd5ae04e1d280e15e61bbda54b179a",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/sha3_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "263c1b9f8ae895f3c87b077c45a7de8eee5c229b258db3062d24e4179512b2ee",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/shake_128",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "2eca262c667612b29ec61ba62361d8c474ca9e1c36249e9bd32d853bc1505568",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_65/shake_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "ac1aa30d850802f038b0aa4122d331b24b00b176f5ce347b08e5a9a2ab1132fa",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/sha2_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "a1caf1af135cb56f1ab8b43ca82417bf043872a201643c540b9e42cd9b9ba46d",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/sha2_384",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "8ab1b93d3503724d4baf9914714f1c024f2a769874078797d2826c53ddedd8b7",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/sha2_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "da8453ff7c9282c15006936a2f0af5943a0f5fa3b4dfbbc39e06fc5006b38bbf",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/sha3_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "6caa7bda79de0849a98887c5a73acb41612eb7f526f695ed41897da8ac7d5faf",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/sha3_512",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "e9e94cc83a996dc7f0580e77858ba161137cc9937a1c92df2df66323b8c59247",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/shake_128",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "ba9b65f0b13296c8138746b851ccad8a779c3701ba4419b92c41a66f62f2723a",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_prehash_sign_verify/ml_dsa_87/shake_256",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "input_fingerprint": "c80e993a4b7f01d077702c84f12840da7a22e70f875099e1674e77ff27641315",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_prehash_sign_verify",
+      "group": {
+        "test": "test_prehash_sign_verify"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_private_key_roundtrip/ml_dsa_44",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "input_fingerprint": "48c6e8c6263187db4811cd287719feb11031ed487edc0aab6332035627968892",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_private_key_roundtrip",
+      "group": {
+        "test": "test_private_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_private_key_roundtrip/ml_dsa_65",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "input_fingerprint": "26357c3281032889ed5fcc09b40222d6072135eefa913b0671ee07779fb100d8",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_private_key_roundtrip",
+      "group": {
+        "test": "test_private_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_private_key_roundtrip/ml_dsa_87",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "input_fingerprint": "0856d0f92525a20ba5738e31c3bc5c14972f2abb6f42ef8efc70c2622a7b9808",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_private_key_roundtrip",
+      "group": {
+        "test": "test_private_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_public_key_roundtrip/ml_dsa_44",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "input_fingerprint": "48c6e8c6263187db4811cd287719feb11031ed487edc0aab6332035627968892",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_public_key_roundtrip",
+      "group": {
+        "test": "test_public_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_public_key_roundtrip/ml_dsa_65",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "input_fingerprint": "26357c3281032889ed5fcc09b40222d6072135eefa913b0671ee07779fb100d8",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_public_key_roundtrip",
+      "group": {
+        "test": "test_public_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_public_key_roundtrip/ml_dsa_87",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "input_fingerprint": "0856d0f92525a20ba5738e31c3bc5c14972f2abb6f42ef8efc70c2622a7b9808",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_public_key_roundtrip",
+      "group": {
+        "test": "test_public_key_roundtrip"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_bad_signature/ml_dsa_44",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "input_fingerprint": "48c6e8c6263187db4811cd287719feb11031ed487edc0aab6332035627968892",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_bad_signature",
+      "group": {
+        "test": "test_verify_rejects_bad_signature"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_bad_signature/ml_dsa_65",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "input_fingerprint": "26357c3281032889ed5fcc09b40222d6072135eefa913b0671ee07779fb100d8",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_bad_signature",
+      "group": {
+        "test": "test_verify_rejects_bad_signature"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_bad_signature/ml_dsa_87",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "input_fingerprint": "0856d0f92525a20ba5738e31c3bc5c14972f2abb6f42ef8efc70c2622a7b9808",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_bad_signature",
+      "group": {
+        "test": "test_verify_rejects_bad_signature"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_context/ml_dsa_44",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "input_fingerprint": "48c6e8c6263187db4811cd287719feb11031ed487edc0aab6332035627968892",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_context",
+      "group": {
+        "test": "test_verify_rejects_wrong_context"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_context/ml_dsa_65",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "input_fingerprint": "26357c3281032889ed5fcc09b40222d6072135eefa913b0671ee07779fb100d8",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_context",
+      "group": {
+        "test": "test_verify_rejects_wrong_context"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_context/ml_dsa_87",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "input_fingerprint": "0856d0f92525a20ba5738e31c3bc5c14972f2abb6f42ef8efc70c2622a7b9808",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_context",
+      "group": {
+        "test": "test_verify_rejects_wrong_context"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_message/ml_dsa_44",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "input_fingerprint": "48c6e8c6263187db4811cd287719feb11031ed487edc0aab6332035627968892",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_message",
+      "group": {
+        "test": "test_verify_rejects_wrong_message"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_message/ml_dsa_65",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "input_fingerprint": "26357c3281032889ed5fcc09b40222d6072135eefa913b0671ee07779fb100d8",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_message",
+      "group": {
+        "test": "test_verify_rejects_wrong_message"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    },
+    {
+      "id": "vlang__v-26711::test_verify_rejects_wrong_message/ml_dsa_87",
+      "parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "input_fingerprint": "0856d0f92525a20ba5738e31c3bc5c14972f2abb6f42ef8efc70c2622a7b9808",
+      "unit": "scenario",
+      "reproducibility": "deterministic",
+      "algorithm": "ML-DSA",
+      "operation": "test_verify_rejects_wrong_message",
+      "group": {
+        "test": "test_verify_rejects_wrong_message"
+      },
+      "native_parent_id": "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message",
+      "status": "PASSED",
+      "reason": "",
+      "failure_output": "",
+      "reference_transition": "R2_NOT_RUN_TO_R3_PASS",
+      "grading_target": "FAIL_TO_PASS"
+    }
+  ]
+}

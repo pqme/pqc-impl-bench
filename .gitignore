@@ -1,0 +1,75 @@
+# Pipeline output — regenerable from the GitHub API; can grow into hundreds of MB.
+data/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+
+# Deno cache
+.deno/
+deno.lock
+
+# Python build noise (in case Stage-4 assembly script lands here)
+__pycache__/
+*.pyc
+.venv/
+.venv-dev/
+venv/
+/filters/*
+!/filters/v8/
+/filters/v8/*
+!/filters/v8/scripts/
+!/filters/v8/scripts/**
+new_data
+
+
+annotation/v8
+
+# Frozen dataset payloads are restored from checksummed GitHub Release assets.
+# Large generated benchmark manifests; backed up with rclone
+/pqc-bench/instances.direct_pqc.jsonl
+/pqc-bench/results/
+pqc-bench/archived_instances_list
+# Timestamped manifest backups (same data, same rclone backup)
+pqc-bench/*.bak-*
+
+
+
+
+# ACVP vector payloads: fetched from usnistgov/ACVP-Server, which declares no
+# license, and regenerable with `python3 pqc-bench/fetch_acvp_vectors.py`.
+# manifest.json IS tracked — it pins the commit and the per-file SHA-256, which
+# is what makes a stored conformance score reproducible.
+/pqc-bench/acvp/vectors/*
+!/pqc-bench/acvp/vectors/manifest.json
+
+# Third-party crates vendored for offline ACVP driver builds, regenerable with
+# `python3 pqc-bench/fetch_acvp_deps.py`. The drivers' Cargo.lock files are tracked.
+/pqc-bench/acvp/deps/
+
+# Editable Python package metadata
+/pqc-bench/*.egg-info/
+
+# Reversible compact bundles generated from the dataset manifest
+/pqc-bench/compact/
+
+# Locally prepared release archives and calibration scratch data.
+/replication/release/
+
+# Locally rebuilt images, execution manifests and validation outputs.
+/pqc-bench/.local-images/
+
+# Verified release downloads (restored payloads retain their existing paths).
+/replication/.downloads/
+
+# Downloaded release payloads are not Git source files.
+/pqc-bench/instances.jsonl
+/pqc-bench/instances.direct_pqc.implementations.nist_standard.jsonl
+/pqc-bench/experiments/openssl_split/instances.jsonl
+/vector-rag/pqc_specs-bf16.snapshot

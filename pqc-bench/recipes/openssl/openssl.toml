@@ -1,0 +1,18 @@
+# Recipe for openssl/openssl. Rationale: openssl.md
+base_image = "debian:bookworm"
+system_packages = ["git", "ca-certificates", "build-essential", "perl"]
+build_commands = [
+  "./Configure no-shared no-docs",
+  "make -j$(nproc)",
+]
+test_command = "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem test_ml_dsa'"
+full_test_command = "./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test"
+parser = "openssl-tap"
+language = "generic"
+repo_url = "https://github.com/openssl/openssl.git"
+
+[instances.openssl__openssl-26715-a]
+test_command = "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make errors && make -j4 && HARNESS_JOBS=4 make test TESTS='test_ml_dsa'"
+
+[instances.openssl__openssl-26715-b]
+test_command = "test -f test/recipes/03-test_internal_ml_kem.t && ./Configure no-shared no-docs && make errors && make -j4 && HARNESS_JOBS=4 make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem'"

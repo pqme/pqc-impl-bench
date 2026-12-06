@@ -1,0 +1,50 @@
+[
+  {
+    "instance_id": "openssl__openssl-26715-a",
+    "resolved": false,
+    "targets": {
+      "FAIL_TO_PASS": {
+        "total": 47,
+        "PASSED": 0,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 47,
+        "pass_rate": 0.0
+      },
+      "PASS_TO_PASS": {
+        "total": 0,
+        "PASSED": 0,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0,
+        "pass_rate": null
+      }
+    }
+  },
+  {
+    "instance_id": "openssl__openssl-26715-b",
+    "resolved": false,
+    "targets": {
+      "FAIL_TO_PASS": {
+        "total": 7,
+        "PASSED": 0,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 7,
+        "pass_rate": 0.0
+      },
+      "PASS_TO_PASS": {
+        "total": 0,
+        "PASSED": 0,
+        "FAILED": 0,
+        "SKIPPED": 0,
+        "ERROR": 0,
+        "NOT_RUN": 0,
+        "pass_rate": null
+      }
+    }
+  }
+]

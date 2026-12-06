@@ -1,0 +1,14 @@
+{
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]": "PASSED",
+  "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]": "PASSED"
+}

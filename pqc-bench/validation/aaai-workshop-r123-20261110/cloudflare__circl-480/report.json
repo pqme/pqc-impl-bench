@@ -1,0 +1,55 @@
+{
+  "instance_id": "cloudflare__circl-480",
+  "repo": "cloudflare/circl",
+  "number": 480,
+  "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 9 \u2014 the target was unavailable or execution stopped before the test ran). The 9 fix-enabled tests appear only with the fix and are the evaluation targets.",
+  "r1_count": 0,
+  "r2_count": 0,
+  "r3_count": 9,
+  "counts": {
+    "FAIL_TO_PASS": 0,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 9,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [
+      "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+      "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen",
+    "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

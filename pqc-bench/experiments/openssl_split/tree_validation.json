@@ -1,0 +1,12 @@
+[
+  {
+    "instance_id": "openssl__openssl-26715-a",
+    "tree": "84fb3192ae891f76f8f0faf226373bcc6637a692",
+    "exact_upstream_tree": true
+  },
+  {
+    "instance_id": "openssl__openssl-26715-b",
+    "tree": "59ddbdea6281879ea7dee20fe49c501a20e827ff",
+    "exact_upstream_tree": true
+  }
+]

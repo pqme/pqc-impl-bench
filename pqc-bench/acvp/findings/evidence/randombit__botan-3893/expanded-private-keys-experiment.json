@@ -1,0 +1,58 @@
+{
+  "instance_id": "randombit__botan-3893",
+  "experimental": true,
+  "scope": "Modified build with the patched key handling; NOT frozen gold conformance.",
+  "checked_at": "2026-11-04T16:19:18.660054+00:00",
+  "image": "pqc-bench/randombit__botan-3893:v0",
+  "image_id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+  "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+  "gold_patch_sha256": "ace856504046380908671d4b8a6bb7f9df365c5e8262412b9692f0441e4f525a",
+  "acvp_patch": "acvp/patches/randombit__botan-3893/expanded-private-keys.patch",
+  "patch_sha256": "5bc3dadc6a907c2430125e0f6ee5e671d12f4ef5f9ca4e1fbcce1d4e2a7ac7cc",
+  "injected_drivers": {
+    "randombit/botan/ml_kem_helper.cpp": "53f892babedaeec58408530484e4b59127b0b605e0bdd16c6657b10f2b151517",
+    "randombit/botan/ml_kem_acvp.py": "ff66361f471d48835733a233332afe531237e4930d6606960f1ce37eed77482e"
+  },
+  "registry_overrides": {
+    "ML-KEM-keyGen-FIPS203": {
+      "source": "randombit/botan/ml_kem_acvp.sh",
+      "dest": "/repo/acvpdriver.sh",
+      "build": "",
+      "run": "sh /repo/acvpdriver.sh {prompt}"
+    }
+  },
+  "runner_sha256": "b4dfbfc7e66688e241fe94cd277a5c485385289c95dee3bd76c0ff93dfbb8fc6",
+  "experiment_script_sha256": "1640a1743a71c8876a8d4061d5d649d0da5b191ec6d3c32e6cadc75bebfae931",
+  "vectors_commits": {
+    "ML-KEM-keyGen-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203-tr1": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "changed_seed_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "damaged_hash_encapDecap": {
+      "total": 30,
+      "passed": 30
+    },
+    "damaged_key_encapDecap": {
+      "total": 60,
+      "passed": 60
+    },
+    "enabled_encapDecap": {
+      "total": 120,
+      "passed": 120
+    },
+    "enabled_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "registered_scope_encapDecap": {
+      "total": 240,
+      "passed": 240
+    }
+  },
+  "failures": []
+}

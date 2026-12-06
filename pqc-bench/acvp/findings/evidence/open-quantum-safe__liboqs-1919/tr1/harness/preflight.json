@@ -1,0 +1,98 @@
+{
+  "instance_id": "open-quantum-safe__liboqs-1919",
+  "spec_service": {
+    "model": "vidore/colqwen2-v1.0",
+    "collection": "pqc_specs",
+    "pages_indexed": 182,
+    "documents": {
+      "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+      "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+      "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+    }
+  },
+  "prompts": {
+    "correctness": {
+      "sha256": "9028b6f3826c3a0e743916bff4794377c5b67fc4ce5d3cbdffdbb834aeae7b78",
+      "template_sha256": "306ac58c99002a45db83eb008f94dc0cca079bf539cc79d4358e0135b978d06d"
+    },
+    "conformance": {
+      "sha256": "03ab50333395ed6ea095f08f0b0b8bdb3211f75d60ed192144f8004cbf762f3a",
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff"
+    }
+  },
+  "model_inference_started": false,
+  "plan": [
+    {
+      "model": "gpt-6.1-sol",
+      "setting": "correctness",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "setting": "correctness",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "muse-spark-1.3",
+      "setting": "correctness",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "qwen3.8-max-0902",
+      "setting": "correctness",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "setting": "conformance",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "setting": "conformance",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "muse-spark-1.3",
+      "setting": "conformance",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "qwen3.8-max-0902",
+      "setting": "conformance",
+      "instances": [
+        "open-quantum-safe__liboqs-1919"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    }
+  ]
+}

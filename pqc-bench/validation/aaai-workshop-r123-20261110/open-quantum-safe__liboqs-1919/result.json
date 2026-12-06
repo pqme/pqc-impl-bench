@@ -1,0 +1,89 @@
+{
+  "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:42:08+00:00",
+  "focused": {
+    "command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]'",
+    "phase_exit_codes": {
+      "r1_base": 4,
+      "r2_test_patch": 1,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+          "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 12,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "number": 1919,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 12,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 12 \u2014 the target was unavailable or execution stopped before the test ran). The 12 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "open-quantum-safe/liboqs",
+      "scraper_FAIL_TO_PASS": [
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]",
+        "tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/open-quantum-safe__liboqs-1919/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-1919-25206cdcb89f-6ef97661aa10ae20-aaai-20261110",
+  "image": {
+    "created": "2026-10-26T14:09:43.368492947-05:00",
+    "id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+    "repo_digests": [],
+    "size": 820513710
+  },
+  "instance_id": "open-quantum-safe__liboqs-1919",
+  "local_image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+  "recipe_digest": "sha256:6ef97661aa10ae20",
+  "started_at": "2026-11-11T00:39:36+00:00",
+  "status": "complete",
+  "targets_match": true
+}

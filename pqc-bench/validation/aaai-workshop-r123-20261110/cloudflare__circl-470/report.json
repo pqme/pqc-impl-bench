@@ -1,0 +1,43 @@
+{
+  "instance_id": "cloudflare__circl-470",
+  "repo": "cloudflare/circl",
+  "number": 470,
+  "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "",
+  "r1_count": 0,
+  "r2_count": 3,
+  "r3_count": 3,
+  "counts": {
+    "FAIL_TO_PASS": 3,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 0,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [
+      "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+      "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+      "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+    ],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "github.com/cloudflare/circl/kem/mlkem::TestACVP",
+    "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap",
+    "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

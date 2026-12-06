@@ -1,0 +1,51 @@
+=== ["git", "rev-parse", "HEAD"] ===
+9265f5c2b6c04cd17da6b6769c605d7da83d34f2
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+76db47d736cd7db4e7c2ea47a0f79dc1e19a0ccc1bc36192dcc90078572e5469  /tmp/test.patch
+8ca21d792f8231190b47d6cf5d1fe660bfd4e877071e21b5828e572c94bb9413  /tmp/fix.patch
+
+=== ["git", "apply", "--check", "/tmp/pqc-reporting.patch"] ===
+error: ml-dsa/tests/key-gen.rs: No such file or directory
+error: ml-dsa/tests/sig-gen.rs: No such file or directory
+error: ml-dsa/tests/sig-ver.rs: No such file or directory
+
+=== ["cargo", "fetch"] ===
+ Downloading crates ...
+  Downloaded windows-targets v0.52.4
+  Downloaded bitflags v1.3.2
+  Downloaded wasi v0.11.0+wasi-snapshot-preview1
+  Downloaded crunchy v0.2.2
+  Downloaded hermit-abi v0.3.9
+  Downloaded winapi-util v0.1.6
+  Downloaded wasm-bindgen-shared v0.2.92
+  Downloaded redox_syscall v0.4.1
+  Downloaded serdect v0.3.0-rc.0
+  Downloaded bumpalo v3.15.4
+  Downloaded serde_bytes v0.11.14
+  Downloaded wasm-bindgen-macro v0.2.92
+  Downloaded wasm-bindgen-macro-support v0.2.92
+  Downloaded js-sys v0.3.69
+  Downloaded wasm-bindgen-backend v0.2.92
+  Downloaded wasm-bindgen v0.2.92
+  Downloaded windows_x86_64_gnullvm v0.52.4
+  Downloaded windows_aarch64_gnullvm v0.52.4
+  Downloaded web-sys v0.3.69
+  Downloaded windows_x86_64_msvc v0.52.4
+  Downloaded windows_aarch64_msvc v0.52.4
+  Downloaded windows_i686_gnu v0.52.4
+  Downloaded windows_i686_msvc v0.52.4
+  Downloaded windows_x86_64_gnu v0.52.4
+  Downloaded winapi v0.3.9
+  Downloaded winapi-i686-pc-windows-gnu v0.4.0
+  Downloaded winapi-x86_64-pc-windows-gnu v0.4.0
+  Downloaded windows-sys v0.52.0
+
+=== ["sha256sum", "Cargo.lock"] ===
+f29a21a79a4601f5f811154310a2b32fae78fc4b35ebf244dbf1b8266d2effed  Cargo.lock
+
+=== ["bash", "-c", "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast --no-run"] ===
+error: no test target named `key-gen` in `ml-dsa` package
+
+PQC_CASE_EVENT {"event": "run_start", "catalog_sha256": "2e1df64cf41c88aa6d892a98a4995b7432f277bff2c98f894a2b040749f1b6a8"}
+PQC_CASE_EVENT {"event":"run_end"}

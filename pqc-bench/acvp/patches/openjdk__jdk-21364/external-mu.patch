@@ -1,0 +1,69 @@
+--- a/src/java.base/share/classes/sun/security/provider/ML_DSA.java
++++ b/src/java.base/share/classes/sun/security/provider/ML_DSA.java
+@@ -327,6 +327,14 @@
+     }
+ 
+     public ML_DSA_Signature signInternal(byte[] message, byte[] rnd, byte[] skBytes) {
++        return signInternal(false, message, rnd, skBytes);
++    }
++
++    // EXPERIMENT ONLY: not part of the frozen benchmark interface.
++    public ML_DSA_Signature signInternal(boolean externalMu, byte[] message, byte[] rnd, byte[] skBytes) {
++        if (externalMu && message.length != 64) {
++            throw new IllegalArgumentException("mu must be 64 bytes");
++        }
+         //Decode private key and initialize hash function
+         ML_DSA_PrivateKey sk = skDecode(skBytes);
+         var hash = new SHAKE256(0);
+@@ -338,9 +346,14 @@
+         int[][][] aHat = generateA(sk.rho());
+ 
+         //Compute mu
+-        hash.update(sk.tr());
+-        hash.update(message);
+-        byte[] mu = hash.squeeze(MU_LEN);
++        byte[] mu;
++        if (externalMu) {
++            mu = message.clone();
++        } else {
++            hash.update(sk.tr());
++            hash.update(message);
++            mu = hash.squeeze(MU_LEN);
++        }
+         hash.reset();
+ 
+         //Compute rho'
+@@ -420,6 +433,15 @@
+ 
+     public boolean verifyInternal(byte[] pkBytes, byte[] message, byte[] sigBytes)
+             throws SignatureException {
++        return verifyInternal(false, pkBytes, message, sigBytes);
++    }
++
++    // EXPERIMENT ONLY: not part of the frozen benchmark interface.
++    public boolean verifyInternal(boolean externalMu, byte[] pkBytes, byte[] message, byte[] sigBytes)
++            throws SignatureException {
++        if (externalMu && message.length != 64) {
++            throw new IllegalArgumentException("mu must be 64 bytes");
++        }
+         //Decode sig and initialize hash
+         ML_DSA_Signature sig = sigDecode(sigBytes);
+         var hash = new SHAKE256(0);
+@@ -436,9 +458,14 @@
+         hash.reset();
+ 
+         //Generate mu
+-        hash.update(tr);
+-        hash.update(message);
+-        byte[] mu = hash.squeeze(MU_LEN);
++        byte[] mu;
++        if (externalMu) {
++            mu = message.clone();
++        } else {
++            hash.update(tr);
++            hash.update(message);
++            mu = hash.squeeze(MU_LEN);
++        }
+         hash.reset();
+ 
+         //Get verifiers challenge

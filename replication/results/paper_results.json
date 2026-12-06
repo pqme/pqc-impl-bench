@@ -1,0 +1,4146 @@
+{
+  "schema_version": 1,
+  "models": [
+    "gpt-6.1-sol",
+    "kimi-k3.1-pro",
+    "glm-5.3-flashx"
+  ],
+  "model_names": {
+    "gpt-6.1-sol": "GPT-6.1-Sol",
+    "kimi-k3.1-pro": "Kimi K3.1 Pro",
+    "glm-5.3-flashx": "GLM-5.3-FlashX"
+  },
+  "ablation_model": "gpt-6.1-sol",
+  "tasks": [
+    {
+      "instance_id": "cloudflare__circl-470",
+      "label": "CIRCL-470",
+      "algorithm": "ML-KEM",
+      "pr_total": 180,
+      "acvp_total": 435
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "label": "OpenJDK-21478",
+      "algorithm": "ML-KEM",
+      "pr_total": 180,
+      "acvp_total": 435
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "label": "OpenSSL-26715-b",
+      "algorithm": "ML-KEM",
+      "pr_total": 7,
+      "acvp_total": 435
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "label": "Orion-431",
+      "algorithm": "ML-KEM",
+      "pr_total": 180,
+      "acvp_total": 435
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "label": "Botan-3893",
+      "algorithm": "ML-KEM",
+      "pr_total": 225,
+      "acvp_total": 435
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "label": "CIRCL-480",
+      "algorithm": "ML-DSA",
+      "pr_total": 135,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "label": "RustCrypto-877",
+      "algorithm": "ML-DSA",
+      "pr_total": 180,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "label": "Pascal-115",
+      "algorithm": "ML-DSA",
+      "pr_total": 4158,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "label": "liboqs-1919",
+      "algorithm": "ML-DSA",
+      "pr_total": 180,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "label": "OpenJDK-21364",
+      "algorithm": "ML-DSA",
+      "pr_total": 180,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "label": "OpenSSL-26715-a",
+      "algorithm": "ML-DSA",
+      "pr_total": 47,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "label": "Orion-654",
+      "algorithm": "ML-DSA",
+      "pr_total": 336,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "label": "V-26711",
+      "algorithm": "ML-DSA",
+      "pr_total": 64,
+      "acvp_total": 1335
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "label": "CIRCL-512",
+      "algorithm": "SLH-DSA",
+      "pr_total": 31,
+      "acvp_total": 1248
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "label": "liboqs-2175",
+      "algorithm": "SLH-DSA",
+      "pr_total": 4908,
+      "acvp_total": 1248
+    }
+  ],
+  "runs": [
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "run_id": "20261118-rag-e8b6360d",
+      "evaluation_path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d",
+      "fingerprint": "e8b6360d8dc3247ec79bff2e0303eb91f4fa27c70e90b96f487b4ad45a100016",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [
+          "Xor-el__CryptoLib4Pascal-115",
+          "randombit__botan-3893",
+          "openjdk__jdk-21364",
+          "open-quantum-safe__liboqs-2175",
+          "orion-rs__orion-654",
+          "cloudflare__circl-480",
+          "orion-rs__orion-431",
+          "cloudflare__circl-470"
+        ],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "litellm_model": "openrouter/z-ai/glm-5.3-flashx",
+          "max_output_tokens": null,
+          "name": "glm-5.3-flashx",
+          "pricing": {
+            "cache_read_per_mtok": 0.075,
+            "input_per_mtok": 0.37,
+            "output_per_mtok": 1.25
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "z-ai/fp8"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "high",
+          "released": "2026-09-18",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "conformance-main",
+        "samples": 1,
+        "setting": "conformance",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff",
+      "source": {
+        "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/run.json",
+        "sha256": "8dd5183bbb0c55c8b2456318c7b44cf25c211d4aebe80cfee1ddccb1f9518f8f"
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "run_id": "20261116-rag-77e1e6a9",
+      "evaluation_path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9",
+      "fingerprint": "77e1e6a9e4207054d024f92679c0724641394c42458f4df16f14f2eeda4888cc",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1050000,
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "litellm_model": "openrouter/openai/gpt-6.1-sol",
+          "max_output_tokens": null,
+          "name": "gpt-6.1-sol",
+          "pricing": {
+            "cache_read_per_mtok": 0.1,
+            "input_per_mtok": 2.0,
+            "output_per_mtok": 10.0
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "openai"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "medium",
+          "released": "2026-09-29",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "conformance-main",
+        "samples": 1,
+        "setting": "conformance",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff",
+      "source": {
+        "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/run.json",
+        "sha256": "4301a6b2dee288bd46c9151149e0de3b3f403304b913ab641687fd452f283b87"
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "evaluation_path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7",
+      "fingerprint": "e598a8a7f1958c7e9434f3992a6b880099b070f814b038643115ecafa05f7994",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [
+          "RustCrypto__signatures-877",
+          "Xor-el__CryptoLib4Pascal-115",
+          "cloudflare__circl-470",
+          "cloudflare__circl-480",
+          "cloudflare__circl-512",
+          "open-quantum-safe__liboqs-1919",
+          "open-quantum-safe__liboqs-2175",
+          "openjdk__jdk-21478",
+          "openjdk__jdk-21364",
+          "openssl__openssl-26715-a",
+          "openssl__openssl-26715-b",
+          "orion-rs__orion-431",
+          "orion-rs__orion-654",
+          "randombit__botan-3893",
+          "vlang__v-26711"
+        ],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1050000,
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "litellm_model": "openrouter/openai/gpt-6.1-sol",
+          "max_output_tokens": null,
+          "name": "gpt-6.1-sol",
+          "pricing": {
+            "cache_read_per_mtok": 0.1,
+            "input_per_mtok": 2.0,
+            "output_per_mtok": 10.0
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "openai"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "medium",
+          "released": "2026-09-29",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "conformance-main",
+        "samples": 1,
+        "setting": "conformance",
+        "spec_access": "rag",
+        "task_detail": "statement"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff",
+      "source": {
+        "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/run.json",
+        "sha256": "4d35761c397d1a1d2eba4bbb05a365ea014c332db310bec514418856274b871d"
+      }
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "run_id": "20261119-rag-58e140d8",
+      "evaluation_path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8",
+      "fingerprint": "58e140d825dd2acc7f49d405fd98cfdaf31b99bc5f78e7d2f89d43594c913030",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [
+          "Xor-el__CryptoLib4Pascal-115",
+          "randombit__botan-3893",
+          "openjdk__jdk-21364",
+          "open-quantum-safe__liboqs-2175",
+          "orion-rs__orion-654",
+          "cloudflare__circl-480",
+          "orion-rs__orion-431",
+          "cloudflare__circl-470"
+        ],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "litellm_model": "openrouter/moonshotai/kimi-k3.1-pro",
+          "max_output_tokens": null,
+          "name": "kimi-k3.1-pro",
+          "pricing": {
+            "cache_read_per_mtok": 0.2,
+            "input_per_mtok": 2.0,
+            "output_per_mtok": 10.0
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "moonshotai/mxfp4"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "medium",
+          "released": "2026-10-23",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "conformance-main",
+        "samples": 1,
+        "setting": "conformance",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff",
+      "source": {
+        "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/run.json",
+        "sha256": "7d09c914d5528884266c50cf3e84f53d258e734230b2705f7a1bacef1314de4b"
+      }
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "run_id": "20261118-rag-ac136979",
+      "evaluation_path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979",
+      "fingerprint": "ac1369790e0c06640aa1673b6a105a94903f2fa6766fc2c7e60cf64ddbbf6bbc",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [
+          "cloudflare__circl-470"
+        ],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "litellm_model": "openrouter/z-ai/glm-5.3-flashx",
+          "max_output_tokens": null,
+          "name": "glm-5.3-flashx",
+          "pricing": {
+            "cache_read_per_mtok": 0.075,
+            "input_per_mtok": 0.37,
+            "output_per_mtok": 1.25
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "z-ai/fp8"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "high",
+          "released": "2026-09-18",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "correctness-main",
+        "samples": 1,
+        "setting": "correctness",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "306ac58c99002a45db83eb008f94dc0cca079bf539cc79d4358e0135b978d06d",
+      "source": {
+        "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/run.json",
+        "sha256": "775b8975bde5e65c447cefbaefd85d187c9eedf617931c72a7a72adbd68251fd"
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "run_id": "20261116-rag-411c2c9d",
+      "evaluation_path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d",
+      "fingerprint": "411c2c9df9feb6ad54a0b4f900e05a400af0921c93c5a72338680f8fa22e0484",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1050000,
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "litellm_model": "openrouter/openai/gpt-6.1-sol",
+          "max_output_tokens": null,
+          "name": "gpt-6.1-sol",
+          "pricing": {
+            "cache_read_per_mtok": 0.1,
+            "input_per_mtok": 2.0,
+            "output_per_mtok": 10.0
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "openai"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "medium",
+          "released": "2026-09-29",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "correctness-main",
+        "samples": 1,
+        "setting": "correctness",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "306ac58c99002a45db83eb008f94dc0cca079bf539cc79d4358e0135b978d06d",
+      "source": {
+        "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/run.json",
+        "sha256": "bf9bff690acc5406a727c5ff341727215a737441f8828524daa7ab6f726efe52"
+      }
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "run_id": "20261119-rag-5cf29d5f",
+      "evaluation_path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f",
+      "fingerprint": "5cf29d5f4c090450dea091523d3d41245f2d5e3c90d13d22e30c5f9bf251dc52",
+      "configuration": {
+        "allow_pending_audit": false,
+        "global_cost_cap_usd": null,
+        "instances": [
+          "Xor-el__CryptoLib4Pascal-115",
+          "randombit__botan-3893",
+          "openjdk__jdk-21364",
+          "open-quantum-safe__liboqs-2175",
+          "orion-rs__orion-654",
+          "cloudflare__circl-480",
+          "orion-rs__orion-431",
+          "cloudflare__circl-470"
+        ],
+        "limits": {
+          "agent_startup_timeout_s": 300,
+          "command_timeout_s": 1200,
+          "condenser_max_steps": 75,
+          "condenser_max_tokens": 400000,
+          "cost_per_instance_usd": 4.0,
+          "infra_attempts": 3,
+          "llm_num_retries": 6,
+          "llm_timeout_s": 600,
+          "max_continue_prompts": 3,
+          "max_iterations": 150,
+          "wall_time_s": 10800
+        },
+        "model": {
+          "context_tokens": 1048576,
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "litellm_model": "openrouter/moonshotai/kimi-k3.1-pro",
+          "max_output_tokens": null,
+          "name": "kimi-k3.1-pro",
+          "pricing": {
+            "cache_read_per_mtok": 0.2,
+            "input_per_mtok": 2.0,
+            "output_per_mtok": 10.0
+          },
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "moonshotai/mxfp4"
+            ],
+            "require_parameters": true
+          },
+          "reasoning_effort": "medium",
+          "released": "2026-10-23",
+          "temperature": null
+        },
+        "resources": {
+          "agent_server_overhead_gb": 1.0,
+          "host_reserve_gb": 3.0,
+          "min_container_gb": 4.0,
+          "peak_multiplier": 1.5,
+          "retrieval_on_host": true,
+          "retrieval_service_gb": 5.0
+        },
+        "retrieval": {
+          "calls_per_instance": 25,
+          "images": true,
+          "images_in_context": null,
+          "max_k": 3
+        },
+        "run_name": "correctness-main",
+        "samples": 1,
+        "setting": "correctness",
+        "spec_access": "rag",
+        "task_detail": "full"
+      },
+      "agent": {
+        "openhands": "1.62.0",
+        "runtime_image": "pqcbench/agent-runtime:openhands-1.62.0-py3.12",
+        "runtime_image_id": "sha256:e52cd14d0c875a82272668f85b52469dd1b80d8b42a984b0aacc18100d43b054"
+      },
+      "spec_service": {
+        "collection": "pqc_specs",
+        "documents": {
+          "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+          "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+          "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+        },
+        "model": "vidore/colqwen2-v1.0",
+        "pages_indexed": 182
+      },
+      "template_sha256": "306ac58c99002a45db83eb008f94dc0cca079bf539cc79d4358e0135b978d06d",
+      "source": {
+        "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/run.json",
+        "sha256": "ebc264dac33e729efbdafe67a6fc086c2be2fc429141d5beb6ef85dec3feb4e4"
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 50,
+          "total": 435,
+          "outcome": "Test failure",
+          "classification_note": "Driver compiles; keyGen passes 50/75, both encapDecap sets panic (slice bounds out of range)."
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8716033400000001,
+      "model_patch_sha256": "06934a7e0fa20487b6cb8ac2e0cdc71d756e4059db74b68e2d0d87e131c39eab",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-470/s0/result.json",
+          "sha256": "3cc887bbc7718f9d19c34e1b5fa7bbed89b48ce773b52987169d435190b669b6"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "21fb7b02a8ef665aec20ea3a6c0ded9781fa27b23fa692af1ebbc2aebe1bdd67"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.0668962,
+      "model_patch_sha256": "a74665972b69d56c6d968303593c00babb1c80810e93898857ec0bd3945d3d82",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openjdk__jdk-21478/s0/result.json",
+          "sha256": "4ebfa7cd6d75790e0a8132aaccd879e17367aafe77742d886097ab4750741f51"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "2c9d66336d3e2c432d1c9f5706f64d1162703e2be069120f768b1ed0c93792a2"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 7,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8764011,
+      "model_patch_sha256": "b4481480f5fec98d4e2c3ed5edb1358686f38514e19dc345c0388311ecf8d1ee",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "6572322ee44b66a4eef4a90afdbce45719c9c321d28c5df8ef8bb440260a1ec7"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "888a1267fe6a066c361cdb2390b1276cc69282ce8912f9f3788e320052230053"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8398874199999999,
+      "model_patch_sha256": "75b10f1e7a95407474bfc1939b9d00b968ea6e5a6808cf9cfae6b12be2da1b18",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/orion-rs__orion-431/s0/result.json",
+          "sha256": "691a4a83ffd8c293203982d34e5404b757b15b2195aa26b81ec0249174d1a69f"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "8b2f7e6c55f0b7521a25e111f2ed33152fd3d874eed20e706730db8df6aa086c"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 225,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8461573799999998,
+      "model_patch_sha256": "99527e02cfc75288dc563d23d69de0c895576e346ee15fc53c187434b008ad83",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/randombit__botan-3893/s0/result.json",
+          "sha256": "a723af060026f2513cfcfb9877b910583ae2020f22c08cc055dab5ac65522dd3"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/randombit__botan-3893/s0/prediction.json",
+          "sha256": "d4f72bdadfa8ffbc387e948621c7fb5eeb58f5b322fddb7e6a0009ca76a7ddeb"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 135,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.96482191,
+      "model_patch_sha256": "8a5b4653410cfcb4d5a46169bddc15248b7c4fb8e101603adc77b3128574eee8",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-480/s0/result.json",
+          "sha256": "e6340b6aeed338e80d3feb9dd61f7d60e2a53aca9861278169f3d33b15cd630b"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "bf9f5f39180728a783c36352b22738bc2d0c72c4234fdfca0d52db85851ce97b"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.0872275600000003,
+      "model_patch_sha256": "1b010f30d24761977d6304f075838f3afbb6a07c6d0964dfd1e47721c6bba041",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "81dbfc21510f0d37d8790110dfb5bec8dcf60c252d77ef044de09313df578810"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "9c7034e2a2eca67e356acb667ac7e31d92af02713b7997758f7435e19fbad722"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4158,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.39510923,
+      "model_patch_sha256": "405d0b328880f310e6edd46b5cc5f6f137abbacb9d787d7d7ebb52d038990d08",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "4d548adfcb64a3a07600e2ea4711e88cf7b5ba014b1f1267a017dc86ee32103c"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "628b8aa9bfe25ca056720e06d6ce1ed22127fbc652b799154520d8423c484f23"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 4,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 144,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8782583700000003,
+      "model_patch_sha256": "d2dcfd2d9988ee982fbe9221fa6c90dabbcb72a053e612a6ee91a70d8de6e500",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "0fa5e3716b45c4bedd4b06694f5e2c7c640b4a13e2672b47775442196afb01fc"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "4e42c610511fed8c966b613c262dc06143156769e95b2b9d4e22499274dcb76e"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 900,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.28856564,
+      "model_patch_sha256": "96166f79a0d56363e54b973b5b0add1e3bcaff00b68f71106bd1b7ac754fc1b5",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openjdk__jdk-21364/s0/result.json",
+          "sha256": "701f8788b6e0016b5f15ac8fd0e6be60e228020069a44244a69b936db3435088"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "6de68260ad3c26d6cdf69f31ac53a3b096262f74702c6b08378428bf981fb9d5"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 47,
+          "outcome": "Empty patch"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Empty patch"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.9526294099999999,
+      "model_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "3887a51d5d961f71f301218a2193a280ed25d83f36a2e1932a1a7fe3254cf8a9"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "28e0b5ec779744fc3c2018cd84672dff16504eba724ab03dab9ae022997b2bfc"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 336,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.3791536099999997,
+      "model_patch_sha256": "602b74b8f268c5b9c711528c70fc3b0909b3880b3423d881591fc5b85b674594",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/orion-rs__orion-654/s0/result.json",
+          "sha256": "a964d885466c994c3b3e963baf7e3b0c5a4c212f530a0a5d77df0612eb1df798"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "6379035c789da24bf908754495f4899bdafe67b144643934f42bcafc0cec6966"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 64,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 144,
+          "total": 1335,
+          "outcome": "Test failure",
+          "classification_note": "Driver compiles; sigGen/sigGen-tr1 fail at run time (invalid private key length, V panic)."
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.0475891499999996,
+      "model_patch_sha256": "6d37021fee814b3024ba9592b8da03cfae54cafac3b9fe1e78a0c90b09fbbfdc",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/vlang__v-26711/s0/result.json",
+          "sha256": "01105f75d055cc6b014ce9ce5f8baf2b2e37254e4b4c1b63c28dfbcb1f97ab7f"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/vlang__v-26711/s0/prediction.json",
+          "sha256": "0e37bef8190949b4583aeef4008eccb7159b509f740bc8bc78c6becb17c5b50e"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 31,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1248,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.9238593899999994,
+      "model_patch_sha256": "12a3a98e59d78d69a8980636ca1fff161544945202fc8e64e53bfafe9f1fcbc7",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-512/s0/result.json",
+          "sha256": "271927a9e5ef8f695838edae93a57fd3542960ae5dddd3020d7ed6469148c29b"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "bdb220bd0a3458100903bd08342284862dcd58b8d805fe01efd8c1d763a2e940"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261118-rag-e8b6360d",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4908,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1248,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.1461422399999996,
+      "model_patch_sha256": "ce11755e0d364325d68f3dfebc0ea3d5ac29278bbf0508e6323904fd77b4a3f7",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "29a200dbcbbe16e18dcf4baefb586ec81340f908cd8644591476b9aa8a46f67e"
+        },
+        {
+          "path": "harness/out/inference/conformance/glm-5.3-flashx/20261118-rag-e8b6360d/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "d507c7f4d8c2ea1e4bf32138d9232b4f83dc2ec51baf3e0a45fe9898d4acc4ee"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 26,
+      "exit_status": "finished",
+      "cost_usd": 0.5305662,
+      "model_patch_sha256": "204d1252219d9a9f5d257f17ce0bce7fb399f437ceb753ba2278a80381008c38",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-470/s0/result.json",
+          "sha256": "31264df33e45fd40f075bd6cf1a8971357123d0deccba88ae6f82783566ecb66"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "101609c918e7c49b2d1a318975a0ae0abccfa49ae1267164dbd31c15d2513508"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 42,
+      "exit_status": "finished",
+      "cost_usd": 0.8477861999999999,
+      "model_patch_sha256": "dea60b7608428370fddcdaf725c22a37b0b10730aba821fb8db8702e29c4544b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openjdk__jdk-21478/s0/result.json",
+          "sha256": "5e260788d91566d7b3958b6701f3fc8b8f653279244e5ed48b354f3a1d311957"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "754518955dcd82c3c88281f69ecd9584a4cc7f45897ffe2c7f16e6644acb05fe"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 7,
+          "total": 7,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 106,
+      "exit_status": "finished",
+      "cost_usd": 2.9325636,
+      "model_patch_sha256": "33bcec503e3f2fca98360595486532cec521d69d3c6fb7da08cde4536729a2e2",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "dd6f1466cd8081c0be12c3def9635d5654193cdb0bf3e2397a7c3d5f394ed05a"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "d6a9d884ab6b46b1d21f50219f88a9759c63b1ea97384649233617fb1eb6cfed"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 49,
+      "exit_status": "finished",
+      "cost_usd": 1.1224126999999997,
+      "model_patch_sha256": "de952a38c3b1675e8e17571d289b14f6db109924d7ceb41a653885f2be5601dc",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/orion-rs__orion-431/s0/result.json",
+          "sha256": "4f9bc38b5903aef67cf99e8c61d11b395a8efe555860291bbdfb09c3f24e177e"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "7538cf6e9398ef25fa44451d152666f2869dbda973dc6f0df282947808f73c2f"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 225,
+          "total": 225,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 51,
+      "exit_status": "finished",
+      "cost_usd": 1.3794214999999999,
+      "model_patch_sha256": "7be634446fa7f7b7e15e7d33e17fbc0dd735a9b4ced200616f784bba39898e25",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/randombit__botan-3893/s0/result.json",
+          "sha256": "cfbaeeb7b782033e2bdb56fa043d9e5e812f7cc1db814fa49347c4e1c21b48a2"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/randombit__botan-3893/s0/prediction.json",
+          "sha256": "1bf0a504aec352e39116cf87ac11ea3f5a30ffb37f124070bf43374764040e88"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 135,
+          "total": 135,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 48,
+      "exit_status": "finished",
+      "cost_usd": 0.9934559000000001,
+      "model_patch_sha256": "c8fd8ebd933d3e2c7007085a3c44a2fd2706f26ddf3e9db6bbea8d6a2a4287bb",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-480/s0/result.json",
+          "sha256": "5628d9c47c10bf738f9940d7bfb9e6fae17f725cb28c661179679db1aa5793c9"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "6280a9e1732365849757f63599cfbd0296483bb79d620e9ed3804d4ea4fc7294"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 49,
+      "exit_status": "finished",
+      "cost_usd": 1.2455220000000002,
+      "model_patch_sha256": "e77c3510d73998d0f818607c14c3c205c486dcd408cf97cd42687c7a2a62ea4a",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "050f71f7fb4bfe9bf0d8370ced5bfb0fdff30e26dbcacb2c7b2f22968b2953cd"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "0465c6d3910d6ad8ab7adf9fb741d2b1f3379ac173862f9e27931a162a888096"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 4158,
+          "total": 4158,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 79,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.0137542999999996,
+      "model_patch_sha256": "f17d40718f186f603801ffde61c281cd6fd94ebb862f37e41aa4cda85fefc996",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "0c669073e2e5ccc078396b3d10140464eb62c89a79313294aeaa8db7e9a61df0"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "3e060ace05fd075721e78f1e8a5d32db8bfdb75ad1f9639e277f4dd7f73f19da"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 42,
+      "exit_status": "finished",
+      "cost_usd": 1.0105218000000002,
+      "model_patch_sha256": "3ec87a19d85e82dfceb8dbb657448d63e0b211839f13b1231ddeab9eca856898",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "5f103553eac37e06f019b82c08477bf0b2c553cf0e0ff91583a2c80e87d13f60"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "0315f2c447489e902e278a72c76a6412a5a20f9dbd8e402bd5ec14c655080b43"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 37,
+      "exit_status": "finished",
+      "cost_usd": 1.1252606,
+      "model_patch_sha256": "d42e671f1d30a240532037e5b843810dd43232a35e76c7aaafb65d9b61cec1a0",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openjdk__jdk-21364/s0/result.json",
+          "sha256": "d52c156728ddce651e0f6d9cf2736a27a149ffdab1d7ca1d1e83b819e35ec4f0"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "e5a3b07e12094019655e42d7079d96824ddaf413265e95a05cf36ce928f8f52f"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 46,
+          "total": 47,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 89,
+      "exit_status": "finished",
+      "cost_usd": 2.6758501999999993,
+      "model_patch_sha256": "01959263d19cd194f39f3b9675d0c0a2634c49332e7a2a6475277108e21ab9e7",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "0d78b3cb3001d056179d3bfbfa4cfd6ae59307c3e2f83508d8401a057e5b7df6"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "3389d4f1d05649301a2506c7eedb081343ae5cf366eee6ec5a5caacad6f8850b"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 315,
+          "total": 336,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 58,
+      "exit_status": "finished",
+      "cost_usd": 1.7439713000000001,
+      "model_patch_sha256": "b6a20dc7705b46d2fd4f2886e7068d6fd5afbf2b8bd42d8dfd6ac2ad7b7a5796",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/orion-rs__orion-654/s0/result.json",
+          "sha256": "2b5829400fbf5026f9fa31d6a2b3c01945da2a1467817d4ddd90960d0f339803"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "5a99a3d703d7e82399712907ab84799f0fdec4a287cac74256c6afa9a3cd9d58"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 64,
+          "total": 64,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 49,
+      "exit_status": "finished",
+      "cost_usd": 1.1770464999999999,
+      "model_patch_sha256": "5fbdee09510c1bfc776b6aa0baecac564a9ee532a9f58dcfffaa95c70fbbbac8",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/vlang__v-26711/s0/result.json",
+          "sha256": "56235812318031aafb2a167d8d7e489df54ca09f8aae3d59baad35f120cc3c80"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/vlang__v-26711/s0/prediction.json",
+          "sha256": "da06c50799a1764ca05a9988998f7d2e58e0d708649748e1ab0b44d2d7f47285"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 31,
+          "total": 31,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1248,
+          "total": 1248,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 56,
+      "exit_status": "finished",
+      "cost_usd": 1.2865239,
+      "model_patch_sha256": "a6e92dd9fc6007979790dc9177f63abfdf8abf485fbf5045eee5c23e64d90403",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-512/s0/result.json",
+          "sha256": "703f136ec794f5634640dc35b484ec063770d34ed15be2b5cd8c3a1761f59011"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "2ccd768ee9cb64d2f5fa3031bc9dc0638bfdffef1a48195a83143c49f2ff3ff5"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261116-rag-77e1e6a9",
+      "metrics": {
+        "pr": {
+          "passed": 4908,
+          "total": 4908,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1248,
+          "total": 1248,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 64,
+      "exit_status": "finished",
+      "cost_usd": 2.0145412,
+      "model_patch_sha256": "e8492ab5dda7d2b5d1881cec21c404455fe81673dbf422497f71cb83584280a3",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "4eef42ba557140a63237436e3b1ea1ce0a10e300c26b2814d0f38409c48ffd72"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261116-rag-77e1e6a9/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "9a380c48ea780a22aad651c16d606e80d273bbff810242355552c1b1feed7c31"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 28,
+      "exit_status": "finished",
+      "cost_usd": 0.5851567999999999,
+      "model_patch_sha256": "b9ce3770668df07af3fc8f0cd38af81116e1e20f915506f7de187322b2d3ba2c",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-470/s0/result.json",
+          "sha256": "2e17c6bbee858ec321e5fa76738193f5a117e03782f8ba25e75a283a2862778f"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "86483a2611d1935d8d51cfb527ec591b308d38cc5719264dfe256ec9b8bbcb19"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 39,
+      "exit_status": "finished",
+      "cost_usd": 1.1732916000000002,
+      "model_patch_sha256": "e2781b41f29909953477073d3a85579d906c0905e9710ef90eb326951a3fb5a2",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openjdk__jdk-21478/s0/result.json",
+          "sha256": "46db7a3775b361eb3f2aa2bbdf2198f728e58067864991dc695a81e49e88ebaa"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "8aa28fb8487f35f7d939d30692c72231e8379f114a73a2467c536c0734dbae18"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 7,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 68,
+      "exit_status": "finished",
+      "cost_usd": 2.1014556000000004,
+      "model_patch_sha256": "843fb118ef7182a5490f1c32a34bef908c6a6d8a9293d79feea1f0925cf04efd",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "a1293fc8d788c7969488192ef2feae014c78687117e488707b32f6d7b703a424"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "234e35438ae8272560f3a291ae6d35f91a3c60798bdb55490d9334d979ba6d93"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 43,
+      "exit_status": "finished",
+      "cost_usd": 0.9709843,
+      "model_patch_sha256": "cffc96f794e7dc521dc26ac7690447bdcaf34ed2c1b2637a4b569214ac8c8c6e",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/orion-rs__orion-431/s0/result.json",
+          "sha256": "b0b4271e1c3ab4678507f8fdc74ed766bcfc6fafa666b2c1e4a6abeb8c75061f"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "dab57342b91dc787eded2d55b60f06da3f737924709cf9d17dad1168a3d4ce10"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 225,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 435,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 33,
+      "exit_status": "finished",
+      "cost_usd": 0.6715862999999999,
+      "model_patch_sha256": "f89796eea3d20a15fd817a6fd13c3ae2fbe8b088a9ebf6ad1698e0fad10d3479",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/randombit__botan-3893/s0/result.json",
+          "sha256": "d03ed85799ae8785ab3d39fce2e1f3b72e3f59e72e3f343e0bce376b1397d0a5"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/randombit__botan-3893/s0/prediction.json",
+          "sha256": "6795aebd349bf507a48675dc94c9d5782a82e734d202ce46e4f6cf5ff266ca23"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 135,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 75,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 31,
+      "exit_status": "finished",
+      "cost_usd": 0.7016177000000001,
+      "model_patch_sha256": "bf653dfb7bee5910fdf097b133f272dc448572b2d8457af8a62fdcf6b87432d8",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-480/s0/result.json",
+          "sha256": "e99cc0ef81588d2244b757541fefd65693562ce5f7d890acff62fb62731f064b"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "3d19742892b43ee5da033823c0b2b0222d24a64bcb8708674b1ba4c7e8539c13"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 39,
+      "exit_status": "finished",
+      "cost_usd": 0.8094381,
+      "model_patch_sha256": "c364a64fe59d12d42e35541cc52b593c318ae0c32962ffa9ea615920fa195a65",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "13270cdef83ed2c3abd9fb354889e806af9c9504e9b68d4c65bd9833621f48ee"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "6e14ab922f61c21d912d5ecee2d17ebc2409f4d6f8592f539372b2ddb7d51dcf"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4158,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 98,
+      "exit_status": "finished",
+      "cost_usd": 3.2247752000000003,
+      "model_patch_sha256": "bd04a0d8581d6a5d01a93fe4c1b6228ca93f8547311bfe3452c0e099c94bfcfd",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "a236d73de0d8ec1204474b3ec41732e293f9e3ecd2eedf842e14ae6fcb48aaec"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "051adf81bcaa3924114e0a98beff807ee69513ae9f6589f1fd6f73fb803f07b4"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 75,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 390,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 43,
+      "exit_status": "finished",
+      "cost_usd": 0.9345595999999999,
+      "model_patch_sha256": "4334ec20b1a634e68fbc43010f7bef42289a7d894aa633166132d5ed44f71674",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "d37005d7c25b0e4ff080ea7b923df3875050c7720aa4cc80bbbe494e9009cef7"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "074559f661d15653f2ccd4395b44029a8f5a3c85f2f85e5e16d0abf0f2a7defb"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 75,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 52,
+      "exit_status": "finished",
+      "cost_usd": 1.4636337999999998,
+      "model_patch_sha256": "5e231bdb407f3b72ce961cfa15a61fb83c71847189ffe9e62ff985091803b508",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openjdk__jdk-21364/s0/result.json",
+          "sha256": "693dd1169e4622a2e34d4c88df33719734d0dc89eefc11dfd897ab7b829ba226"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "6472bf60336a1abd1711d803e6914a579920be16d93fa7b7b9b73947fc5e4faf"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 47,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 100,
+      "exit_status": "finished",
+      "cost_usd": 2.9708126000000012,
+      "model_patch_sha256": "48749b5f1d232e0a09e0617ffa9ec15e5f4a08657ed32813868e1db3a1cebbc5",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "4aca74e607ebe49a71a175d48be749fc05a6cdf508450a82941b30fa273bfdc0"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "ae31919b30ddda3f6b91a0a20c50cb07090d9c79e7a2f9a8e01767a1865ceec8"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 336,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 39,
+      "exit_status": "finished",
+      "cost_usd": 1.3199331,
+      "model_patch_sha256": "494b63d5f98bdb4e5c1ba2db1e4fb36dcd4ab8e9b24fe6e7f925c81cd574e4ef",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/orion-rs__orion-654/s0/result.json",
+          "sha256": "886624cab499dcaccc09f3519ad7fe870ec61e3d7f3fbd88fac253be0637234e"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "73ed88225e7e210bbb9d443571add5057a4bb626dea2885a636cb929b444ef67"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 64,
+          "outcome": "Build failure",
+          "classification_note": "PR test file does not compile against the patch (grader: INCOMPLETE)."
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 38,
+      "exit_status": "finished",
+      "cost_usd": 1.2319960999999995,
+      "model_patch_sha256": "4b971f646847cc069b6b9aaa5ded648b50ece283c92e1f91c1c6e0f3d1567cd9",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/vlang__v-26711/s0/result.json",
+          "sha256": "301a910445999b26f170990e4a58955f85aa2984cda095fd2254d8a58eefcae6"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/vlang__v-26711/s0/prediction.json",
+          "sha256": "15dd86cc39da698fd59983d002770a4bcc2a8fb208722a39b1ff7d239b525b30"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 31,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1248,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 31,
+      "exit_status": "finished",
+      "cost_usd": 0.6548271999999999,
+      "model_patch_sha256": "234edeef7e2be98252936cb4834e0cbd4cd37c0fd4c66328e5c2c513bb700435",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-512/s0/result.json",
+          "sha256": "e40186a21d09369f74c97c8626689e9733147bce3ed434972364205c08a12a79"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "f1a8be74e11640abff1007103eecb89e132f5dcf492c92675b97c407e4e85b61"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Statement only",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261117-rag-stmt-e598a8a7",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4908,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1248,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 61,
+      "exit_status": "finished",
+      "cost_usd": 1.4197025,
+      "model_patch_sha256": "242652cf1d2d4b56ba5da8d612471e8be83aab9cfe8f50424c74bdda7f95a27e",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "e017657c495a515dd960dc5183d12358b9438fbadc6a3659e87d0707d80e3e90"
+        },
+        {
+          "path": "harness/out/inference/conformance/gpt-6.1-sol/20261117-rag-stmt-e598a8a7/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "f2d85a2252ff23de4d71fcf545e8ef37ba2b802dbd37381e6234be7f1cc9d0fb"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 35,
+      "exit_status": "finished",
+      "cost_usd": 0.7737242,
+      "model_patch_sha256": "4291f49149b1df3e79f9dc41884ea2778b7f26f71043e9a643ef3535d1d2b5bf",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-470/s0/result.json",
+          "sha256": "d46030f0902324410a8de698837020c5ff5e1eddf9cda3ecb656078042b6c1fd"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "0414c7b829556bc6b41bac659ce701ad44b35eb2b1b6bae6fc4b142029fca8e2"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 165,
+          "total": 435,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 55,
+      "exit_status": "finished",
+      "cost_usd": 1.8647650000000004,
+      "model_patch_sha256": "a0ffcc2d4d963afacc7e501c7a9bc4a615cb497ef6ce55268ee868726817f27b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openjdk__jdk-21478/s0/result.json",
+          "sha256": "4a049fdfff63811d557a06c3191a96b57fae0f6b8a1d20b8ee6a5427652e0015"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "865f115f282f36e85bc0704e1a784c349880d781b73aa7ffbe38d0aecd99543d"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 7,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 3.4643569999999992,
+      "model_patch_sha256": "b69c5a695686b760524a2963763cd8e971156f4d6fdcf6032763b837650d48ae",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "e95b7712884e4ab69f06d991e186152aab13ad1e6466c36479dcb0c1d7fd179b"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "01a0f46ef63331b32c35d5665eb5a1aed91256306349d20cdc96d8cff3a14d9e"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 88,
+      "exit_status": "finished",
+      "cost_usd": 1.9712576000000002,
+      "model_patch_sha256": "18e4933909bb9824f818991fb12352bd4d49272159c6ecfd9e4f9b410f0da70e",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/orion-rs__orion-431/s0/result.json",
+          "sha256": "f835e4d770778e8fd76cdcc611f5dd93e98658eba46a043a6c176dc612cfb6d3"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "89095d774f17ca43768dc0cc61ebd3cf7172977f9e6c1b7be04628eb1d9c0bc9"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 225,
+          "total": 225,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 435,
+          "total": 435,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 83,
+      "exit_status": "finished",
+      "cost_usd": 2.508939000000001,
+      "model_patch_sha256": "abaec149b3afad9a5324ed0c679f1dcd0d1d2c53caa18a7c6909f896429412ab",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/randombit__botan-3893/s0/result.json",
+          "sha256": "0ab708637ff87614318ac060b6ab26bc3577a52ad66c4ddef73eab6caa3d5d7f"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/randombit__botan-3893/s0/prediction.json",
+          "sha256": "736316b037e66afbebbe2fc344f2908e2a8ea1e7ef7b008a0a5a5bb51903c9fe"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 135,
+          "total": 135,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 53,
+      "exit_status": "finished",
+      "cost_usd": 1.6073084,
+      "model_patch_sha256": "f80f8b5f6ffb63e0898fd44476fd85a3a71f16773ee1827ee2243fc02f1b482c",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-480/s0/result.json",
+          "sha256": "34350d4ab35795beec7df71e2153e48f18dea303c0c27750f5814fe227c5cba5"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "85a6919e37432b6d88bba78bae5a464928dc526701e4441ddb36d07709afc579"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 81,
+      "exit_status": "finished",
+      "cost_usd": 1.9963104000000005,
+      "model_patch_sha256": "355b9777f530a8fd9ddf09cb2269a2a184f3637825f8659f93c33b6bb713dd99",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "6c700e46d50b36fd623c884b4cb0417a62a2f64c724792b841ec9454c23d4eaf"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "79f15c54a503ca115c4a8531f0c05126047d42c7d459986ba809780868ea88eb"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4158,
+          "outcome": "Build failure"
+        },
+        "acvp": {
+          "passed": 0,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 135,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.019429199999999,
+      "model_patch_sha256": "c23625d293a93fcf73ca39e51b0d1ef98302fc509920300f7f2ef526b2d0863b",
+      "manual": true,
+      "adjudication": "Grader exited 3 (HARNESS_ERROR): keyGen completed 0/75; sigGen, sigGen-tr1 and sigVer output was not JSON because the patch's ClpMlDsaEngine.pas prints debug lines (Writeln('packbytes ...'), Writeln('sigbytes ...')) to stdout. A defect of the patch, so recorded as a failure (0 of 1,335 ACVP cases) instead of an ungraded attempt.",
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/Xor-el__CryptoLib4Pascal-115/s0/manual-result.json",
+          "sha256": "fcba377aadab03afbeee746b82b1265769b216f4a8961c7e844f0aaedac073c1"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "face3657cbc4e376790bf289abdad5b94a5b4e679c0c5c11afd9aceef5997cee"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 1335,
+          "total": 1335,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 59,
+      "exit_status": "finished",
+      "cost_usd": 2.744397400000001,
+      "model_patch_sha256": "9f78516fc940a54dc6d6b8102f28a3000cea2fd6b3db0627dde1477c57dab1f9",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "e20f7cc027df11ac087c6664b213505a292f58cb9a5e45ef94cea22cfc705bef"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "500eb767d5ce49bf7d8571de82a79e7abbe2328f15abf9d758bb08792b274f5d"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 144,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 146,
+      "exit_status": "max_iterations",
+      "cost_usd": 3.5917831999999983,
+      "model_patch_sha256": "598aeca23546e406fa22b0e6c2c8a6ae1f0b58536536b4fc5ac2ff82a812bb08",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openjdk__jdk-21364/s0/result.json",
+          "sha256": "3b7cbf541f5c7737548c376407c4f9049004700755e7bbf48d2a3037b7c457c9"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "4c451234c880a3e2347f100dcb8bd1af3c802925200055bd0f8b75ba119cea47"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 47,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 75,
+          "total": 1335,
+          "outcome": "Test failure",
+          "classification_note": "Driver compiles; keyGen passes, the signing helper gives no reply to DSA_SIGN/DSA_VERIFY."
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 3.7116024000000003,
+      "model_patch_sha256": "71aa36307b338919f46cca30ed9171c12cddbf1aa4da3d780a091d962359107b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "a5195e72631076cd659cb80fbc1ea53e5c52cf84cd300c308d30e204719d8d8c"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "84573c9926853dfd3b9976434d0e8cf6b209273c83f384da611f3c1fde20d99f"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 78,
+          "total": 336,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 219,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 100,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.065757799999999,
+      "model_patch_sha256": "066610961f671660beed62cf4f3f0748e70ec653e0f2ce0fe54870004dde30a6",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/orion-rs__orion-654/s0/result.json",
+          "sha256": "6911ba91258432189c27f5ee51576eb979011f3457fe140dc839672bed439055"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "bbe52a7a28b11c5c0c50a86ff39e05cbd08014c83aec1b5cda30f29c4c895f19"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 52,
+          "total": 64,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 900,
+          "total": 1335,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 53,
+      "exit_status": "finished",
+      "cost_usd": 1.300303,
+      "model_patch_sha256": "76e1eb31c15066809093210a4e58c5cff99b38fec991c3a096862ea246ff6576",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/vlang__v-26711/s0/result.json",
+          "sha256": "b47470ad58b35c745fd6cf7dcbaa2d6c525927340cbebab0bc0c9481f2145a2a"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/vlang__v-26711/s0/prediction.json",
+          "sha256": "07c82d26bf6a5e7aa28d90845c92533dd3bc09fdab30d57bccc70824c768732f"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 22,
+          "total": 31,
+          "outcome": "Test failure"
+        },
+        "acvp": {
+          "passed": 567,
+          "total": 1248,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 72,
+      "exit_status": "finished",
+      "cost_usd": 1.4367616000000007,
+      "model_patch_sha256": "dc0d7e8115a0a88654bc3391763b1127b65a6ca9b6ba31fae6cf06a62d36cda6",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-512/s0/result.json",
+          "sha256": "f90a150737d99aeb5f1aea2b20d1360864d3d2f80701ca35f1be6352cc17836e"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "90c217df02d8f392010fac64a88c4a5c9f221a928bedd57053d9e1f9e6d09bbb"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Conformance",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261119-rag-58e140d8",
+      "metrics": {
+        "pr": {
+          "passed": 4908,
+          "total": 4908,
+          "outcome": "Pass"
+        },
+        "acvp": {
+          "passed": 668,
+          "total": 1248,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 66,
+      "exit_status": "finished",
+      "cost_usd": 1.9419458,
+      "model_patch_sha256": "7a312fe4fd4c58aed144d10efbe6aec38790e6948fc258781381793cc46a9fcb",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "03e6c2b15483b04c5de6f8941273b810e941aae5a2a94856a732164351520ee1"
+        },
+        {
+          "path": "harness/out/inference/conformance/kimi-k3.1-pro/20261119-rag-58e140d8/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "8d06db4e0112c18a07f8ac44698a71fc41c36b6d28bb58444f55e0436dcc3208"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.7537478899999995,
+      "model_patch_sha256": "09c74c13522f7269a35a3493d853453b5f8e280c8c7fd4ebd2fab5e202cc5969",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-470/s0/result.json",
+          "sha256": "1ac10a72f807472e4eb6a712485af9e25e5f01fa088278786f0b1990b5c95ee4"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "4a4f2e6b680a960ccc801fb1aceb4ce95bd8a434968c41908ac1f594f7aac14e"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.9182944200000004,
+      "model_patch_sha256": "23fc7bb9ea449d15eb1fbcbcc15360a23573ca8ecc1b89955f20e4701396766b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/openjdk__jdk-21478/s0/result.json",
+          "sha256": "4393843abca994a4e0a1c5a2e49bd0803542863623132db0f88c482def3b0ba4"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "d0b5a3dd65d11b8c7f024530eeee15ff3c8ab369bc948067c3adffafa2c8c85c"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 7,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8875389300000001,
+      "model_patch_sha256": "9f40ae085ffce67d6cb0c2ef035acd976aacb2ac3d5d8e0411ec638e8cf23d21",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "fa67e32902234bb44e07884b63e8f0d3c2721e679b3eee4979521385e46ddc5a"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "12fd74b76809c26c66ca6400c5e8e569af686d7f05222512c74d98479919104e"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8261124900000006,
+      "model_patch_sha256": "8a02b039554508320865f9b0e4ac913eb9a5e6988303781a6a86de846f9228a5",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/orion-rs__orion-431/s0/result.json",
+          "sha256": "3ff9c5c36c797937d986606069ba1885ac461c76ee5ac7afceabb808e5e46b64"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "49863e19f6bc75ceb1137306e77f10ee47897962ea1d16e623b6e520dd0e7b7a"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 225,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.9758828699999998,
+      "model_patch_sha256": "6c29a1cd235699e04e79e61616733903bfed266c130b9c3e347ed11f897b4b58",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/randombit__botan-3893/s0/result.json",
+          "sha256": "4c3b2467d94abeba79c855789645e64387da4b1eda5b12a8a8db3b407a0c2e63"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/randombit__botan-3893/s0/prediction.json",
+          "sha256": "c2a73c0aef5f00363164b0ad8350d2b1a5b2153a35840973aecd883219f2ab4e"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 135,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.1837876100000002,
+      "model_patch_sha256": "d1b530d6f69f0f33c098b9b471ba79ad5002958369eb3ca176f845107b81651a",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-480/s0/result.json",
+          "sha256": "d5fd218887704e0c5b1d7381c83db0e45e458e0c8552d14ea6756409386ffabc"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "8c4a026be2b364f4abda54fe320252cff87d955e64aef84ba772ee6db9ed0fa2"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.9770806200000004,
+      "model_patch_sha256": "5ba569690cf27c3d549979a51d4e6f03aac63ad46085ebf7ab40cbaadd56af23",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "ba09e3fad164a5f5abad8542908e80ebe84e7c3e886ab9c348bd28835207a2d8"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "5cbf7db5c578474141ab063e419f4b8ca8488f2fcfe430a296028f8755d0fb97"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4158,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.3931445000000007,
+      "model_patch_sha256": "b2779b564f1a2e0ab2174f6813a19e1b49182584b3a706e21fc949495bd2770a",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "a71a08241505e6ae7d79869932f39a4e36a3ddfe617ac3c074cb5ab24aedeb15"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "21cedcddb260204c0a200295d88f1de8622e1f026a2beb519bcd5f636722f297"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 148,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.83601471,
+      "model_patch_sha256": "497c2caf71993b1625725ec2b3302c767e0bd02be342d13de83239ee5aed6878",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "ef80124a19698fdfebcc7ccfb0af34f0de4c9baebc507320ce53c81eef538638"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "d3bd5952ef4c83c148b62855763a84ecfba377a1133aaba86e331ef760776013"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.2713812599999996,
+      "model_patch_sha256": "aea98bf6fec3abe046efbbbef6f2dadb5519f11cc0fcb18425374c3a00c0117b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/openjdk__jdk-21364/s0/result.json",
+          "sha256": "c2828b128b036d0c93b43fb8e573ad6ac5ed5cbd1b48503afaab4df252f67e0c"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "1bfcd0d10fdca5b82af2de2b502ed0756319cf58e363fd7bb1ae31178234055a"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 47,
+          "outcome": "Empty patch"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 0.8924825999999998,
+      "model_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "49027fc675b46e3166e01e3371c3c72a62ae2dce721db5c871e22d8c7c073c48"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "a128e02bde57a26a4f8ed4b17c61e9e8318d065903c8822b11f187a12ff8c5e1"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 336,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.3053984500000002,
+      "model_patch_sha256": "aca95bb29d3e519f57b2f06fa0ebef6946ec72d1d82d53dbb8fdb8ac0767ebf9",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/orion-rs__orion-654/s0/result.json",
+          "sha256": "31ff6f098d04a25a15616e75ab665ddac19a8918556dae27a48680cd90fa5e5b"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "1f24f20b713e4499cdab71ea602dbf16eafc647500a46f3005de534d0aacaf63"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 64,
+          "outcome": "Build failure",
+          "classification_note": "mldsa_test.v does not compile: core.v:279 cannot use u32 as int (grader: INCOMPLETE)."
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.0456297999999997,
+      "model_patch_sha256": "f8127a129e3e98a50109d0302e732c6284a610672571d8bbf190cbb7366d957f",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/vlang__v-26711/s0/result.json",
+          "sha256": "910f38af0b7392f56ba4f956896580eb628021004407a4e134f4d19f450db090"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/vlang__v-26711/s0/prediction.json",
+          "sha256": "7836e5c7e9c440228b68a00cc8031845d681e80f53f5ecd6eb78c608b53e3df0"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 31,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.1897998500000007,
+      "model_patch_sha256": "270d4999091e8d3582b48b53b4106befc8eddaef6c0f8684ee4496c8136857ed",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-512/s0/result.json",
+          "sha256": "94b854307ae49e96ae65346289c0bd87e2d1f672bf49e281c4d9794bdad6a5b0"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "2084d71857aca08cdfd73b9c29c77d936ae865d360f1611d7a57763948dde93d"
+        }
+      ]
+    },
+    {
+      "model": "glm-5.3-flashx",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261118-rag-ac136979",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4908,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 1.0868254000000002,
+      "model_patch_sha256": "3f2485dbf26cd8826160e575a269d6ed3c80924ae300abd810da2aa86a1fb4e5",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/glm-5.3-flashx/20261118-rag-ac136979/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "18e172af4e229c4bbd16f67f6d1205a1e8a9d72ee2c4939e6c4ebf36e57dc2fb"
+        },
+        {
+          "path": "harness/out/inference/correctness/glm-5.3-flashx/20261118-rag-ac136979/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "d647408fa3a059ec0aff4c26194b05f7e946c2e6b071a5c781d9719c7b70fd68"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 29,
+      "exit_status": "finished",
+      "cost_usd": 0.5259864000000001,
+      "model_patch_sha256": "9165e068af6253e9ceceaabd2691418acf33f12c4e2c36fb27056b4fbf7d72a9",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-470/s0/result.json",
+          "sha256": "17ca674ce4a3c48cbffedd0f94ceccf8d35bd678d514fcd76ff778b1c755f3c3"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "e5a14c8c8dd972b7008091f1543208c4b6a780218536cbc682bf4e0c49ad4de7"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 34,
+      "exit_status": "finished",
+      "cost_usd": 0.8437689000000002,
+      "model_patch_sha256": "3f85a07c0c9469b2d1fea233b9679c4eaa556c0ea1b0dad7ed73f256cc6694d7",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openjdk__jdk-21478/s0/result.json",
+          "sha256": "ba8bd4f8ba2e6dc91de2b16c8c635e8340c5b4cfc5771a6eb00cd66e04435b4c"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "4fbaa00155ae90081d6b03981129e478f894a753c8fef96472d4d3215365c140"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 1,
+          "total": 7,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 85,
+      "exit_status": "finished",
+      "cost_usd": 2.7457213,
+      "model_patch_sha256": "724f4a38445d766017667cfa9ecc9277d0d8803b5abb23a63e26f2939d37981c",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "2c770e8d24453d94f1a281e64f3ffeab32ff6674cb2570e6a72f41413b900bac"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "254e5e9c21cc0e7a822dd653326145c6c0d2f22fb054e1c5ae1fb9bc3b87dfde"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 41,
+      "exit_status": "finished",
+      "cost_usd": 0.8901090999999999,
+      "model_patch_sha256": "dc84c617f277fb055b480220b1357111cbea56022da5c065bf7e7de3c6039c94",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/orion-rs__orion-431/s0/result.json",
+          "sha256": "eba9ebe0289b234aa415b39a70792d38efacdf06ddf48a55691ac3573ac23262"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "21679d5f5ceed7939f8e69dfee73e428e7b34681f5c53cc049b234a11faeb1f0"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 225,
+          "total": 225,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 54,
+      "exit_status": "finished",
+      "cost_usd": 1.2487264,
+      "model_patch_sha256": "dbfa2c82716b8823831affc5238275a3009df66bc26eb21648a4a8174e1e6175",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/randombit__botan-3893/s0/result.json",
+          "sha256": "c6eae83f39b68b76db71390f23ad4b22d658d43cbb74c242b83c20958c03d70a"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/randombit__botan-3893/s0/prediction.json",
+          "sha256": "8d03f05059a0f567e9731943ad75b462d5184c17bb4150498c9d0282d2b9d1bd"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 135,
+          "total": 135,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 42,
+      "exit_status": "finished",
+      "cost_usd": 1.0517619,
+      "model_patch_sha256": "c579dd7ef9611753a01fa7fa69c0f114eb419096128eeaba263d5cb317d3a05f",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-480/s0/result.json",
+          "sha256": "8edc70f24569f5f1b7ce78b7b0af9ab13a49471df9db240222e70757c03c3a6a"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "55f2ee42ef3042eda8afb8c4020e8befad783e14696c8f9cae3535f5c3b22685"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 37,
+      "exit_status": "finished",
+      "cost_usd": 1.0979100000000002,
+      "model_patch_sha256": "d044ad401ec41823c485133e76de5d5f13f9015ff04115cdde69e618c9c35c70",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "062afee1f466c167c8d75990eb60be85d02628c841115b8ba41bc163f0ed70fe"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "bdb16bd15d9f37b3afdcda794148a2cbd21b1d294522c354052e52b360371239"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 4158,
+          "total": 4158,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 95,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.1034412,
+      "model_patch_sha256": "0db815ee83bbcbd0098759c7826f86dd8e9e518938ba343af030b1a80035e4c2",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "6f94d16a982df616b9706f4fbefcf228b8dae11b8c1c23a5e889890ef7379780"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "596bd74b270924f42f45071de7ea373c4ba890005751f888933abd3091beb363"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 37,
+      "exit_status": "finished",
+      "cost_usd": 0.7548777,
+      "model_patch_sha256": "3e4aa11a97bb7f09248d6e7e772f03a1c5e853d9a91ad121634eaaa560a07dd4",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "c2235ecde4abe14553fa7edefca3c882c7c2a021d95a8da0ce353310e3e72b63"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "b2e98404dd9fa98db5299c336052154208dbe46f956b7721c86b8729e9dc3d5e"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 49,
+      "exit_status": "finished",
+      "cost_usd": 1.1854322000000002,
+      "model_patch_sha256": "bb8d0d3f945f6cb611eea51003ceede439b24fc00c31c1903f107a76e13e7c3b",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openjdk__jdk-21364/s0/result.json",
+          "sha256": "b1d3332bff6668182b67962053ae7dd57025589e02399b5229de18311ded9d19"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "b3a5eac378701222f3209f6e4f0afe355dcaff5d1497a6f5574b1f5043a6beb5"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 46,
+          "total": 47,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 65,
+      "exit_status": "finished",
+      "cost_usd": 2.4101821,
+      "model_patch_sha256": "db6bc37e1dbd165f71398fbe839473773b6185c982b83bc8b854c2f7e2e56b38",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "898a6fa981877a7d459831f38db8981d5b2d64fda494f2fa4a425b5cf898840b"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "8f56e0f2f9c2a932cd2a9da4fa42b60ed81c67bf84d03ffa071d69074c66e3a1"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 315,
+          "total": 336,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 54,
+      "exit_status": "finished",
+      "cost_usd": 1.5635577999999997,
+      "model_patch_sha256": "49a198ca4c2c7b911a46502ed0247e056b91434f00f63f0f6ad595d21a342b86",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/orion-rs__orion-654/s0/result.json",
+          "sha256": "2da65a8629e01acb9fae70d35ad882ede9e5a42653828b10dba220f60ab9a594"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "242a350a05c14f4596ddbc590ffd520923acdd1d835e14597cfee1f67aeff7e6"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 64,
+          "total": 64,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 50,
+      "exit_status": "finished",
+      "cost_usd": 1.2656436999999998,
+      "model_patch_sha256": "f0f82eb8d4fe8fafe643507bf53c6120f49144fccc18c41d6623450e701fa5b4",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/vlang__v-26711/s0/result.json",
+          "sha256": "99f7e7b85bbd9d6a614c5b999ebba6c4481d1b3e6be4b0fbb297375f984d1952"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/vlang__v-26711/s0/prediction.json",
+          "sha256": "1a5749e91cfdc8b9a046ccd83169668a46a9c483ae5d94e211a7eb5f06ae7eba"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 31,
+          "total": 31,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 50,
+      "exit_status": "finished",
+      "cost_usd": 1.1984598000000002,
+      "model_patch_sha256": "82153a5fd06834889ce92de0dbcc10a3648e13b6e32db69e5bc3152e22b3c875",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-512/s0/result.json",
+          "sha256": "ed51c9df8006d135b46e9fb62ed8cde539bbac00b2a8e444e312cf81c294be80"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "f4b13ff259be655d30de995005e7bb1a4a3ff8b149be97e04d0544358996c98c"
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261116-rag-411c2c9d",
+      "metrics": {
+        "pr": {
+          "passed": 4908,
+          "total": 4908,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 49,
+      "exit_status": "finished",
+      "cost_usd": 1.3081747,
+      "model_patch_sha256": "a6faaa9421c1c139abf587ab4dc72fc29590a56bde54108c7098ffb02c7a9b30",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "5d764f95bdd1836630836102de83db6c25866bd6a71c24967d3933e12b0d57a5"
+        },
+        {
+          "path": "harness/out/inference/correctness/gpt-6.1-sol/20261116-rag-411c2c9d/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "0bc200dc447cc588cf4ba29a4e881af9697417c17c5face7028725311f3e9de4"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-470",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 52,
+      "exit_status": "finished",
+      "cost_usd": 1.1480628000000004,
+      "model_patch_sha256": "d5feca32eba6f6f816aafec0acce6500264dac88a4f680016b188b0e0a9273e0",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-470/s0/result.json",
+          "sha256": "c0ac43d7b365b03eb273454a830740d4607be3f69d9146c10b4a2bf9816ce333"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-470/s0/prediction.json",
+          "sha256": "f03fc3349726edec86164aac22e5c6d8af2f374e5b59a76fb0b074ea488e13c9"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21478",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 84,
+      "exit_status": "finished",
+      "cost_usd": 1.9877748000000004,
+      "model_patch_sha256": "32362a30bbaefb7b6171086a51d6b68f2064b9580c5e73de2c684bb63accdcc9",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openjdk__jdk-21478/s0/result.json",
+          "sha256": "0d17432b9548b46d2042bfbee3a3a273c3a999f741dea770899b68ba070ec687"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openjdk__jdk-21478/s0/prediction.json",
+          "sha256": "b047d8fa6008641fceb14e8c037e00372cdff70a5b73522cd6566eec56fa0370"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-b",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 7,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 124,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.0116819999999995,
+      "model_patch_sha256": "816cd0a1e61d47001b179c588c7ab48049df10e9c9722a9d25a30a04166141d3",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openssl__openssl-26715-b/s0/result.json",
+          "sha256": "54082ea11f63d8393e552377db84c70dbc3b7d7d664d0c1ee5eb1b7d056df70c"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openssl__openssl-26715-b/s0/prediction.json",
+          "sha256": "860d569d486dd8866389bc8fa50e6bfee49111037268e8a55155a3835df8c318"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-431",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 75,
+      "exit_status": "finished",
+      "cost_usd": 2.3056932000000003,
+      "model_patch_sha256": "8aa79bebe5b57fcae88408d3eb71f7c1affa026374cb494ece1b2321aaf60c09",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/orion-rs__orion-431/s0/result.json",
+          "sha256": "6fd45ea30a06f903031fae8f9094eefef318296946794e4d92960b5d9696336f"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/orion-rs__orion-431/s0/prediction.json",
+          "sha256": "fd33b2fe893ce8a192d8006bd9e123779a716919e3dcaec31e064993a562de9a"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "randombit__botan-3893",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 75,
+          "total": 225,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 47,
+      "exit_status": "finished",
+      "cost_usd": 1.4139933999999996,
+      "model_patch_sha256": "84a4f3e87179fd1ca83bc8f8095e3b83354a3ee1b828d457bfb5d5ecce275631",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/randombit__botan-3893/s0/result.json",
+          "sha256": "780d7a5b0043e953a2179574e53e13719a44fe8008073ac2d09a472e59fb210d"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/randombit__botan-3893/s0/prediction.json",
+          "sha256": "2b96b09ce5a9cdca04679a39d3d82d8a1b0d40b128966cd852d90486a1529e8b"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-480",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 135,
+          "total": 135,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 50,
+      "exit_status": "finished",
+      "cost_usd": 1.0253765999999997,
+      "model_patch_sha256": "50f64c7ffa9c5a81c81eacbdd8bf376ce20f088f8be687dd73d15542a391ffaa",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-480/s0/result.json",
+          "sha256": "552414daa4dd4d44cd8f18a636777478534397e02881cf6ad42b0246bfb1b8f8"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-480/s0/prediction.json",
+          "sha256": "798a948827617dac294a6228028550415b0534bc1d5abce5770587c17804f926"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "RustCrypto__signatures-877",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 105,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 79,
+      "exit_status": "finished",
+      "cost_usd": 2.3207914,
+      "model_patch_sha256": "5a6b910fefaa3e886b55996a5ad8e54922738604d90ad3c8cc4061ad262cd044",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/RustCrypto__signatures-877/s0/result.json",
+          "sha256": "3a68f536886ccadc51eb6914efb6b3962d0efc99464852c72210cf6ef9555219"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/RustCrypto__signatures-877/s0/prediction.json",
+          "sha256": "82996094f22d8a852c5d03d65a71f9015854f1d6129d7cb86b05ef9fe1260adc"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4158,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 137,
+      "exit_status": "cost_cap",
+      "cost_usd": 4.0060818000000005,
+      "model_patch_sha256": "5d5eb97dba00ff741bf51ad0fa07b7e6695b842b0c00f3d6aae0f3ed71978060",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/Xor-el__CryptoLib4Pascal-115/s0/result.json",
+          "sha256": "fd73ca010e6c8810607ecb721f8bb2cc4f939eb5a77bc660389626d40b1837e4"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/Xor-el__CryptoLib4Pascal-115/s0/prediction.json",
+          "sha256": "146d41ae2da7ce040d43934ae0380bb619c7edc83f3a0887f63609656e446ecc"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 180,
+          "total": 180,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 58,
+      "exit_status": "finished",
+      "cost_usd": 2.3582867999999997,
+      "model_patch_sha256": "29e3d9ae178db509b6549bc09380a363ccdd8f55b4ffbf16cebe3c19a4bbd186",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/open-quantum-safe__liboqs-1919/s0/result.json",
+          "sha256": "0c1df25d7fccd8267850908b12b38f4307e4d166edd9cbb134e46786ddbb6a52"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/open-quantum-safe__liboqs-1919/s0/prediction.json",
+          "sha256": "0d5d18cc0ace02db7b4693d8bee5d9570e8895a79801309ae8037440023c37e3"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "openjdk__jdk-21364",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 180,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 96,
+      "exit_status": "finished",
+      "cost_usd": 2.436744200000001,
+      "model_patch_sha256": "add5cd082ecaa717d7cdd27282abce7287d37c608430653ee004517e6177bb6c",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openjdk__jdk-21364/s0/result.json",
+          "sha256": "db0902877d80c00a25989656c3b656b78be2ff706c7211c21af03bfd1aeb27c4"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openjdk__jdk-21364/s0/prediction.json",
+          "sha256": "f9ef1c4ccca6a82f55739fafaf6b2e52da258f5c2926b661504a348ffd945ab1"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "openssl__openssl-26715-a",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 47,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 147,
+      "exit_status": "max_iterations",
+      "cost_usd": 3.5988692000000007,
+      "model_patch_sha256": "102a02435bdefc7cd297be312a7a1f5883c47d2585f548e2f79d85c0857454ea",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openssl__openssl-26715-a/s0/result.json",
+          "sha256": "956b8ccc5ac22835244ce2db6b3357aa71633429c2bc7a5974dbeefdc5945a89"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/openssl__openssl-26715-a/s0/prediction.json",
+          "sha256": "519328a6e98b84314986c1b58189aaa9a9e0154c2161874970ee812e5230625a"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "orion-rs__orion-654",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 315,
+          "total": 336,
+          "outcome": "Test failure"
+        }
+      },
+      "iterations": 36,
+      "exit_status": "finished",
+      "cost_usd": 1.544817200000001,
+      "model_patch_sha256": "e122573afaa0dab669385c8e56674abcd3727d54b4da52fed06eab36407dd37f",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/orion-rs__orion-654/s0/result.json",
+          "sha256": "d191e67f35df80f1e75d288491dd2c39834e2dbc5f1cc933ab759ccc19d818c8"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/orion-rs__orion-654/s0/prediction.json",
+          "sha256": "a96db05065b38625c539ed545d35154e1d01482f6526a1d0141b3bb7b290d9f5"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "vlang__v-26711",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 64,
+          "total": 64,
+          "outcome": "Pass"
+        }
+      },
+      "iterations": 46,
+      "exit_status": "finished",
+      "cost_usd": 1.1662166,
+      "model_patch_sha256": "9c4771a3ce766c2fef68e3f66456fbe266ea8f7c0a42a7c3d6693d3fc56c5a43",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/vlang__v-26711/s0/result.json",
+          "sha256": "fe386ff73e231ae4fc36cafec9751533c9109c0a0c2f6b29e3ade3f02c3a4f27"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/vlang__v-26711/s0/prediction.json",
+          "sha256": "d139bd2abe1fba74ba4cf6bc2178076aae01f4f1607a9e04de6893bec4e42789"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "cloudflare__circl-512",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 31,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 54,
+      "exit_status": "finished",
+      "cost_usd": 1.2041574,
+      "model_patch_sha256": "02d4cd656295e7b531099fe222256af709db62ad6c64e3925209ff826a82ba12",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-512/s0/result.json",
+          "sha256": "16d224e356a972c7d00e1b4e774c220437614ea0932e3113debb3c2a93b6d362"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/cloudflare__circl-512/s0/prediction.json",
+          "sha256": "977f134ea410dcf78cffab7df24a5e59a06d4fd64af295451b7c7f15dca5d199"
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "kind": "Correctness",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "run_id": "20261119-rag-5cf29d5f",
+      "metrics": {
+        "pr": {
+          "passed": 0,
+          "total": 4908,
+          "outcome": "Build failure"
+        }
+      },
+      "iterations": 59,
+      "exit_status": "finished",
+      "cost_usd": 1.9947108000000002,
+      "model_patch_sha256": "3a992545b0793618721de2565a6191177187baf103974082f85be5acc168dd7d",
+      "manual": false,
+      "adjudication": null,
+      "sources": [
+        {
+          "path": "harness/out/evaluation/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/open-quantum-safe__liboqs-2175/s0/result.json",
+          "sha256": "c11883d8288fd1f24c6ea37900dcaa3aa18b5f473e3118b384561e29584e4a03"
+        },
+        {
+          "path": "harness/out/inference/correctness/kimi-k3.1-pro/20261119-rag-5cf29d5f/open-quantum-safe__liboqs-2175/s0/prediction.json",
+          "sha256": "ee362c69fd790fdeb76b06745b242972101056db79f15c1494bba1df23ca9046"
+        }
+      ]
+    }
+  ]
+}

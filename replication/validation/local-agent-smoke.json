@@ -1,0 +1,68 @@
+{
+  "exit_status": "finished",
+  "iterations": 3,
+  "patch_has_marker": true,
+  "patch_files": 1,
+  "patch_paths": [
+    "a/PQCBENCH_OFFLINE_CHECK.txt"
+  ],
+  "tool_calls": [
+    "terminal",
+    "spec_search",
+    "finish"
+  ],
+  "spec_request": {
+    "query": "SLH-DSA WOTS+ chain function",
+    "k": 2,
+    "docs": [
+      "FIPS-203-ML-KEM-final"
+    ],
+    "image": true
+  },
+  "spec_logged": 1,
+  "images_sent_to_model": 0,
+  "image_url_chars": [],
+  "captions": [
+    "[1/1] FIPS-203-ML-KEM-final page 28\n\nAlgorithm 5 chain"
+  ],
+  "gateway_usd": 0.03,
+  "prompt_tokens": 3000,
+  "system_prompt_sent": true,
+  "model_forced": "openai/gpt-6.1-sol",
+  "timings": {
+    "agent_image_build": {
+      "started_at": "2026-11-20T22:55:06.341180+00:00",
+      "seconds": 104.462,
+      "ok": true
+    },
+    "network_start": {
+      "started_at": "2026-11-20T22:57:01.108487+00:00",
+      "seconds": 1.773,
+      "ok": true
+    },
+    "agent_start": {
+      "started_at": "2026-11-20T22:57:02.881918+00:00",
+      "seconds": 14.228,
+      "ok": true
+    },
+    "snapshot": {
+      "started_at": "2026-11-20T22:57:17.109500+00:00",
+      "seconds": 3.262,
+      "ok": true
+    },
+    "agent_run": {
+      "started_at": "2026-11-20T22:57:20.780735+00:00",
+      "seconds": 2.492,
+      "ok": true
+    },
+    "patch_extract": {
+      "started_at": "2026-11-20T22:57:23.273095+00:00",
+      "seconds": 0.228,
+      "ok": true
+    }
+  },
+  "llm_log_bytes": 113066,
+  "left_behind": [],
+  "paid_api_calls": 0,
+  "usage_cost_fields_are_synthetic": true
+}

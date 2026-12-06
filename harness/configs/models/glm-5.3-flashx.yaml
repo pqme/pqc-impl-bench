@@ -1,0 +1,18 @@
+# z-ai/glm-5.3-flashx (OpenRouter). First-party Z.AI endpoint, fp8 serving ($0.37/$1.25); its only OpenRouter endpoint.
+# Prices checked on OpenRouter's endpoints API on 2026-11-18; USD per million tokens.
+# Reasoning effort is high, unlike the other models (medium), as chosen for GLM.
+name: glm-5.3-flashx
+litellm_model: openrouter/z-ai/glm-5.3-flashx
+provider:
+  only: [z-ai/fp8]
+  allow_fallbacks: false
+  require_parameters: true
+pricing:
+  input_per_mtok: 0.37
+  output_per_mtok: 1.25
+  cache_read_per_mtok: 0.075
+input_modalities: [text, image]
+context_tokens: 1048576
+released: 2026-09-18
+temperature: null   # provider default; recorded in run.json
+reasoning_effort: high

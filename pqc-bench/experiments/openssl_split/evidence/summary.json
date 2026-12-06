@@ -1,0 +1,36 @@
+[
+  {
+    "instance_id": "openssl__openssl-26715-a",
+    "phases": {
+      "R1": {
+        "NOT_RUN": 47
+      },
+      "R2": {
+        "NOT_RUN": 47
+      },
+      "R3": {
+        "PASSED": 47
+      }
+    },
+    "acvp_status": "PASSED",
+    "acvp_passed": 615,
+    "acvp_total": 615
+  },
+  {
+    "instance_id": "openssl__openssl-26715-b",
+    "phases": {
+      "R1": {
+        "NOT_RUN": 7
+      },
+      "R2": {
+        "NOT_RUN": 7
+      },
+      "R3": {
+        "PASSED": 7
+      }
+    },
+    "acvp_status": "PASSED",
+    "acvp_passed": 435,
+    "acvp_total": 435
+  }
+]

@@ -1,0 +1,599 @@
+=== ["git", "rev-parse", "HEAD"] ===
+9265f5c2b6c04cd17da6b6769c605d7da83d34f2
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+76db47d736cd7db4e7c2ea47a0f79dc1e19a0ccc1bc36192dcc90078572e5469  /tmp/test.patch
+8ca21d792f8231190b47d6cf5d1fe660bfd4e877071e21b5828e572c94bb9413  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["sha256sum", "ml-dsa/tests/key-gen.rs"] ===
+615808c1e6c9005453396838fe4f7f2778bd0f6fef9fb82d6468d3e727491684  ml-dsa/tests/key-gen.rs
+
+=== ["sha256sum", "ml-dsa/tests/key-gen.json"] ===
+2313cda283d8e7ebd196c04a211c30fd9c471f99ae7e1af844e75683071a4043  ml-dsa/tests/key-gen.json
+
+=== ["sha256sum", "ml-dsa/tests/sig-gen.rs"] ===
+956656698eaaec27e39f665384f47fbf7eeb02c3b8a579ea21800a32ef4221bf  ml-dsa/tests/sig-gen.rs
+
+=== ["sha256sum", "ml-dsa/tests/sig-gen.json"] ===
+f4004278e7dcf0ddaaad3dcef06dd2445ec8b488e546cc376e1b9bcdfd9802de  ml-dsa/tests/sig-gen.json
+
+=== ["sha256sum", "ml-dsa/tests/sig-ver.rs"] ===
+01ec1c3acfa8d91af19d863f6039869b9db60fa3be9aa5cb87408fd6b040d467  ml-dsa/tests/sig-ver.rs
+
+=== ["sha256sum", "ml-dsa/tests/sig-ver.json"] ===
+033a8b8a5f45d7a9b158b493efa5502a1fa697b00ee66037e11d84d5a30ab93a  ml-dsa/tests/sig-ver.json
+
+=== ["git", "apply", "--check", "/tmp/pqc-reporting.patch"] ===
+
+=== ["git", "apply", "/tmp/pqc-reporting.patch"] ===
+
+=== ["cargo", "fetch"] ===
+ Downloading crates ...
+  Downloaded wasi v0.11.0+wasi-snapshot-preview1
+  Downloaded windows-targets v0.52.4
+  Downloaded serdect v0.3.0-rc.0
+  Downloaded winapi-util v0.1.6
+  Downloaded hermit-abi v0.3.9
+  Downloaded crunchy v0.2.2
+  Downloaded serde_bytes v0.11.14
+  Downloaded redox_syscall v0.4.1
+  Downloaded wasm-bindgen-macro v0.2.92
+  Downloaded wasm-bindgen-shared v0.2.92
+  Downloaded wasm-bindgen-macro-support v0.2.92
+  Downloaded wasm-bindgen-backend v0.2.92
+  Downloaded bitflags v1.3.2
+  Downloaded js-sys v0.3.69
+  Downloaded bumpalo v3.15.4
+  Downloaded wasm-bindgen v0.2.92
+  Downloaded windows_x86_64_gnullvm v0.52.4
+  Downloaded windows_aarch64_gnullvm v0.52.4
+  Downloaded web-sys v0.3.69
+  Downloaded windows_x86_64_msvc v0.52.4
+  Downloaded windows_x86_64_gnu v0.52.4
+  Downloaded windows_aarch64_msvc v0.52.4
+  Downloaded windows_i686_gnu v0.52.4
+  Downloaded windows_i686_msvc v0.52.4
+  Downloaded winapi v0.3.9
+  Downloaded windows-sys v0.52.0
+  Downloaded winapi-x86_64-pc-windows-gnu v0.4.0
+  Downloaded winapi-i686-pc-windows-gnu v0.4.0
+
+=== ["sha256sum", "Cargo.lock"] ===
+f29a21a79a4601f5f811154310a2b32fae78fc4b35ebf244dbf1b8266d2effed  Cargo.lock
+
+=== ["bash", "-c", "cargo test --offline -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast --no-run"] ===
+   Compiling rand_core v0.6.4
+   Compiling signature v2.3.0-pre.4
+   Compiling ml-dsa v0.1.0-pre (/repo/ml-dsa)
+error[E0432]: unresolved import `serde`
+  --> ml-dsa/tests/sig-gen.rs:50:9
+   |
+50 |     use serde::{Deserialize, Serialize};
+   |         ^^^^^ use of unresolved module or unlinked crate `serde`
+   |
+   = help: if you wanted to use a crate named `serde`, use `cargo add serde` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `hybrid_array`
+ --> ml-dsa/tests/key-gen.rs:3:5
+  |
+3 | use hybrid_array::Array;
+  |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `hybrid_array`
+  |
+  = help: if you wanted to use a crate named `hybrid_array`, use `cargo add hybrid_array` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `serde`
+  --> ml-dsa/tests/sig-ver.rs:49:9
+   |
+49 |     use serde::{Deserialize, Serialize};
+   |         ^^^^^ use of unresolved module or unlinked crate `serde`
+   |
+   = help: if you wanted to use a crate named `serde`, use `cargo add serde` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `serde`
+  --> ml-dsa/tests/key-gen.rs:53:9
+   |
+53 |     use serde::{Deserialize, Serialize};
+   |         ^^^^^ use of unresolved module or unlinked crate `serde`
+   |
+   = help: if you wanted to use a crate named `serde`, use `cargo add serde` to add it to your `Cargo.toml`
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:54:11
+   |
+54 |         #[serde(rename = "testGroups")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:53:11
+   |
+53 |         #[serde(rename = "testGroups")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:57:11
+   |
+57 |         #[serde(rename = "testGroups")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:60:11
+   |
+60 |         #[serde(rename = "tgId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:63:11
+   |
+63 |         #[serde(rename = "tgId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:59:11
+   |
+59 |         #[serde(rename = "tgId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:66:11
+   |
+66 |         #[serde(rename = "parameterSet")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:62:11
+   |
+62 |         #[serde(rename = "parameterSet")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:63:11
+   |
+63 |         #[serde(rename = "parameterSet")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:74:11
+   |
+74 |         #[serde(rename = "ML-DSA-44")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:65:11
+   |
+65 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:73:11
+   |
+73 |         #[serde(rename = "ML-DSA-44")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:77:11
+   |
+77 |         #[serde(rename = "ML-DSA-65")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:73:11
+   |
+73 |         #[serde(rename = "ML-DSA-44")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:76:11
+   |
+76 |         #[serde(rename = "ML-DSA-65")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:76:11
+   |
+76 |         #[serde(rename = "ML-DSA-65")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:80:11
+   |
+80 |         #[serde(rename = "ML-DSA-87")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:79:11
+   |
+79 |         #[serde(rename = "ML-DSA-87")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:86:11
+   |
+86 |         #[serde(rename = "tcId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:79:11
+   |
+79 |         #[serde(rename = "ML-DSA-87")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:85:11
+   |
+85 |         #[serde(rename = "tcId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:89:11
+   |
+89 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:85:11
+   |
+85 |         #[serde(rename = "tcId")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:88:11
+   |
+88 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:92:11
+   |
+92 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:88:11
+   |
+88 |         #[serde(rename = "testPassed")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:91:11
+   |
+91 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/key-gen.rs:95:11
+   |
+95 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:93:11
+   |
+93 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:94:11
+   |
+94 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-gen.rs:97:11
+   |
+97 |         #[serde(default, with = "hex::serde")]
+   |           ^^^^^
+
+error: cannot find attribute `serde` in this scope
+  --> ml-dsa/tests/sig-ver.rs:96:11
+   |
+96 |         #[serde(with = "hex::serde")]
+   |           ^^^^^
+
+error[E0425]: cannot find type `MlDsa44` in this scope
+  --> ml-dsa/tests/sig-ver.rs:21:57
+   |
+21 |                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tg, tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa44`; try using the variant's enum
+   |
+21 -                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tg, tc),
+21 +                 acvp::ParameterSet::MlDsa44 => verify::<crate::acvp::ParameterSet>(&tg, tc),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_ver<MlDsa44>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa65` in this scope
+  --> ml-dsa/tests/sig-ver.rs:22:57
+   |
+22 |                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tg, tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa65`; try using the variant's enum
+   |
+22 -                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tg, tc),
+22 +                 acvp::ParameterSet::MlDsa65 => verify::<crate::acvp::ParameterSet>(&tg, tc),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_ver<MlDsa65>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa87` in this scope
+  --> ml-dsa/tests/sig-ver.rs:23:57
+   |
+23 |                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tg, tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa87`; try using the variant's enum
+   |
+23 -                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tg, tc),
+23 +                 acvp::ParameterSet::MlDsa87 => verify::<crate::acvp::ParameterSet>(&tg, tc),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_ver<MlDsa87>() {
+   |                +++++++++
+
+error[E0405]: cannot find trait `MlDsaParams` in this scope
+  --> ml-dsa/tests/sig-ver.rs:32:14
+   |
+32 | fn verify<P: MlDsaParams>(tg: &acvp::TestGroup, tc: &acvp::TestCase) {
+   |              ^^^^^^^^^^^ not found in this scope
+
+warning: unused import: `ml_dsa::*`
+ --> ml-dsa/tests/sig-ver.rs:1:5
+  |
+1 | use ml_dsa::*;
+  |     ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0425]: cannot find type `MlDsa44` in this scope
+  --> ml-dsa/tests/key-gen.rs:22:57
+   |
+22 |                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa44`; try using the variant's enum
+   |
+22 -                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc),
+22 +                 acvp::ParameterSet::MlDsa44 => verify::<crate::acvp::ParameterSet>(&tc),
+   |
+help: you might be missing a type parameter
+   |
+ 7 | fn acvp_key_gen<MlDsa44>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa65` in this scope
+  --> ml-dsa/tests/key-gen.rs:23:57
+   |
+23 |                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa65`; try using the variant's enum
+   |
+23 -                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc),
+23 +                 acvp::ParameterSet::MlDsa65 => verify::<crate::acvp::ParameterSet>(&tc),
+   |
+help: you might be missing a type parameter
+   |
+ 7 | fn acvp_key_gen<MlDsa65>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa87` in this scope
+  --> ml-dsa/tests/key-gen.rs:24:57
+   |
+24 |                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa87`; try using the variant's enum
+   |
+24 -                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc),
+24 +                 acvp::ParameterSet::MlDsa87 => verify::<crate::acvp::ParameterSet>(&tc),
+   |
+help: you might be missing a type parameter
+   |
+ 7 | fn acvp_key_gen<MlDsa87>() {
+   |                +++++++++
+
+error[E0405]: cannot find trait `MlDsaParams` in this scope
+  --> ml-dsa/tests/key-gen.rs:33:14
+   |
+33 | fn verify<P: MlDsaParams>(tc: &acvp::TestCase) {
+   |              ^^^^^^^^^^^ not found in this scope
+
+warning: unused import: `ml_dsa::*`
+ --> ml-dsa/tests/key-gen.rs:1:5
+  |
+1 | use ml_dsa::*;
+  |     ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0425]: cannot find type `MlDsa44` in this scope
+  --> ml-dsa/tests/sig-gen.rs:21:57
+   |
+21 |                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc, tg.deterministic),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa44`; try using the variant's enum
+   |
+21 -                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc, tg.deterministic),
+21 +                 acvp::ParameterSet::MlDsa44 => verify::<crate::acvp::ParameterSet>(&tc, tg.deterministic),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_gen<MlDsa44>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa65` in this scope
+  --> ml-dsa/tests/sig-gen.rs:22:57
+   |
+22 |                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc, tg.deterministic),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa65`; try using the variant's enum
+   |
+22 -                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc, tg.deterministic),
+22 +                 acvp::ParameterSet::MlDsa65 => verify::<crate::acvp::ParameterSet>(&tc, tg.deterministic),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_gen<MlDsa65>() {
+   |                +++++++++
+
+error[E0425]: cannot find type `MlDsa87` in this scope
+  --> ml-dsa/tests/sig-gen.rs:23:57
+   |
+23 |                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc, tg.deterministic),
+   |                                                         ^^^^^^^ not found in this scope
+   |
+help: there is an enum variant `crate::acvp::ParameterSet::MlDsa87`; try using the variant's enum
+   |
+23 -                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc, tg.deterministic),
+23 +                 acvp::ParameterSet::MlDsa87 => verify::<crate::acvp::ParameterSet>(&tc, tg.deterministic),
+   |
+help: you might be missing a type parameter
+   |
+ 6 | fn acvp_sig_gen<MlDsa87>() {
+   |                +++++++++
+
+error[E0405]: cannot find trait `MlDsaParams` in this scope
+  --> ml-dsa/tests/sig-gen.rs:32:14
+   |
+32 | fn verify<P: MlDsaParams>(tc: &acvp::TestCase, deterministic: bool) {
+   |              ^^^^^^^^^^^ not found in this scope
+
+warning: unused import: `ml_dsa::*`
+ --> ml-dsa/tests/sig-gen.rs:1:5
+  |
+1 | use ml_dsa::*;
+  |     ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0433]: cannot find module or crate `serde_json` in this scope
+  --> ml-dsa/tests/key-gen.rs:14:36
+   |
+14 |     let tv: acvp::TestVectorFile = serde_json::from_str(&tv_json).unwrap();
+   |                                    ^^^^^^^^^^ use of unresolved module or unlinked crate `serde_json`
+   |
+   = help: if you wanted to use a crate named `serde_json`, use `cargo add serde_json` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `serde_json` in this scope
+  --> ml-dsa/tests/sig-gen.rs:13:36
+   |
+13 |     let tv: acvp::TestVectorFile = serde_json::from_str(&tv_json).unwrap();
+   |                                    ^^^^^^^^^^ use of unresolved module or unlinked crate `serde_json`
+   |
+   = help: if you wanted to use a crate named `serde_json`, use `cargo add serde_json` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find type `EncodedVerifyingKey` in this scope
+  --> ml-dsa/tests/key-gen.rs:36:20
+   |
+36 |     let vk_bytes = EncodedVerifyingKey::<P>::try_from(tc.pk.as_slice()).unwrap();
+   |                    ^^^^^^^^^^^^^^^^^^^ use of undeclared type `EncodedVerifyingKey`
+
+error[E0433]: cannot find type `EncodedSigningKey` in this scope
+  --> ml-dsa/tests/key-gen.rs:37:20
+   |
+37 |     let sk_bytes = EncodedSigningKey::<P>::try_from(tc.sk.as_slice()).unwrap();
+   |                    ^^^^^^^^^^^^^^^^^ use of undeclared type `EncodedSigningKey`
+
+error[E0433]: cannot find type `EncodedSigningKey` in this scope
+  --> ml-dsa/tests/sig-gen.rs:34:20
+   |
+34 |     let sk_bytes = EncodedSigningKey::<P>::try_from(tc.sk.as_slice()).unwrap();
+   |                    ^^^^^^^^^^^^^^^^^ use of undeclared type `EncodedSigningKey`
+
+error[E0433]: cannot find type `SigningKey` in this scope
+  --> ml-dsa/tests/key-gen.rs:48:19
+   |
+48 |     assert!(sk == SigningKey::<P>::decode(&sk_bytes));
+   |                   ^^^^^^^^^^ use of undeclared type `SigningKey`
+
+error[E0433]: cannot find type `SigningKey` in this scope
+  --> ml-dsa/tests/sig-gen.rs:35:14
+   |
+35 |     let sk = SigningKey::<P>::decode(&sk_bytes);
+   |              ^^^^^^^^^^ use of undeclared type `SigningKey`
+
+error[E0433]: cannot find type `VerifyingKey` in this scope
+  --> ml-dsa/tests/key-gen.rs:49:19
+   |
+49 |     assert!(vk == VerifyingKey::<P>::decode(&vk_bytes));
+   |                   ^^^^^^^^^^^^ use of undeclared type `VerifyingKey`
+
+error[E0433]: cannot find module or crate `serde_json` in this scope
+  --> ml-dsa/tests/sig-ver.rs:13:36
+   |
+13 |     let tv: acvp::TestVectorFile = serde_json::from_str(&tv_json).unwrap();
+   |                                    ^^^^^^^^^^ use of unresolved module or unlinked crate `serde_json`
+   |
+   = help: if you wanted to use a crate named `serde_json`, use `cargo add serde_json` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find type `EncodedVerifyingKey` in this scope
+  --> ml-dsa/tests/sig-ver.rs:34:20
+   |
+34 |     let vk_bytes = EncodedVerifyingKey::<P>::try_from(tg.pk.as_slice()).unwrap();
+   |                    ^^^^^^^^^^^^^^^^^^^ use of undeclared type `EncodedVerifyingKey`
+
+error[E0433]: cannot find type `VerifyingKey` in this scope
+  --> ml-dsa/tests/sig-ver.rs:35:14
+   |
+35 |     let vk = VerifyingKey::<P>::decode(&vk_bytes);
+   |              ^^^^^^^^^^^^ use of undeclared type `VerifyingKey`
+
+error[E0433]: cannot find type `EncodedSignature` in this scope
+  --> ml-dsa/tests/sig-ver.rs:38:21
+   |
+38 |     let sig_bytes = EncodedSignature::<P>::try_from(tc.signature.as_slice()).unwrap();
+   |                     ^^^^^^^^^^^^^^^^ use of undeclared type `EncodedSignature`
+
+error[E0433]: cannot find type `Signature` in this scope
+  --> ml-dsa/tests/sig-ver.rs:39:15
+   |
+39 |     let sig = Signature::<P>::decode(&sig_bytes);
+   |               ^^^^^^^^^ use of undeclared type `Signature`
+
+error[E0433]: cannot find type `B32` in this scope
+  --> ml-dsa/tests/sig-gen.rs:39:9
+   |
+39 |         B32::default()
+   |         ^^^ use of undeclared type `B32`
+   |
+help: a builtin type with a similar name exists
+   |
+39 -         B32::default()
+39 +         f32::default()
+   |
+
+error[E0433]: cannot find type `B32` in this scope
+  --> ml-dsa/tests/sig-gen.rs:41:9
+   |
+41 |         B32::try_from(tc.rnd.as_slice()).unwrap()
+   |         ^^^ use of undeclared type `B32`
+   |
+help: a builtin type with a similar name exists
+   |
+41 -         B32::try_from(tc.rnd.as_slice()).unwrap()
+41 +         f32::try_from(tc.rnd.as_slice()).unwrap()
+   |
+
+Some errors have detailed explanations: E0405, E0425, E0432, E0433.
+For more information about an error, try `rustc --explain E0405`.
+warning: `ml-dsa` (test "sig-gen") generated 1 warning
+error: could not compile `ml-dsa` (test "sig-gen") due to 21 previous errors; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+warning: `ml-dsa` (test "sig-ver") generated 1 warning
+error: could not compile `ml-dsa` (test "sig-ver") due to 21 previous errors; 1 warning emitted
+warning: `ml-dsa` (test "key-gen") generated 1 warning
+error: could not compile `ml-dsa` (test "key-gen") due to 21 previous errors; 1 warning emitted
+
+PQC_CASE_EVENT {"event": "run_start", "catalog_sha256": "2e1df64cf41c88aa6d892a98a4995b7432f277bff2c98f894a2b040749f1b6a8"}
+PQC_CASE_EVENT {"event":"run_end"}

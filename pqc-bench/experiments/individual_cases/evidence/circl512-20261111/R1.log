@@ -1,0 +1,12 @@
+=== ["git", "rev-parse", "HEAD"] ===
+0a61b66c046bde9375e74f5510c4dbd268e50436
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb  /tmp/test.patch
+5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8  /tmp/fix.patch
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./sign/slhdsa"] ===
+FAIL	./sign/slhdsa [setup failed]
+# ./sign/slhdsa
+stat /repo/sign/slhdsa: directory not found
+FAIL

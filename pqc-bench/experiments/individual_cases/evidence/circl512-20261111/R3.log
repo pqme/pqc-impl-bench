@@ -1,0 +1,170 @@
+=== ["git", "rev-parse", "HEAD"] ===
+0a61b66c046bde9375e74f5510c4dbd268e50436
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb  /tmp/test.patch
+5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/fix.patch"] ===
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./sign/slhdsa"] ===
+
+=== ["bash", "-c", "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa"] ===
+{"Time":"2026-11-11T19:53:20.312960335Z","Action":"start","Package":"github.com/cloudflare/circl/sign/slhdsa"}
+{"Time":"2026-11-11T19:53:20.31525124Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP"}
+{"Time":"2026-11-11T19:53:20.315260651Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP","Output":"=== RUN   TestACVP\n"}
+{"Time":"2026-11-11T19:53:20.315314803Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen"}
+{"Time":"2026-11-11T19:53:20.315318217Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen","Output":"=== RUN   TestACVP/Keygen\n"}
+{"Time":"2026-11-11T19:53:20.317604832Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3"}
+{"Time":"2026-11-11T19:53:20.317613178Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3","Output":"=== RUN   TestACVP/Keygen/TgID_3\n"}
+{"Time":"2026-11-11T19:53:20.31762Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_21"}
+{"Time":"2026-11-11T19:53:20.317640433Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_21","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_21\n"}
+{"Time":"2026-11-11T19:53:20.319541172Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_21","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_21 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.319550428Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_21","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.319554408Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_22"}
+{"Time":"2026-11-11T19:53:20.319557299Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_22","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_22\n"}
+{"Time":"2026-11-11T19:53:20.321447586Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_22","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_22 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.321458602Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_22","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.321462233Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_23"}
+{"Time":"2026-11-11T19:53:20.321464619Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_23","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_23\n"}
+{"Time":"2026-11-11T19:53:20.323357646Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_23","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_23 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.323365591Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_23","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.32336894Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_24"}
+{"Time":"2026-11-11T19:53:20.323371292Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_24","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_24\n"}
+{"Time":"2026-11-11T19:53:20.325257936Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_24","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_24 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.325268176Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_24","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.325272085Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_25"}
+{"Time":"2026-11-11T19:53:20.325274505Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_25","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_25\n"}
+{"Time":"2026-11-11T19:53:20.32720651Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_25","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_25 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.327219161Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_25","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.327225351Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_26"}
+{"Time":"2026-11-11T19:53:20.327243758Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_26","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_26\n"}
+{"Time":"2026-11-11T19:53:20.329171048Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_26","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_26 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.329179456Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_26","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.329183871Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_27"}
+{"Time":"2026-11-11T19:53:20.329187097Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_27","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_27\n"}
+{"Time":"2026-11-11T19:53:20.331085185Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_27","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_27 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.33109251Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_27","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.331216141Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_28"}
+{"Time":"2026-11-11T19:53:20.331227079Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_28","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_28\n"}
+{"Time":"2026-11-11T19:53:20.333377542Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_28","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_28 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.333406025Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_28","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.33341608Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_29"}
+{"Time":"2026-11-11T19:53:20.33342163Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_29","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_29\n"}
+{"Time":"2026-11-11T19:53:20.335276978Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_29","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_29 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.335285395Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_29","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.335306348Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_30"}
+{"Time":"2026-11-11T19:53:20.335311137Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_30","Output":"=== RUN   TestACVP/Keygen/TgID_3/TcID_30\n"}
+{"Time":"2026-11-11T19:53:20.337224914Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_30","Output":"--- PASS: TestACVP/Keygen/TgID_3/TcID_30 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:20.337232879Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3/TcID_30","Elapsed":0}
+{"Time":"2026-11-11T19:53:20.33725424Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3","Output":"--- PASS: TestACVP/Keygen/TgID_3 (0.02s)\n"}
+{"Time":"2026-11-11T19:53:20.33725967Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen/TgID_3","Elapsed":0.02}
+{"Time":"2026-11-11T19:53:20.337479061Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen","Output":"--- PASS: TestACVP/Keygen (0.02s)\n"}
+{"Time":"2026-11-11T19:53:20.337489813Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Keygen","Elapsed":0.02}
+{"Time":"2026-11-11T19:53:20.337498944Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign"}
+{"Time":"2026-11-11T19:53:20.337504532Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign","Output":"=== RUN   TestACVP/Sign\n"}
+{"Time":"2026-11-11T19:53:21.141121902Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3"}
+{"Time":"2026-11-11T19:53:21.141144033Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3","Output":"=== RUN   TestACVP/Sign/TgID_3\n"}
+{"Time":"2026-11-11T19:53:21.141152824Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_20"}
+{"Time":"2026-11-11T19:53:21.14115691Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_20","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_20\n"}
+{"Time":"2026-11-11T19:53:21.209064088Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_20","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_20 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.2090894Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_20","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.209105116Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_21"}
+{"Time":"2026-11-11T19:53:21.209110654Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_21","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_21\n"}
+{"Time":"2026-11-11T19:53:21.276225491Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_21","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_21 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.276248511Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_21","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.2762559Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_22"}
+{"Time":"2026-11-11T19:53:21.276262531Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_22","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_22\n"}
+{"Time":"2026-11-11T19:53:21.344291656Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_22","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_22 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.344317661Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_22","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.344338493Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_23"}
+{"Time":"2026-11-11T19:53:21.344344278Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_23","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_23\n"}
+{"Time":"2026-11-11T19:53:21.41232846Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_23","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_23 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.412356406Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_23","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.412366172Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_24"}
+{"Time":"2026-11-11T19:53:21.412371505Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_24","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_24\n"}
+{"Time":"2026-11-11T19:53:21.479861306Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_24","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_24 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.479883629Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_24","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.47992965Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_25"}
+{"Time":"2026-11-11T19:53:21.479935102Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_25","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_25\n"}
+{"Time":"2026-11-11T19:53:21.54730638Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_25","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_25 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.54731491Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_25","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.547336664Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_26"}
+{"Time":"2026-11-11T19:53:21.547340967Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_26","Output":"=== RUN   TestACVP/Sign/TgID_3/TcID_26\n"}
+{"Time":"2026-11-11T19:53:21.615046047Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_26","Output":"--- PASS: TestACVP/Sign/TgID_3/TcID_26 (0.07s)\n"}
+{"Time":"2026-11-11T19:53:21.615054676Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3/TcID_26","Elapsed":0.07}
+{"Time":"2026-11-11T19:53:21.615076779Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3","Output":"--- PASS: TestACVP/Sign/TgID_3 (0.47s)\n"}
+{"Time":"2026-11-11T19:53:21.615082335Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign/TgID_3","Elapsed":0.47}
+{"Time":"2026-11-11T19:53:21.615822348Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign","Output":"--- PASS: TestACVP/Sign (1.28s)\n"}
+{"Time":"2026-11-11T19:53:21.615847396Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Sign","Elapsed":1.28}
+{"Time":"2026-11-11T19:53:21.615854279Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify"}
+{"Time":"2026-11-11T19:53:21.615872516Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify","Output":"=== RUN   TestACVP/Verify\n"}
+{"Time":"2026-11-11T19:53:22.253672511Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3"}
+{"Time":"2026-11-11T19:53:22.253721381Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3","Output":"=== RUN   TestACVP/Verify/TgID_3\n"}
+{"Time":"2026-11-11T19:53:22.253729874Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_29"}
+{"Time":"2026-11-11T19:53:22.253734735Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_29","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_29\n"}
+{"Time":"2026-11-11T19:53:22.257477081Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_29","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_29 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.257502908Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_29","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.257522122Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_30"}
+{"Time":"2026-11-11T19:53:22.257526222Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_30","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_30\n"}
+{"Time":"2026-11-11T19:53:22.261043502Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_30","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_30 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.261066955Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_30","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.261086221Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_31"}
+{"Time":"2026-11-11T19:53:22.261089992Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_31","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_31\n"}
+{"Time":"2026-11-11T19:53:22.264616072Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_31","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_31 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.264624372Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_31","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.264647297Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_32"}
+{"Time":"2026-11-11T19:53:22.264663918Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_32","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_32\n"}
+{"Time":"2026-11-11T19:53:22.264669782Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_32","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_32 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.264722895Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_32","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.264729526Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_33"}
+{"Time":"2026-11-11T19:53:22.264734179Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_33","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_33\n"}
+{"Time":"2026-11-11T19:53:22.268419771Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_33","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_33 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.268428066Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_33","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.268449183Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_34"}
+{"Time":"2026-11-11T19:53:22.268453092Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_34","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_34\n"}
+{"Time":"2026-11-11T19:53:22.2720809Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_34","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_34 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.27210511Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_34","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.272130221Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_35"}
+{"Time":"2026-11-11T19:53:22.272134539Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_35","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_35\n"}
+{"Time":"2026-11-11T19:53:22.275787327Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_35","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_35 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.275809857Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_35","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.275815939Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_36"}
+{"Time":"2026-11-11T19:53:22.275832235Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_36","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_36\n"}
+{"Time":"2026-11-11T19:53:22.279364875Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_36","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_36 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.279373203Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_36","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.279395218Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_37"}
+{"Time":"2026-11-11T19:53:22.279411257Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_37","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_37\n"}
+{"Time":"2026-11-11T19:53:22.283002107Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_37","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_37 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.283010531Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_37","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.283030914Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_38"}
+{"Time":"2026-11-11T19:53:22.283047571Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_38","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_38\n"}
+{"Time":"2026-11-11T19:53:22.283070688Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_38","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_38 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.283076327Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_38","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.283084451Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_39"}
+{"Time":"2026-11-11T19:53:22.283089508Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_39","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_39\n"}
+{"Time":"2026-11-11T19:53:22.283098025Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_39","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_39 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.283105875Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_39","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.283176476Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_40"}
+{"Time":"2026-11-11T19:53:22.283185801Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_40","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_40\n"}
+{"Time":"2026-11-11T19:53:22.286867617Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_40","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_40 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.286889975Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_40","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.286893554Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_41"}
+{"Time":"2026-11-11T19:53:22.286896207Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_41","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_41\n"}
+{"Time":"2026-11-11T19:53:22.286899959Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_41","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_41 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.286903642Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_41","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.286924809Z","Action":"run","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_42"}
+{"Time":"2026-11-11T19:53:22.286927465Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_42","Output":"=== RUN   TestACVP/Verify/TgID_3/TcID_42\n"}
+{"Time":"2026-11-11T19:53:22.290499888Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_42","Output":"--- PASS: TestACVP/Verify/TgID_3/TcID_42 (0.00s)\n"}
+{"Time":"2026-11-11T19:53:22.290507134Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3/TcID_42","Elapsed":0}
+{"Time":"2026-11-11T19:53:22.290527174Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3","Output":"--- PASS: TestACVP/Verify/TgID_3 (0.04s)\n"}
+{"Time":"2026-11-11T19:53:22.290530732Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify/TgID_3","Elapsed":0.04}
+{"Time":"2026-11-11T19:53:22.290902471Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify","Output":"--- PASS: TestACVP/Verify (0.68s)\n"}
+{"Time":"2026-11-11T19:53:22.29091025Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP/Verify","Elapsed":0.68}
+{"Time":"2026-11-11T19:53:22.290920852Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP","Output":"--- PASS: TestACVP (1.98s)\n"}
+{"Time":"2026-11-11T19:53:22.290924153Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Test":"TestACVP","Elapsed":1.98}
+{"Time":"2026-11-11T19:53:22.290927216Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Output":"PASS\n"}
+{"Time":"2026-11-11T19:53:22.29819737Z","Action":"output","Package":"github.com/cloudflare/circl/sign/slhdsa","Output":"ok  \tgithub.com/cloudflare/circl/sign/slhdsa\t1.985s\n"}
+{"Time":"2026-11-11T19:53:22.298884002Z","Action":"pass","Package":"github.com/cloudflare/circl/sign/slhdsa","Elapsed":1.986}

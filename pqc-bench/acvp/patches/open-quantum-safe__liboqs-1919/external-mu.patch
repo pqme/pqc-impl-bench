@@ -1,0 +1,594 @@
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.c b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.c
+index abb033c42..324d43f7f 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.c
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.c
+@@ -1,4 +1,5 @@
+ #include <stdint.h>
++#include <string.h>
+ #include "params.h"
+ #include "sign.h"
+ #include "packing.h"
+@@ -82,14 +83,19 @@ int crypto_sign_keypair(uint8_t *pk, uint8_t *sk) {
+ *
+ * Returns 0 (success)
+ **************************************************/
+-int crypto_sign_signature_internal(uint8_t *sig,
+-                                   size_t *siglen,
+-                                   const uint8_t *m,
+-                                   size_t mlen,
+-                                   const uint8_t *pre,
+-                                   size_t prelen,
+-                                   const uint8_t rnd[RNDBYTES],
+-                                   const uint8_t *sk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Sign_internal with the message representative as an optional input.
++ * mu_in == NULL is the published behaviour, byte for byte. */
++static int signature_mu(uint8_t *sig,
++                        size_t *siglen,
++                        const uint8_t *m,
++                        size_t mlen,
++                        const uint8_t *pre,
++                        size_t prelen,
++                        const uint8_t *mu_in,
++                        const uint8_t rnd[RNDBYTES],
++                        const uint8_t *sk)
+ {
+   unsigned int n;
+   uint8_t seedbuf[2*SEEDBYTES + TRBYTES + 2*CRHBYTES];
+@@ -107,13 +113,18 @@ int crypto_sign_signature_internal(uint8_t *sig,
+   rhoprime = mu + CRHBYTES;
+   unpack_sk(rho, tr, key, &t0, &s1, &s2, sk);
+ 
+-  /* Compute mu = CRH(tr, pre, msg) */
++  /* The state is initialised either way: rhoprime and c~ reuse it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, tr, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute mu = CRH(tr, pre, msg) */
++    shake256_inc_absorb(&state, tr, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Compute rhoprime = CRH(key, rnd, mu) */
+   shake256_inc_ctx_reset(&state);
+@@ -190,6 +201,28 @@ rej:
+   return 0;
+ }
+ 
++int crypto_sign_signature_internal(uint8_t *sig,
++                                   size_t *siglen,
++                                   const uint8_t *m,
++                                   size_t mlen,
++                                   const uint8_t *pre,
++                                   size_t prelen,
++                                   const uint8_t rnd[RNDBYTES],
++                                   const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, m, mlen, pre, prelen, NULL, rnd, sk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, NULL, 0, NULL, 0, mu, rnd, sk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_signature
+ *
+@@ -288,13 +321,18 @@ int crypto_sign(uint8_t *sm,
+ *
+ * Returns 0 if signature could be verified correctly and -1 otherwise
+ **************************************************/
+-int crypto_sign_verify_internal(const uint8_t *sig,
+-                                size_t siglen,
+-                                const uint8_t *m,
+-                                size_t mlen,
+-                                const uint8_t *pre,
+-                                size_t prelen,
+-                                const uint8_t *pk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Verify_internal with the message representative as an optional
++ * input. mu_in == NULL is the published behaviour, byte for byte. */
++static int verify_mu(const uint8_t *sig,
++                     size_t siglen,
++                     const uint8_t *m,
++                     size_t mlen,
++                     const uint8_t *pre,
++                     size_t prelen,
++                     const uint8_t *mu_in,
++                     const uint8_t *pk)
+ {
+   unsigned int i;
+   uint8_t buf[K*POLYW1_PACKEDBYTES];
+@@ -316,14 +354,19 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   if(polyvecl_chknorm(&z, GAMMA1 - BETA))
+     return -1;
+ 
+-  /* Compute CRH(H(rho, t1), pre, msg) */
+-  shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++  /* The state is initialised either way: c~ reuses it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, mu, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute CRH(H(rho, t1), pre, msg) */
++    shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++    shake256_inc_absorb(&state, mu, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Matrix-vector multiplication; compute Az - c2^dt1 */
+   poly_challenge(&cp, c);
+@@ -360,6 +403,26 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   return 0;
+ }
+ 
++int crypto_sign_verify_internal(const uint8_t *sig,
++                                size_t siglen,
++                                const uint8_t *m,
++                                size_t mlen,
++                                const uint8_t *pre,
++                                size_t prelen,
++                                const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, m, mlen, pre, prelen, NULL, pk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, NULL, 0, NULL, 0, mu, pk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_verify
+ *
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.h b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.h
+index 0b5f74aae..39d57c928 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.h
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-44_ref/sign.h
+@@ -34,6 +34,21 @@ int crypto_sign(uint8_t *sm, size_t *smlen,
+                 const uint8_t *ctx, size_t ctxlen,
+                 const uint8_t *sk);
+ 
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_signature_extmu DILITHIUM_NAMESPACE(signature_extmu)
++OQS_API int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk);
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_verify_extmu DILITHIUM_NAMESPACE(verify_extmu)
++OQS_API int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk);
++
+ #define crypto_sign_verify_internal DILITHIUM_NAMESPACE(verify_internal)
+ OQS_API int crypto_sign_verify_internal(const uint8_t *sig,
+                                 size_t siglen,
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.c b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.c
+index abb033c42..324d43f7f 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.c
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.c
+@@ -1,4 +1,5 @@
+ #include <stdint.h>
++#include <string.h>
+ #include "params.h"
+ #include "sign.h"
+ #include "packing.h"
+@@ -82,14 +83,19 @@ int crypto_sign_keypair(uint8_t *pk, uint8_t *sk) {
+ *
+ * Returns 0 (success)
+ **************************************************/
+-int crypto_sign_signature_internal(uint8_t *sig,
+-                                   size_t *siglen,
+-                                   const uint8_t *m,
+-                                   size_t mlen,
+-                                   const uint8_t *pre,
+-                                   size_t prelen,
+-                                   const uint8_t rnd[RNDBYTES],
+-                                   const uint8_t *sk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Sign_internal with the message representative as an optional input.
++ * mu_in == NULL is the published behaviour, byte for byte. */
++static int signature_mu(uint8_t *sig,
++                        size_t *siglen,
++                        const uint8_t *m,
++                        size_t mlen,
++                        const uint8_t *pre,
++                        size_t prelen,
++                        const uint8_t *mu_in,
++                        const uint8_t rnd[RNDBYTES],
++                        const uint8_t *sk)
+ {
+   unsigned int n;
+   uint8_t seedbuf[2*SEEDBYTES + TRBYTES + 2*CRHBYTES];
+@@ -107,13 +113,18 @@ int crypto_sign_signature_internal(uint8_t *sig,
+   rhoprime = mu + CRHBYTES;
+   unpack_sk(rho, tr, key, &t0, &s1, &s2, sk);
+ 
+-  /* Compute mu = CRH(tr, pre, msg) */
++  /* The state is initialised either way: rhoprime and c~ reuse it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, tr, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute mu = CRH(tr, pre, msg) */
++    shake256_inc_absorb(&state, tr, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Compute rhoprime = CRH(key, rnd, mu) */
+   shake256_inc_ctx_reset(&state);
+@@ -190,6 +201,28 @@ rej:
+   return 0;
+ }
+ 
++int crypto_sign_signature_internal(uint8_t *sig,
++                                   size_t *siglen,
++                                   const uint8_t *m,
++                                   size_t mlen,
++                                   const uint8_t *pre,
++                                   size_t prelen,
++                                   const uint8_t rnd[RNDBYTES],
++                                   const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, m, mlen, pre, prelen, NULL, rnd, sk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, NULL, 0, NULL, 0, mu, rnd, sk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_signature
+ *
+@@ -288,13 +321,18 @@ int crypto_sign(uint8_t *sm,
+ *
+ * Returns 0 if signature could be verified correctly and -1 otherwise
+ **************************************************/
+-int crypto_sign_verify_internal(const uint8_t *sig,
+-                                size_t siglen,
+-                                const uint8_t *m,
+-                                size_t mlen,
+-                                const uint8_t *pre,
+-                                size_t prelen,
+-                                const uint8_t *pk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Verify_internal with the message representative as an optional
++ * input. mu_in == NULL is the published behaviour, byte for byte. */
++static int verify_mu(const uint8_t *sig,
++                     size_t siglen,
++                     const uint8_t *m,
++                     size_t mlen,
++                     const uint8_t *pre,
++                     size_t prelen,
++                     const uint8_t *mu_in,
++                     const uint8_t *pk)
+ {
+   unsigned int i;
+   uint8_t buf[K*POLYW1_PACKEDBYTES];
+@@ -316,14 +354,19 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   if(polyvecl_chknorm(&z, GAMMA1 - BETA))
+     return -1;
+ 
+-  /* Compute CRH(H(rho, t1), pre, msg) */
+-  shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++  /* The state is initialised either way: c~ reuses it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, mu, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute CRH(H(rho, t1), pre, msg) */
++    shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++    shake256_inc_absorb(&state, mu, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Matrix-vector multiplication; compute Az - c2^dt1 */
+   poly_challenge(&cp, c);
+@@ -360,6 +403,26 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   return 0;
+ }
+ 
++int crypto_sign_verify_internal(const uint8_t *sig,
++                                size_t siglen,
++                                const uint8_t *m,
++                                size_t mlen,
++                                const uint8_t *pre,
++                                size_t prelen,
++                                const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, m, mlen, pre, prelen, NULL, pk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, NULL, 0, NULL, 0, mu, pk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_verify
+ *
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.h b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.h
+index 0b5f74aae..39d57c928 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.h
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-65_ref/sign.h
+@@ -34,6 +34,21 @@ int crypto_sign(uint8_t *sm, size_t *smlen,
+                 const uint8_t *ctx, size_t ctxlen,
+                 const uint8_t *sk);
+ 
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_signature_extmu DILITHIUM_NAMESPACE(signature_extmu)
++OQS_API int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk);
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_verify_extmu DILITHIUM_NAMESPACE(verify_extmu)
++OQS_API int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk);
++
+ #define crypto_sign_verify_internal DILITHIUM_NAMESPACE(verify_internal)
+ OQS_API int crypto_sign_verify_internal(const uint8_t *sig,
+                                 size_t siglen,
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.c b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.c
+index abb033c42..324d43f7f 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.c
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.c
+@@ -1,4 +1,5 @@
+ #include <stdint.h>
++#include <string.h>
+ #include "params.h"
+ #include "sign.h"
+ #include "packing.h"
+@@ -82,14 +83,19 @@ int crypto_sign_keypair(uint8_t *pk, uint8_t *sk) {
+ *
+ * Returns 0 (success)
+ **************************************************/
+-int crypto_sign_signature_internal(uint8_t *sig,
+-                                   size_t *siglen,
+-                                   const uint8_t *m,
+-                                   size_t mlen,
+-                                   const uint8_t *pre,
+-                                   size_t prelen,
+-                                   const uint8_t rnd[RNDBYTES],
+-                                   const uint8_t *sk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Sign_internal with the message representative as an optional input.
++ * mu_in == NULL is the published behaviour, byte for byte. */
++static int signature_mu(uint8_t *sig,
++                        size_t *siglen,
++                        const uint8_t *m,
++                        size_t mlen,
++                        const uint8_t *pre,
++                        size_t prelen,
++                        const uint8_t *mu_in,
++                        const uint8_t rnd[RNDBYTES],
++                        const uint8_t *sk)
+ {
+   unsigned int n;
+   uint8_t seedbuf[2*SEEDBYTES + TRBYTES + 2*CRHBYTES];
+@@ -107,13 +113,18 @@ int crypto_sign_signature_internal(uint8_t *sig,
+   rhoprime = mu + CRHBYTES;
+   unpack_sk(rho, tr, key, &t0, &s1, &s2, sk);
+ 
+-  /* Compute mu = CRH(tr, pre, msg) */
++  /* The state is initialised either way: rhoprime and c~ reuse it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, tr, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute mu = CRH(tr, pre, msg) */
++    shake256_inc_absorb(&state, tr, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Compute rhoprime = CRH(key, rnd, mu) */
+   shake256_inc_ctx_reset(&state);
+@@ -190,6 +201,28 @@ rej:
+   return 0;
+ }
+ 
++int crypto_sign_signature_internal(uint8_t *sig,
++                                   size_t *siglen,
++                                   const uint8_t *m,
++                                   size_t mlen,
++                                   const uint8_t *pre,
++                                   size_t prelen,
++                                   const uint8_t rnd[RNDBYTES],
++                                   const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, m, mlen, pre, prelen, NULL, rnd, sk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk)
++{
++  return signature_mu(sig, siglen, NULL, 0, NULL, 0, mu, rnd, sk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_signature
+ *
+@@ -288,13 +321,18 @@ int crypto_sign(uint8_t *sm,
+ *
+ * Returns 0 if signature could be verified correctly and -1 otherwise
+ **************************************************/
+-int crypto_sign_verify_internal(const uint8_t *sig,
+-                                size_t siglen,
+-                                const uint8_t *m,
+-                                size_t mlen,
+-                                const uint8_t *pre,
+-                                size_t prelen,
+-                                const uint8_t *pk)
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface.
++ *
++ * ML-DSA.Verify_internal with the message representative as an optional
++ * input. mu_in == NULL is the published behaviour, byte for byte. */
++static int verify_mu(const uint8_t *sig,
++                     size_t siglen,
++                     const uint8_t *m,
++                     size_t mlen,
++                     const uint8_t *pre,
++                     size_t prelen,
++                     const uint8_t *mu_in,
++                     const uint8_t *pk)
+ {
+   unsigned int i;
+   uint8_t buf[K*POLYW1_PACKEDBYTES];
+@@ -316,14 +354,19 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   if(polyvecl_chknorm(&z, GAMMA1 - BETA))
+     return -1;
+ 
+-  /* Compute CRH(H(rho, t1), pre, msg) */
+-  shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++  /* The state is initialised either way: c~ reuses it below. */
+   shake256_inc_init(&state);
+-  shake256_inc_absorb(&state, mu, TRBYTES);
+-  shake256_inc_absorb(&state, pre, prelen);
+-  shake256_inc_absorb(&state, m, mlen);
+-  shake256_inc_finalize(&state);
+-  shake256_inc_squeeze(mu, CRHBYTES, &state);
++  if(mu_in != NULL) {
++    memcpy(mu, mu_in, CRHBYTES);
++  } else {
++    /* Compute CRH(H(rho, t1), pre, msg) */
++    shake256(mu, TRBYTES, pk, CRYPTO_PUBLICKEYBYTES);
++    shake256_inc_absorb(&state, mu, TRBYTES);
++    shake256_inc_absorb(&state, pre, prelen);
++    shake256_inc_absorb(&state, m, mlen);
++    shake256_inc_finalize(&state);
++    shake256_inc_squeeze(mu, CRHBYTES, &state);
++  }
+ 
+   /* Matrix-vector multiplication; compute Az - c2^dt1 */
+   poly_challenge(&cp, c);
+@@ -360,6 +403,26 @@ int crypto_sign_verify_internal(const uint8_t *sig,
+   return 0;
+ }
+ 
++int crypto_sign_verify_internal(const uint8_t *sig,
++                                size_t siglen,
++                                const uint8_t *m,
++                                size_t mlen,
++                                const uint8_t *pre,
++                                size_t prelen,
++                                const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, m, mlen, pre, prelen, NULL, pk);
++}
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk)
++{
++  return verify_mu(sig, siglen, NULL, 0, NULL, 0, mu, pk);
++}
++
+ /*************************************************
+ * Name:        crypto_sign_verify
+ *
+diff --git a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.h b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.h
+index 0b5f74aae..39d57c928 100644
+--- a/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.h
++++ b/src/sig/ml_dsa/pqcrystals-dilithium-standard_ml-dsa-87_ref/sign.h
+@@ -34,6 +34,21 @@ int crypto_sign(uint8_t *sm, size_t *smlen,
+                 const uint8_t *ctx, size_t ctxlen,
+                 const uint8_t *sk);
+ 
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_signature_extmu DILITHIUM_NAMESPACE(signature_extmu)
++OQS_API int crypto_sign_signature_extmu(uint8_t *sig,
++                                      size_t *siglen,
++                                      const uint8_t mu[CRHBYTES],
++                                      const uint8_t rnd[RNDBYTES],
++                                      const uint8_t *sk);
++
++/* EXPERIMENT ONLY: not part of the frozen benchmark interface. */
++#define crypto_sign_verify_extmu DILITHIUM_NAMESPACE(verify_extmu)
++OQS_API int crypto_sign_verify_extmu(const uint8_t *sig,
++                                   size_t siglen,
++                                   const uint8_t mu[CRHBYTES],
++                                   const uint8_t *pk);
++
+ #define crypto_sign_verify_internal DILITHIUM_NAMESPACE(verify_internal)
+ OQS_API int crypto_sign_verify_internal(const uint8_t *sig,
+                                 size_t siglen,

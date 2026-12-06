@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "openssl__openssl-26715-b",
+  "base_commit": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+  "test_patch_sha256": "65e549aa471f313eb61b3b3e3443b22c88847a39d84abc39087563ec5cce94db",
+  "selection_command": "test -f test/recipes/03-test_internal_ml_kem.t && ./Configure no-shared no-docs && make errors && make -j4 && HARNESS_JOBS=4 make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem'",
+  "adapter_patch_sha256": "b85afd34f59f1b272c5c50d5485f3324f18168e84bd79d7637d7e86ee417a470",
+  "image_id": "sha256:5fe16d7eaf6be7a4e50aa4289e15109b78a7ba12f25c45c27de95857846c316e",
+  "gold_patch_sha256": "2a469158fb1088735a8937c4e5eac2c521fa37eaacf6b7f3f13b32dad73e8b98",
+  "catalog_sha256": "240de42dcc8743de2df6f2d7c1f1d7cb4074d29ea132b906065992c726424f7a",
+  "source": {
+    "archive": "experiments/openssl_split/evidence/reference.tar.gz",
+    "sha256": "5898db7c8c1227559fe2d649cf50276cf9dc0c8312b05674238940fda4f8eca2",
+    "prefix": "reference/openssl__openssl-26715-b/"
+  },
+  "phase_fingerprints": {
+    "R1": "7436fbc586dbec9afae2d1db2606f2c7614f39ead4e2be401a34c7de426b7918",
+    "R2": "70d025e07497b1491f415f10f99335872cdaa9ba0963b8a80804009a1c480bab",
+    "R3": "6221ab5cb2f6ac724604386474c37274773bc0517ec3ed7fa72e774a427ad497"
+  },
+  "phase_counts": {
+    "R1": {
+      "NOT_RUN": 7
+    },
+    "R2": {
+      "NOT_RUN": 7
+    },
+    "R3": {
+      "PASSED": 7
+    }
+  },
+  "categories": {
+    "R2_FAIL_TO_R3_PASS": [],
+    "R2_PASS_TO_R3_PASS": [],
+    "R2_FAIL_TO_R3_FAIL": [],
+    "R2_PASS_TO_R3_FAIL": [],
+    "R2_NOT_RUN_TO_R3_PASS": [
+      "openssl__openssl-26715-b::sanity_test/Parameter_0",
+      "openssl__openssl-26715-b::sanity_test/Parameter_1",
+      "openssl__openssl-26715-b::sanity_test/Parameter_2",
+      "openssl__openssl-26715-b::test_ml_kem",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_0",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_1",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_2"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "R2_SKIP_TO_R3_PASS": [],
+    "R2_ERROR_TO_R3_PASS": [],
+    "INCONCLUSIVE": []
+  },
+  "grading_targets": {
+    "FAIL_TO_PASS": [
+      "openssl__openssl-26715-b::sanity_test/Parameter_0",
+      "openssl__openssl-26715-b::sanity_test/Parameter_1",
+      "openssl__openssl-26715-b::sanity_test/Parameter_2",
+      "openssl__openssl-26715-b::test_ml_kem",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_0",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_1",
+      "openssl__openssl-26715-b::test_non_derandomised_ml_kem/Parameter_2"
+    ],
+    "PASS_TO_PASS": []
+  }
+}

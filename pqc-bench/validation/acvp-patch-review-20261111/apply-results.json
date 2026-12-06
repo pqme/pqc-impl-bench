@@ -1,0 +1,92 @@
+[
+  {
+    "instance_id": "RustCrypto__signatures-877",
+    "exit_code": 0,
+    "patch_sha256": "f8b46fc06a0e8813816ed0e78c79cd7d4265a319ce201298b562d93c92df54d5",
+    "image": "pqc-bench/rustcrypto__signatures-877:v0",
+    "gold_patch_sha256": "33f70eefeed0528a23458988193f67373baa45528a07ec0b987baf26b23c7de0",
+    "test_patch_sha256": "680f67095add40511ea961d347dc6ab810403b392803bd81f13a2059d2c9aa04",
+    "image_id": "sha256:b05787b33ce1317449fa6747992c5da688c3d1dc6fd5ac0631aa2f6d4c676a3d",
+    "output": ""
+  },
+  {
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "exit_code": 0,
+    "patch_sha256": "81ebb6c82936ed03774cc24ad48ece16925254840a2bf3882c49a4b233a8d526",
+    "image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+    "gold_patch_sha256": "d0a71a61a0fa85272ede0b62fac32471d82704779e158ff35b18d6a3482ab73a",
+    "test_patch_sha256": "cd9eec73e218d2375684d206e067a7ececd78ea8615153645ebf80583a98b124",
+    "image_id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d",
+    "output": ""
+  },
+  {
+    "instance_id": "cloudflare__circl-470",
+    "exit_code": 0,
+    "patch_sha256": "49f01c4bb4e4401cd8767b1ff80e48a2650753de7fc57e8e35a056c814530f26",
+    "image": "pqc-bench/cloudflare__circl-470:v0",
+    "gold_patch_sha256": "ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec",
+    "test_patch_sha256": "55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb",
+    "image_id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+    "output": ""
+  },
+  {
+    "instance_id": "cloudflare__circl-480",
+    "exit_code": 0,
+    "patch_sha256": "5ee5cd7acb2abd5cca0b3cca7a2e364395e569d718ba52b4d008b0c2c441f568",
+    "image": "pqc-bench/cloudflare__circl-480:v0",
+    "gold_patch_sha256": "c3dd44f9470b992ca3a7219f54cacded8cc56bafcf0ac4d0acae4cbdd80fb9d2",
+    "test_patch_sha256": "88fe7edd905add4b3adf7e14af4423097a6287a7ca573ffc008335135afad518",
+    "image_id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+    "output": ""
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "exit_code": 0,
+    "patch_sha256": "c9a4b1ab44c8da17371c6a5b7ce08d33de64e4072a43aedc1cb192bb3ab76c1f",
+    "image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+    "gold_patch_sha256": "2c69d1d0cb5551fa5c7ddea9dbbf5c0ae4e3767b22a358a4d495b63c2fd8b3bf",
+    "test_patch_sha256": "779c3fa45f5f6f0ea2067f50c09dc4efddc69f66338dd145f15a7d620ca6736d",
+    "image_id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+    "output": ""
+  },
+  {
+    "instance_id": "openjdk__jdk-21364",
+    "exit_code": 0,
+    "patch_sha256": "6d6d650bfb969f928f4a87715505887d6cbf863150794e987596fc33279ec67b",
+    "image": "pqc-bench/openjdk__jdk-21364:v0",
+    "gold_patch_sha256": "4728e867a0aaab727e351fcf5b2c51bed501903ae72a8c2e12d1afa39622bc30",
+    "test_patch_sha256": "5c32699a6672f5b722a472c1ca7f46ad11b42e02e5bd4df21f659b546d887e84",
+    "image_id": "sha256:f62f15e98407db33237864d7456d1660c607fa4404b96575dc024bd3655a78ac",
+    "output": ""
+  },
+  {
+    "instance_id": "orion-rs__orion-431",
+    "exit_code": 0,
+    "patch_sha256": "e08c102dca15dd9a6b768e7519d1cd96936ad24677ec34174222d64f8d42934b",
+    "image": "pqc-bench/orion-rs__orion-431:v0",
+    "gold_patch_sha256": "45d4c4c829429084830090c84ae71ace2c64cae0b5bf454eccf31a3b333a6a9e",
+    "test_patch_sha256": "452446a4a19ede50004046377d48e352f6ee6baf1df63839992aa387a52b3f41",
+    "image_id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+    "output": ""
+  },
+  {
+    "instance_id": "orion-rs__orion-654",
+    "exit_code": 0,
+    "patch_sha256": "2bf18fbbf4b05aba99b02796056d3ccf0948f5f484cb6af4ee3e56f7d00557e4",
+    "image": "pqc-bench/orion-rs__orion-654:v0",
+    "gold_patch_sha256": "9ad19dae5f059465578f4878ebbc12198005dabfc6c2caeee4d4035dd99a9fa0",
+    "test_patch_sha256": "3cded54912a1761dc6e0a7cc88eb13bcc7fdab8a3c9f3e30bf6e2fdcfbb84f08",
+    "image_id": "sha256:5be321f9284ec9a97ce55af4d293187e7e7f26712b94868006b44488f5a1383e",
+    "output": ""
+  },
+  {
+    "instance_id": "randombit__botan-3893",
+    "exit_code": 0,
+    "patch_sha256": "5bc3dadc6a907c2430125e0f6ee5e671d12f4ef5f9ca4e1fbcce1d4e2a7ac7cc",
+    "image": "pqc-bench/randombit__botan-3893:v0",
+    "gold_patch_sha256": "ace856504046380908671d4b8a6bb7f9df365c5e8262412b9692f0441e4f525a",
+    "test_patch_sha256": "0a00f60a86e9e846f9671b57b757d9f87250c176d5e4f5416a6a5f402e796698",
+    "image_id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+    "output": ""
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:50:21+00:00",
+  "focused": {
+    "command": "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem test_ml_dsa'",
+    "phase_exit_codes": {
+      "r1_base": 1,
+      "r2_test_patch": 2,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [
+          "03-test_evp_extra_ml_kem.t",
+          "03-test_internal_ml_kem.t",
+          "30-test_ml_dsa.t"
+        ],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 0,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 3,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "openssl__openssl-26715",
+      "number": 26715,
+      "r1_count": 0,
+      "r2_count": 0,
+      "r3_count": 3,
+      "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 3 \u2014 the target was unavailable or execution stopped before the test ran). The 3 fix-enabled tests appear only with the fix and are the evaluation targets.",
+      "repo": "openssl/openssl",
+      "scraper_FAIL_TO_PASS": [
+        "03-test_evp_extra_ml_kem.t",
+        "03-test_internal_ml_kem.t",
+        "30-test_ml_dsa.t"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/openssl__openssl-26715/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:openssl__openssl-26715-c8932aa94f86-8d0bda3749a014f6-aaai-20261110",
+  "image": {
+    "created": "2026-07-21T09:05:04.111523707-05:00",
+    "id": "sha256:96757c820002aab492e16b64cb05c98860f94e9069068e3dfdfb6a2e6bdf9ee9",
+    "repo_digests": [
+      "historical.invalid/pqc-bench@sha256:b855e358059cdddddc466514da5412bc21bf13ef99dcfad855815cf1e1583575"
+    ],
+    "size": 2637252578
+  },
+  "instance_id": "openssl__openssl-26715",
+  "local_image": "pqc-bench/openssl__openssl-26715:v0",
+  "recipe_digest": "sha256:8d0bda3749a014f6",
+  "started_at": "2026-11-11T00:48:08+00:00",
+  "status": "complete",
+  "targets_match": true
+}

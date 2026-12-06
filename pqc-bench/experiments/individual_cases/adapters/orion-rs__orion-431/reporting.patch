@@ -1,0 +1,231 @@
+--- a/tests/kem/mlkem/nist_encap_decap.rs
++++ b/tests/kem/mlkem/nist_encap_decap.rs
+@@ -55,6 +55,8 @@
+         if test_group.parameterSet == "ML-KEM-512" {
+             if test_group.function == "encapsulation" {
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     if test.reason != "valid decapsulation" {
+                         unimplemented!();
+                     }
+@@ -82,8 +84,9 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+ 
+             if test_group.function == "decapsulation" {
+@@ -93,6 +96,8 @@
+                 hex::decode_to_slice(test_group.dk.as_ref().unwrap(), &mut dk_expected).unwrap();
+ 
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     let mut k = [0u8; 32];
+                     let mut ct_expected = [0u8; mlkem512::MlKem512::CIPHERTEXT_SIZE];
+                     hex::decode_to_slice(&test.k, &mut k).unwrap();
+@@ -105,13 +110,16 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+         }
+         if test_group.parameterSet == "ML-KEM-768" {
+             if test_group.function == "encapsulation" {
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     if test.reason != "valid decapsulation" {
+                         unimplemented!();
+                     }
+@@ -139,8 +147,9 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+ 
+             if test_group.function == "decapsulation" {
+@@ -150,6 +159,8 @@
+                 hex::decode_to_slice(test_group.dk.as_ref().unwrap(), &mut dk_expected).unwrap();
+ 
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     let mut k = [0u8; 32];
+                     let mut ct_expected = [0u8; mlkem768::MlKem768::CIPHERTEXT_SIZE];
+                     hex::decode_to_slice(&test.k, &mut k).unwrap();
+@@ -162,14 +173,17 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+         }
+ 
+         if test_group.parameterSet == "ML-KEM-1024" {
+             if test_group.function == "encapsulation" {
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     if test.reason != "valid decapsulation" {
+                         unimplemented!();
+                     }
+@@ -197,8 +211,9 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+ 
+             if test_group.function == "decapsulation" {
+@@ -208,6 +223,8 @@
+                 hex::decode_to_slice(test_group.dk.as_ref().unwrap(), &mut dk_expected).unwrap();
+ 
+                 for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("encapDecap/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                     let mut k = [0u8; 32];
+                     let mut ct_expected = [0u8; mlkem1024::MlKem1024::CIPHERTEXT_SIZE];
+                     hex::decode_to_slice(&test.k, &mut k).unwrap();
+@@ -220,8 +237,9 @@
+                         .unwrap();
+                     assert_eq!(k, k_actual.unprotected_as_bytes());
+ 
+-                    tests_run += 1;
+-                }
++                    tests_run += 1; pqc_case.passed = true;
++
++}
+             }
+         }
+     }
+@@ -235,3 +253,23 @@
+         "./tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json",
+     );
+ }
++
++// Reporting only: the original checks and their panic behavior are preserved.
++struct PqcCase { id: String, passed: bool }
++impl PqcCase {
++    fn event(&self, event: &str, status: &str) {
++        use std::io::Write;
++        let mut file = std::fs::OpenOptions::new().create(true).append(true)
++            .open("/tmp/pqc-individual.events").expect("case event file");
++        writeln!(file, "PQC_CASE_EVENT {{\"event\":\"{}\",\"id\":\"orion-rs__orion-431::{}\",\"status\":\"{}\"}}", event, self.id, status).expect("case event write");
++    }
++    fn new(id: String) -> Self {
++        let case = Self { id, passed: false }; case.event("case_start", ""); case
++    }
++}
++impl Drop for PqcCase {
++    fn drop(&mut self) {
++        self.event("case_result", if std::thread::panicking() { "FAILED" }
++                   else if self.passed { "PASSED" } else { "SKIPPED" });
++    }
++}
+--- a/tests/kem/mlkem/nist_keygen.rs
++++ b/tests/kem/mlkem/nist_keygen.rs
+@@ -47,6 +47,8 @@
+     for test_group in tests.testGroups.iter() {
+         if test_group.parameterSet == "ML-KEM-512" {
+             for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("keyGen/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                 let mut d = [0u8; 32];
+                 let mut z = [0u8; 32];
+                 let mut ek_expected = [0u8; mlkem512::MlKem512::EK_SIZE];
+@@ -65,11 +67,14 @@
+                 assert_eq!(ek_expected, kp.public().as_ref());
+                 assert_eq!(kp.private(), &dk_expected.as_ref());
+ 
+-                tests_run += 1;
+-            }
++                tests_run += 1; pqc_case.passed = true;
++
++}
+         }
+         if test_group.parameterSet == "ML-KEM-768" {
+             for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("keyGen/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                 let mut d = [0u8; 32];
+                 let mut z = [0u8; 32];
+                 let mut ek_expected = [0u8; mlkem768::MlKem768::EK_SIZE];
+@@ -88,12 +93,15 @@
+                 assert_eq!(ek_expected, kp.public().as_ref());
+                 assert_eq!(kp.private(), &dk_expected.as_ref());
+ 
+-                tests_run += 1;
+-            }
++                tests_run += 1; pqc_case.passed = true;
++
++}
+         }
+ 
+         if test_group.parameterSet == "ML-KEM-1024" {
+             for test in test_group.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("keyGen/TgID_{}/TcID_{}", test_group.tgId, test.tcId));
++
+                 let mut d = [0u8; 32];
+                 let mut z = [0u8; 32];
+                 let mut ek_expected = [0u8; mlkem1024::MlKem1024::EK_SIZE];
+@@ -112,8 +120,9 @@
+                 assert_eq!(ek_expected, kp.public().as_ref());
+                 assert_eq!(kp.private(), &dk_expected.as_ref());
+ 
+-                tests_run += 1;
+-            }
++                tests_run += 1; pqc_case.passed = true;
++
++}
+         }
+     }
+ 
+@@ -124,3 +133,23 @@
+ fn test_acvp_mlkem_encapdecap() {
+     mlkem_runner("./tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json");
+ }
++
++// Reporting only: the original checks and their panic behavior are preserved.
++struct PqcCase { id: String, passed: bool }
++impl PqcCase {
++    fn event(&self, event: &str, status: &str) {
++        use std::io::Write;
++        let mut file = std::fs::OpenOptions::new().create(true).append(true)
++            .open("/tmp/pqc-individual.events").expect("case event file");
++        writeln!(file, "PQC_CASE_EVENT {{\"event\":\"{}\",\"id\":\"orion-rs__orion-431::{}\",\"status\":\"{}\"}}", event, self.id, status).expect("case event write");
++    }
++    fn new(id: String) -> Self {
++        let case = Self { id, passed: false }; case.event("case_start", ""); case
++    }
++}
++impl Drop for PqcCase {
++    fn drop(&mut self) {
++        self.event("case_result", if std::thread::panicking() { "FAILED" }
++                   else if self.passed { "PASSED" } else { "SKIPPED" });
++    }
++}

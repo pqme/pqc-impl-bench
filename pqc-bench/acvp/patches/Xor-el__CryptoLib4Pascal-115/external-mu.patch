@@ -1,0 +1,203 @@
+--- a/CryptoLib/src/Crypto/Signers/MlDsa/ClpMlDsaEngine.pas
++++ b/CryptoLib/src/Crypto/Signers/MlDsa/ClpMlDsaEngine.pas
+@@ -38,6 +38,7 @@
+   SUnsupportedMlDsaMode = 'mode %d is not supported for ML-DSA';
+   SWrongMlDsaGamma1Engine = 'wrong ML-DSA Gamma1';
+   SMlDsaSignFailed = 'ML-DSA signing failed';
++  SExternalMuLength = 'external mu must be %d bytes';
+ 
+ type
+   TMlDsaEngine = class(TInterfacedObject, IMlDsaEngine)
+@@ -64,9 +65,11 @@
+     class function FixedTimeEquals(ALen: Int32; const AA: TCryptoLibByteArray; AAOff: Int32;
+       const AB: TCryptoLibByteArray; ABOff: Int32): Boolean; static;
+     procedure MsgRepEndSignCore(const ADigest: IXof; var ASig: TCryptoLibByteArray; ASigLen: Int32;
+-      const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray);
++      const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray;
++      const AExternalMu: TCryptoLibByteArray);
+     function MsgRepEndVerifyCore(const ADigest: IXof; const ASig: TCryptoLibByteArray; ASigLen: Int32;
+-      const ARho, AEncT1: TCryptoLibByteArray): Boolean;
++      const ARho, AEncT1: TCryptoLibByteArray;
++      const AExternalMu: TCryptoLibByteArray): Boolean;
+   public
+     constructor Create(AMode: Int32; const ARandom: ISecureRandom);
+ 
+@@ -110,6 +113,15 @@
+       AMsgOff, AMsgLen: Int32; const ARho, AK, ATr, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray);
+     function VerifyRaw(const ASig: TCryptoLibByteArray; ASigLen: Int32; const AMsg: TCryptoLibByteArray;
+       AMsgOff, AMsgLen: Int32; const ARho, AEncT1, ATr: TCryptoLibByteArray): Boolean;
++
++    { EXPERIMENT ONLY: not part of the frozen benchmark interface. These sign
++      and verify a message representative the caller has already computed,
++      which ML-DSA.Sign_internal otherwise derives from tr and the message. }
++    procedure SignRawExternalMu(var ASig: TCryptoLibByteArray; ASigLen: Int32;
++      const AMu: TCryptoLibByteArray;
++      const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray);
++    function VerifyRawExternalMu(const ASig: TCryptoLibByteArray; ASigLen: Int32;
++      const AMu: TCryptoLibByteArray; const ARho, AEncT1: TCryptoLibByteArray): Boolean;
+   end;
+ 
+ implementation
+@@ -402,17 +414,18 @@
+     LRnd := TSecureRandom.GetNextBytes(FRandom, RndBytes)
+   else
+     FillChar(LRnd[0], RndBytes, 0);
+-  MsgRepEndSignCore(ADigest, ASig, ASigLen, ARho, AK, AT0Enc, AS1Enc, AS2Enc, LRnd);
++  MsgRepEndSignCore(ADigest, ASig, ASigLen, ARho, AK, AT0Enc, AS1Enc, AS2Enc, LRnd, nil);
+ end;
+ 
+ function TMlDsaEngine.MsgRepEndVerify(const ADigest: IXof; const ASig: TCryptoLibByteArray;
+   ASigLen: Int32; const ARho, AEncT1: TCryptoLibByteArray): Boolean;
+ begin
+-  Result := MsgRepEndVerifyCore(ADigest, ASig, ASigLen, ARho, AEncT1);
++  Result := MsgRepEndVerifyCore(ADigest, ASig, ASigLen, ARho, AEncT1, nil);
+ end;
+ 
+ procedure TMlDsaEngine.MsgRepEndSignCore(const ADigest: IXof; var ASig: TCryptoLibByteArray; ASigLen: Int32;
+-  const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray);
++  const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray;
++  const AExternalMu: TCryptoLibByteArray);
+ var
+   LMu, LRhoPrime: TCryptoLibByteArray;
+   LMatrix: IMlDsaPolyVecMatrix;
+@@ -422,7 +435,14 @@
+   LCount, LN: Int32;
+ begin
+   System.SetLength(LMu, CrhBytes);
+-  ADigest.OutputFinal(LMu, 0, CrhBytes);
++  if AExternalMu <> nil then
++  begin
++    if System.Length(AExternalMu) <> CrhBytes then
++      raise EArgumentCryptoLibException.CreateResFmt(@SExternalMuLength, [CrhBytes]);
++    System.Move(AExternalMu[0], LMu[0], CrhBytes);
++  end
++  else
++    ADigest.OutputFinal(LMu, 0, CrhBytes);
+   System.SetLength(LRhoPrime, CrhBytes);
+   LMatrix := TMlDsaPolyVecMatrix.Create(Self as IMlDsaEngine);
+   LS1 := TMlDsaPolyVec.Create(Self as IMlDsaEngine, FL);
+@@ -496,7 +516,8 @@
+ end;
+ 
+ function TMlDsaEngine.MsgRepEndVerifyCore(const ADigest: IXof; const ASig: TCryptoLibByteArray;
+-  ASigLen: Int32; const ARho, AEncT1: TCryptoLibByteArray): Boolean;
++  ASigLen: Int32; const ARho, AEncT1: TCryptoLibByteArray;
++  const AExternalMu: TCryptoLibByteArray): Boolean;
+ var
+   LBuf: TCryptoLibByteArray;
+   LH, LZ: IMlDsaPolyVec;
+@@ -513,7 +534,14 @@
+   if LZ.CheckNorm(FGamma1 - FBeta) then
+     Exit(False);
+   System.SetLength(LBuf, Math.Max(CrhBytes + FK * FPolyW1PackedBytes, FCTilde));
+-  ADigest.OutputFinal(LBuf, 0, CrhBytes);
++  if AExternalMu <> nil then
++  begin
++    if System.Length(AExternalMu) <> CrhBytes then
++      Exit(False);
++    System.Move(AExternalMu[0], LBuf[0], CrhBytes);
++  end
++  else
++    ADigest.OutputFinal(LBuf, 0, CrhBytes);
+   LCp := TMlDsaPoly.Create(Self as IMlDsaEngine);
+   LMatrix := TMlDsaPolyVecMatrix.Create(Self as IMlDsaEngine);
+   LT1 := TMlDsaPolyVec.Create(Self as IMlDsaEngine, FK);
+@@ -561,7 +589,20 @@
+   LDigest: IXof;
+ begin
+   LDigest := MsgRepPreHash(ATr, AMsg, AMsgOff, AMsgLen);
+-  MsgRepEndSignCore(LDigest, ASig, ASigLen, ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd);
++  MsgRepEndSignCore(LDigest, ASig, ASigLen, ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd, nil);
++end;
++
++procedure TMlDsaEngine.SignRawExternalMu(var ASig: TCryptoLibByteArray; ASigLen: Int32;
++  const AMu: TCryptoLibByteArray;
++  const ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd: TCryptoLibByteArray);
++var
++  LDigest: IXof;
++begin
++  if System.Length(AMu) <> CrhBytes then
++    raise EArgumentCryptoLibException.CreateResFmt(@SExternalMuLength, [CrhBytes]);
++  { The digest is still needed for rho' and the challenge; only mu is supplied. }
++  LDigest := CreateMsgRepDigest;
++  MsgRepEndSignCore(LDigest, ASig, ASigLen, ARho, AK, AT0Enc, AS1Enc, AS2Enc, ARnd, AMu);
+ end;
+ 
+ function TMlDsaEngine.VerifyRaw(const ASig: TCryptoLibByteArray; ASigLen: Int32;
+@@ -571,7 +612,18 @@
+   LDigest: IXof;
+ begin
+   LDigest := MsgRepPreHash(ATr, AMsg, AMsgOff, AMsgLen);
+-  Result := MsgRepEndVerifyCore(LDigest, ASig, ASigLen, ARho, AEncT1);
++  Result := MsgRepEndVerifyCore(LDigest, ASig, ASigLen, ARho, AEncT1, nil);
++end;
++
++function TMlDsaEngine.VerifyRawExternalMu(const ASig: TCryptoLibByteArray; ASigLen: Int32;
++  const AMu: TCryptoLibByteArray; const ARho, AEncT1: TCryptoLibByteArray): Boolean;
++var
++  LDigest: IXof;
++begin
++  if System.Length(AMu) <> CrhBytes then
++    Exit(False);
++  LDigest := CreateMsgRepDigest;
++  Result := MsgRepEndVerifyCore(LDigest, ASig, ASigLen, ARho, AEncT1, AMu);
+ end;
+ 
+ end.
+--- a/CryptoLib/src/Crypto/Parameters/ClpMlDsaParameters.pas
++++ b/CryptoLib/src/Crypto/Parameters/ClpMlDsaParameters.pas
+@@ -135,6 +135,8 @@
+     function GetRho: TCryptoLibByteArray;
+     function GetT1: TCryptoLibByteArray;
+     function GetPublicKeyHash: TCryptoLibByteArray;
++    { EXPERIMENT ONLY: not part of the frozen benchmark interface. }
++    function VerifyRawExternalMu(const AMu, ASig: TCryptoLibByteArray): Boolean;
+     function VerifyRaw(const AMsg: TCryptoLibByteArray; AMsgOff, AMsgLen: Int32;
+       const ASig: TCryptoLibByteArray): Boolean;
+   end;
+@@ -166,6 +168,8 @@
+     function GetS1: TCryptoLibByteArray;
+     function GetS2: TCryptoLibByteArray;
+     function GetT0: TCryptoLibByteArray;
++    { EXPERIMENT ONLY: not part of the frozen benchmark interface. }
++    function SignRawExternalMu(const ARnd, AMu: TCryptoLibByteArray): TCryptoLibByteArray;
+     function SignRaw(const ARnd, AMsg: TCryptoLibByteArray; AMsgOff, AMsgLen: Int32): TCryptoLibByteArray;
+   end;
+   TMlDsaKeyGenerationParameters = class sealed(TKeyGenerationParameters,
+@@ -433,6 +437,17 @@
+   Result := FT1;
+ end;
+ 
++function TMlDsaPublicKeyParameters.VerifyRawExternalMu(const AMu,
++  ASig: TCryptoLibByteArray): Boolean;
++var
++  LEngine: IMlDsaEngine;
++  LEngineConcrete: TMlDsaEngine;
++begin
++  LEngine := Parameters.ParameterSet.GetEngine(nil);
++  LEngineConcrete := LEngine as TMlDsaEngine;
++  Result := LEngineConcrete.VerifyRawExternalMu(ASig, System.Length(ASig), AMu, FRho, FT1);
++end;
++
+ function TMlDsaPublicKeyParameters.VerifyRaw(const AMsg: TCryptoLibByteArray;
+   AMsgOff, AMsgLen: Int32; const ASig: TCryptoLibByteArray): Boolean;
+ var
+@@ -617,6 +632,18 @@
+   Result := FTr;
+ end;
+ 
++function TMlDsaPrivateKeyParameters.SignRawExternalMu(const ARnd,
++  AMu: TCryptoLibByteArray): TCryptoLibByteArray;
++var
++  LEngine: IMlDsaEngine;
++  LEngineConcrete: TMlDsaEngine;
++begin
++  LEngine := Parameters.ParameterSet.GetEngine(nil);
++  System.SetLength(Result, LEngine.CryptoBytes);
++  LEngineConcrete := LEngine as TMlDsaEngine;
++  LEngineConcrete.SignRawExternalMu(Result, System.Length(Result), AMu, FRho, FK, FT0, FS1, FS2, ARnd);
++end;
++
+ function TMlDsaPrivateKeyParameters.SignRaw(const ARnd, AMsg: TCryptoLibByteArray;
+   AMsgOff, AMsgLen: Int32): TCryptoLibByteArray;
+ var

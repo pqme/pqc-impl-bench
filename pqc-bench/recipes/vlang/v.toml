@@ -1,0 +1,22 @@
+# Recipe for vlang/v. Rationale: v.md
+base_image = "debian:bookworm"
+system_packages = ["git", "ca-certificates", "build-essential", "make"]
+build_commands = [
+  "git clone --filter=blob:none https://github.com/vlang/vc.git ./vc && git -C ./vc checkout 3a8614ef0807255be59187ab2a154fe0cade6f02",
+  "git clone --filter=blob:none --branch thirdparty-linux-amd64 https://github.com/vlang/tccbin.git ./thirdparty/tcc && git -C ./thirdparty/tcc checkout 696c1d84ad12e3a5b68b50fb0210819ed3d56bb8",
+  "make local=1",
+]
+test_command = "./v -stats test vlib/x/crypto/mldsa/mldsa_test.v"
+full_test_command = """{ status=0;
+./v -stats test vlib/crypto || status=$?;
+./v -stats test vlib/x/crypto || { next_status=$?; [ "$status" -gt 1 ] || status=$next_status; };
+exit "$status"; }"""
+parser = "vtest"
+language = "generic"
+test_patch_files = [
+  "vlib/crypto/sha3/xof_test.v",
+  "vlib/x/crypto/mldsa/mldsa_test.v",
+  "vlib/x/crypto/mldsa/testdata/gen.go",
+  "vlib/x/crypto/mldsa/testdata/gen.vsh",
+  "vlib/x/crypto/mldsa/testdata/vectors.json",
+]

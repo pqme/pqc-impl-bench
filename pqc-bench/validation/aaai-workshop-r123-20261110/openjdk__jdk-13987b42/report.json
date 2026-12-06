@@ -1,0 +1,39 @@
+{
+  "instance_id": "openjdk__jdk-13987b42",
+  "repo": "openjdk/jdk",
+  "number": "13987b42",
+  "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "",
+  "r1_count": 1,
+  "r2_count": 1,
+  "r3_count": 1,
+  "counts": {
+    "FAIL_TO_PASS": 1,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 0,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [
+      "sun/security/provider/acvp/Launcher.java"
+    ],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "sun/security/provider/acvp/Launcher.java"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

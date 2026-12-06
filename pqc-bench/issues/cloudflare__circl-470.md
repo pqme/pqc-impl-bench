@@ -1,0 +1,56 @@
+---
+instance_id: cloudflare__circl-470
+model_visible_sections: [Problem Statement, Requirements, Interface]
+model_visible_enforcement: inference-loader
+---
+
+# Add final FIPS 203 ML-KEM to CIRCL
+
+## Problem Statement
+
+CIRCL exposes the earlier Kyber schemes but not the final ML-KEM standard. Applications need ML-KEM-512, ML-KEM-768, and ML-KEM-1024 through the KEM registry without losing access to the existing Kyber schemes.
+
+Add interoperable key generation, encapsulation, decapsulation, and fixed-width key serialization for all three parameter sets. Both random and deterministic operations must follow the existing KEM API conventions. This change adds the ML-KEM family alongside Kyber; it does not replace the legacy schemes or introduce protocol integrations.
+
+## Requirements
+
+- The implementation provides final FIPS 203 behavior for `ML-KEM-512`, `ML-KEM-768`, and `ML-KEM-1024`.
+
+- All three parameter sets are discoverable through CIRCL's KEM registry under those exact names.
+
+- Each parameter set exposes a 64-byte deterministic key-generation seed, a 32-byte deterministic encapsulation seed, and a 32-byte shared secret. Its fixed-width encodings are:
+
+  | Parameter set | Encapsulation key | Decapsulation key | Ciphertext |
+  | --- | ---: | ---: | ---: |
+  | `ML-KEM-512` | 800 bytes | 1,632 bytes | 768 bytes |
+  | `ML-KEM-768` | 1,184 bytes | 2,400 bytes | 1,088 bytes |
+  | `ML-KEM-1024` | 1,568 bytes | 3,168 bytes | 1,568 bytes |
+
+- For each parameter set, deterministic derivation from the 32-byte values `d` and `z` produces the final FIPS 203 key pair. Importing the corresponding encoded keys produces keys equal to the derived keys.
+
+- Encapsulation with an imported encapsulation key and explicit 32-byte randomness `m` produces the final FIPS 203 ciphertext and shared secret.
+
+- Decapsulation with an imported decapsulation key returns the FIPS 203 shared secret for a valid ciphertext and the standard's implicit-rejection secret for a modified ciphertext.
+
+- Existing Kyber schemes remain available and retain their previous behavior.
+
+- ML-KEM public-key import rejects encodings of the wrong length and encodings whose polynomial coefficients are not in the canonical range required by FIPS 203.
+
+- The ML-KEM packages support random and deterministic key generation, random and deterministic encapsulation, decapsulation, fixed-width key serialization, key equality, and public-key recovery from a private key through CIRCL's existing KEM conventions.
+
+## Interface
+
+### kem.Scheme
+
+Kind: interface
+Location: kem/mlkem/; kem/schemes/schemes.go
+
+The following exact registry identifiers must be available for scheme lookup:
+
+```text
+ML-KEM-512
+ML-KEM-768
+ML-KEM-1024
+```
+
+Each resolved value must implement the existing `kem.Scheme` interface. It provides deterministic key derivation, public- and private-key import, deterministic encapsulation, and decapsulation operations. `DeriveKeyPair` takes the 64-byte seed `d || z`, `EncapsulateDeterministically` takes the 32-byte message `m`, and key `MarshalBinary` produces the FIPS 203 encodings.

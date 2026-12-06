@@ -1,0 +1,89 @@
+{
+  "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+  "base_verified": true,
+  "finished_at": "2026-11-11T00:43:25+00:00",
+  "focused": {
+    "command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa_pure_sha2_128s;SIG_slh_dsa_pure_sha2_128f;SIG_slh_dsa_pure_sha2_192s;SIG_slh_dsa_pure_sha2_192f;SIG_slh_dsa_pure_sha2_256s;SIG_slh_dsa_pure_sha2_256f;SIG_slh_dsa_pure_shake_128s;SIG_slh_dsa_pure_shake_128f;SIG_slh_dsa_pure_shake_192s;SIG_slh_dsa_pure_shake_192f;SIG_slh_dsa_pure_shake_256s;SIG_slh_dsa_pure_shake_256f' >/dev/null 2>&1 &&\nninja -C build test_sig >/dev/null 2>&1 &&\nfor m in SLH_DSA_PURE_SHA2_128S SLH_DSA_PURE_SHA2_128F SLH_DSA_PURE_SHA2_192S SLH_DSA_PURE_SHA2_192F SLH_DSA_PURE_SHA2_256S SLH_DSA_PURE_SHA2_256F SLH_DSA_PURE_SHAKE_128S SLH_DSA_PURE_SHAKE_128F SLH_DSA_PURE_SHAKE_192S SLH_DSA_PURE_SHAKE_192F SLH_DSA_PURE_SHAKE_256S SLH_DSA_PURE_SHAKE_256F; do\n  if ./build/tests/test_sig \"$m\" >/dev/null 2>&1; then echo \"PASSED test_sig::$m\"; else echo \"FAILED test_sig::$m\"; fi\ndone",
+    "phase_exit_codes": {
+      "r1_base": 0,
+      "r2_test_patch": 0,
+      "r3_test_and_fix": 0
+    },
+    "report": {
+      "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+      "categories": {
+        "FAIL_TO_FAIL": [],
+        "FAIL_TO_PASS": [
+          "test_sig::SLH_DSA_PURE_SHA2_128F",
+          "test_sig::SLH_DSA_PURE_SHA2_128S",
+          "test_sig::SLH_DSA_PURE_SHA2_192F",
+          "test_sig::SLH_DSA_PURE_SHA2_192S",
+          "test_sig::SLH_DSA_PURE_SHA2_256F",
+          "test_sig::SLH_DSA_PURE_SHA2_256S",
+          "test_sig::SLH_DSA_PURE_SHAKE_128F",
+          "test_sig::SLH_DSA_PURE_SHAKE_128S",
+          "test_sig::SLH_DSA_PURE_SHAKE_192F",
+          "test_sig::SLH_DSA_PURE_SHAKE_192S",
+          "test_sig::SLH_DSA_PURE_SHAKE_256F",
+          "test_sig::SLH_DSA_PURE_SHAKE_256S"
+        ],
+        "ONLY_IN_R2": [],
+        "ONLY_IN_R3": [],
+        "ONLY_IN_R3_COLLATERAL": [],
+        "ONLY_IN_R3_FAILED": [],
+        "PASS_TO_FAIL": [],
+        "PASS_TO_PASS": []
+      },
+      "counts": {
+        "FAIL_TO_FAIL": 0,
+        "FAIL_TO_PASS": 12,
+        "ONLY_IN_R2": 0,
+        "ONLY_IN_R3": 0,
+        "ONLY_IN_R3_COLLATERAL": 0,
+        "ONLY_IN_R3_FAILED": 0,
+        "PASS_TO_FAIL": 0,
+        "PASS_TO_PASS": 0
+      },
+      "error_msg": "",
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "number": 2175,
+      "r1_count": 12,
+      "r2_count": 12,
+      "r3_count": 12,
+      "remark": "",
+      "repo": "open-quantum-safe/liboqs",
+      "scraper_FAIL_TO_PASS": [
+        "test_sig::SLH_DSA_PURE_SHA2_128F",
+        "test_sig::SLH_DSA_PURE_SHA2_128S",
+        "test_sig::SLH_DSA_PURE_SHA2_192F",
+        "test_sig::SLH_DSA_PURE_SHA2_192S",
+        "test_sig::SLH_DSA_PURE_SHA2_256F",
+        "test_sig::SLH_DSA_PURE_SHA2_256S",
+        "test_sig::SLH_DSA_PURE_SHAKE_128F",
+        "test_sig::SLH_DSA_PURE_SHAKE_128S",
+        "test_sig::SLH_DSA_PURE_SHAKE_192F",
+        "test_sig::SLH_DSA_PURE_SHAKE_192S",
+        "test_sig::SLH_DSA_PURE_SHAKE_256F",
+        "test_sig::SLH_DSA_PURE_SHAKE_256S"
+      ],
+      "scraper_PASS_TO_PASS": [],
+      "target_review_required": false,
+      "valid": true
+    },
+    "runner_exit": 0,
+    "workdir": "/home/reviewer/workstation/replication-package/pqc-bench/results/implementation-suites/aaai-workshop-r123-20261110/instances/open-quantum-safe__liboqs-2175/focused"
+  },
+  "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-2175-01de36c1ec5e-96c39f99e96f5a18-aaai-20261110",
+  "image": {
+    "created": "2026-08-31T11:47:20.223042946-05:00",
+    "id": "sha256:55dc4ae77c48bed60e5e86fc26a1a2dbd6057031688cbc9ec1e452cdb9956641",
+    "repo_digests": [],
+    "size": 796120705
+  },
+  "instance_id": "open-quantum-safe__liboqs-2175",
+  "local_image": "pqc-bench/open-quantum-safe__liboqs-2175:v0",
+  "recipe_digest": "sha256:96c39f99e96f5a18",
+  "started_at": "2026-11-11T00:42:10+00:00",
+  "status": "complete",
+  "targets_match": true
+}

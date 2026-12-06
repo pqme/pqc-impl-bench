@@ -1,0 +1,98 @@
+{
+  "instance_id": "openjdk__jdk-21364",
+  "spec_service": {
+    "model": "vidore/colqwen2-v1.0",
+    "collection": "pqc_specs",
+    "pages_indexed": 182,
+    "documents": {
+      "FIPS-203-ML-KEM-final": "fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac",
+      "FIPS-204-ML-DSA-final": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b",
+      "FIPS-205-SLH-DSA-final": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+    }
+  },
+  "prompts": {
+    "correctness": {
+      "sha256": "e7268658781be293c0fa574dc11eeeb16b3b0b5f4391115ce288e564bf6adf3a",
+      "template_sha256": "306ac58c99002a45db83eb008f94dc0cca079bf539cc79d4358e0135b978d06d"
+    },
+    "conformance": {
+      "sha256": "de196275919d383582248137165cc1129f22f345055bffa2ff0fa3c9f0a39d66",
+      "template_sha256": "3972fda8f761dd62894d2477724432065887cb033feaa86f373ceebe35d9cdff"
+    }
+  },
+  "model_inference_started": false,
+  "plan": [
+    {
+      "model": "gpt-6.1-sol",
+      "setting": "correctness",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "setting": "correctness",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "muse-spark-1.3",
+      "setting": "correctness",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "qwen3.8-max-0902",
+      "setting": "correctness",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "setting": "conformance",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "setting": "conformance",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "muse-spark-1.3",
+      "setting": "conformance",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    },
+    {
+      "model": "qwen3.8-max-0902",
+      "setting": "conformance",
+      "instances": [
+        "openjdk__jdk-21364"
+      ],
+      "samples": 1,
+      "cost_per_attempt_usd": 4.0
+    }
+  ]
+}

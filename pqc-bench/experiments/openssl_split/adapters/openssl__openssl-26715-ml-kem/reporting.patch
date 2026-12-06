@@ -1,0 +1,180 @@
+--- a/test/ml_kem_evp_extra_test.c
++++ b/test/ml_kem_evp_extra_test.c
+@@ -112,7 +112,56 @@
+     },
+ };
+ 
+-static int test_ml_kem(void)
++
++/* Reporting only. Each terminal event is emitted at an existing verdict. */
++#include <stdio.h>
++#include <string.h>
++static char pqc_active[1024];
++static void pqc_event(const char *event, const char *id, const char *status) {
++    FILE *f = fopen("/tmp/pqc-individual.events", "a");
++    if (!f) { perror("case event file"); abort(); }
++    fprintf(f, "PQC_CASE_EVENT {\"event\":\"%s\",\"id\":\"openssl__openssl-26715-ml-kem::%s\",\"status\":\"%s\"}\n", event, id, status);
++    if (fclose(f)) abort();
++}
++static void pqc_begin(const char *id) {
++    snprintf(pqc_active, sizeof(pqc_active), "%s", id);
++    pqc_event("case_start", pqc_active, "");
++}
++static void pqc_end(const char *status) {
++    if (*pqc_active) { pqc_event("case_result", pqc_active, status); *pqc_active = 0; }
++}
++
++/* Public, fixed test entropy. Missing or exhausted input fails closed. */
++static void pqc_input(const char *domain, unsigned char out[4096]) {
++    char path[1400]; FILE *f;
++    if (snprintf(path, sizeof(path), "/tmp/pqc-fixed-inputs/%s.bin", domain) >= (int)sizeof(path)) abort();
++    f = fopen(path, "rb");
++    if (!f || fread(out, 1, 4096, f) != 4096 || fgetc(f) != EOF) { perror(path); abort(); }
++    if (fclose(f)) abort();
++    f = fopen("/tmp/pqc-random.events", "a");
++    if (!f) abort();
++    fprintf(f, "{\"domain\":\"%s\"}\n", domain);
++    if (fclose(f)) abort();
++}
++
++#include <openssl/rand.h>
++static void pqc_rng(OSSL_LIB_CTX *ctx, const char *operation) {
++    unsigned char entropy[4096]; char domain[1300];
++    unsigned int strength = 256; int i;
++    EVP_RAND_CTX *rng;
++    OSSL_PARAM params[3];
++    for (i = 0; i < 2; i++) {
++        snprintf(domain, sizeof(domain), "%s/%s/%s", pqc_active, operation, i ? "private" : "public");
++        pqc_input(domain, entropy);
++        rng = i ? RAND_get0_private(ctx) : RAND_get0_public(ctx);
++        params[0] = OSSL_PARAM_construct_octet_string(OSSL_RAND_PARAM_TEST_ENTROPY, entropy, sizeof(entropy));
++        params[1] = OSSL_PARAM_construct_uint(OSSL_RAND_PARAM_STRENGTH, &strength);
++        params[2] = OSSL_PARAM_construct_end();
++        if (!rng || !EVP_RAND_CTX_set_params(rng, params)) abort();
++    }
++}
++
++static int test_ml_kem_pqc_body(void)
+ {
+     EVP_PKEY *akey, *bkey = NULL;
+     int res = 0;
+@@ -123,6 +172,7 @@
+     size_t wrpkeylen, agenkeylen, bgenkeylen, i;
+ 
+     /* Generate Alice's key */
++    pqc_rng(testctx, "keygen");
+     akey = EVP_PKEY_Q_keygen(testctx, NULL, "ML-KEM-768");
+     if (!TEST_ptr(akey))
+         goto err;
+@@ -163,6 +213,7 @@
+     if (!TEST_ptr(wrpkey) || !TEST_ptr(bgenkey))
+         goto err;
+ 
++    pqc_rng(testctx, "encapsulate");
+     if (!TEST_int_gt(EVP_PKEY_encapsulate(ctx, wrpkey, &wrpkeylen, bgenkey,
+                                           &bgenkeylen), 0))
+         goto err;
+@@ -214,6 +265,7 @@
+     OPENSSL_free(bgenkey);
+     return res;
+ }
++
+ 
+ static int test_non_derandomised_ml_kem(void)
+ {
+@@ -235,6 +287,8 @@
+         return 0;
+ 
+     for (i = 0; i < (int) OSSL_NELEM(alg); ++i) {
++char pqc_id[256]; snprintf(pqc_id,sizeof(pqc_id),"test_non_derandomised_ml_kem/Parameter_%d",i); pqc_begin(pqc_id);
++
+         const ML_KEM_VINFO *v;
+         OSSL_PARAM params[3], *p;
+         uint8_t hash[32];
+@@ -389,6 +443,7 @@
+         res = 0;
+ 
+      done:
++ pqc_end(res == 0 ? "PASSED" : "FAILED");
+         EVP_PKEY_CTX_free(ctx);
+         EVP_PKEY_free(akey);
+         EVP_PKEY_free(bkey);
+@@ -398,11 +453,15 @@
+         OPENSSL_free(bgenkey);
+         if (res != 0)
+             ret = res;
+-    }
++
++}
+ 
+     EVP_MD_free(sha256);
+     return ret == 0;
+ }
++
++
++static int test_ml_kem(void) { int ret; pqc_begin("test_ml_kem"); ret=test_ml_kem_pqc_body(); pqc_end(ret > 0 ? "PASSED" : "FAILED"); return ret; }
+ 
+ int setup_tests(void)
+ {
+@@ -430,6 +489,7 @@
+         return 1;
+     }
+ 
++    if (!TEST_true(RAND_set_DRBG_type(testctx, "TEST-RAND", "fips=no", NULL, NULL))) return 0;
+     ADD_TEST(test_ml_kem);
+     return 1;
+ }
+--- a/test/ml_kem_internal_test.c
++++ b/test/ml_kem_internal_test.c
+@@ -89,6 +89,25 @@
+     },
+ };
+ 
++
++
++/* Reporting only. Each terminal event is emitted at an existing verdict. */
++#include <stdio.h>
++#include <string.h>
++static char pqc_active[1024];
++static void pqc_event(const char *event, const char *id, const char *status) {
++    FILE *f = fopen("/tmp/pqc-individual.events", "a");
++    if (!f) { perror("case event file"); abort(); }
++    fprintf(f, "PQC_CASE_EVENT {\"event\":\"%s\",\"id\":\"openssl__openssl-26715-ml-kem::%s\",\"status\":\"%s\"}\n", event, id, status);
++    if (fclose(f)) abort();
++}
++static void pqc_begin(const char *id) {
++    snprintf(pqc_active, sizeof(pqc_active), "%s", id);
++    pqc_event("case_start", pqc_active, "");
++}
++static void pqc_end(const char *status) {
++    if (*pqc_active) { pqc_event("case_result", pqc_active, status); *pqc_active = 0; }
++}
+ 
+ static int sanity_test(void)
+ {
+@@ -113,6 +132,8 @@
+     decap_entropy = ml_kem_public_entropy + ML_KEM_RANDOM_BYTES;
+ 
+     for (i = 0; i < (int) OSSL_NELEM(alg); ++i) {
++char pqc_id[256]; snprintf(pqc_id,sizeof(pqc_id),"sanity_test/Parameter_%d",i); pqc_begin(pqc_id);
++
+         OSSL_PARAM params[3];
+         uint8_t hash[32];
+         uint8_t shared_secret[ML_KEM_SHARED_SECRET_BYTES];
+@@ -247,13 +268,15 @@
+         ret2 = 0;
+ 
+     done:
++ pqc_end(ret2 == 0 ? "PASSED" : "FAILED");
+         if (ret2 != 0)
+             ret = ret2;
+         ossl_ml_kem_key_free(private_key);
+         ossl_ml_kem_key_free(public_key);
+         OPENSSL_free(encoded_public_key);
+         OPENSSL_free(ciphertext);
+-    }
++
++}
+     EVP_MD_free(sha256);
+     return ret == 0;
+ }

@@ -1,0 +1,498 @@
+From 3197f51dcd80e1d91a8ad0ab533a40bb3f60cff8 Mon Sep 17 00:00:00 2001
+From: Fabian Albert <fabian.albert@rohde-schwarz.com>
+Date: Wed, 2 Apr 2025 16:57:12 +0200
+Subject: [PATCH] ML-KEM: Support for expanded private keys
+
+---
+ doc/api_ref/pubkey.rst                        |  9 ++-
+ src/lib/pubkey/kyber/kyber_common/kyber.cpp   | 35 +++++++--
+ src/lib/pubkey/kyber/kyber_common/kyber.h     | 49 ++++++++++++
+ .../kyber/kyber_common/kyber_constants.cpp    | 14 +---
+ .../kyber/kyber_common/kyber_constants.h      | 15 ++--
+ .../pubkey/kyber/kyber_common/kyber_keys.cpp  | 74 +++++++++++++++++++
+ .../pubkey/kyber/kyber_common/kyber_keys.h    | 14 ++++
+ .../kyber/kyber_round3/kyber_round3_impl.cpp  | 57 --------------
+ .../kyber/kyber_round3/kyber_round3_impl.h    |  6 --
+ src/lib/pubkey/kyber/ml_kem/ml_kem_impl.cpp   | 19 -----
+ src/lib/pubkey/kyber/ml_kem/ml_kem_impl.h     |  6 --
+ 11 files changed, 185 insertions(+), 113 deletions(-)
+
+diff --git a/doc/api_ref/pubkey.rst b/doc/api_ref/pubkey.rst
+index c0066d4a314..28a2fb97e14 100644
+--- a/doc/api_ref/pubkey.rst
++++ b/doc/api_ref/pubkey.rst
+@@ -172,9 +172,12 @@ ML-KEM (FIPS 203)
+ ~~~~~~~~~~~~~~~~~
+ 
+ Post-quantum key encapsulation scheme based on (structured) lattices. This
+-algorithm is standardized in FIPS 203. Decapsulation keys are always stored and
+-expanded from the 64-byte private random seeds (``d || z``), loading the
+-expanded key format specified in FIPS 203 is explicitly not supported.
++algorithm is standardized in FIPS 203. New decapsulation keys are stored and
++expanded from the 64-byte private random seeds (``d || z``).
++Keys imported as seeds are always serialized as seeds, while keys imported in
++expanded format (as specified in FIPS 203) are serialized in expanded format.
++Exporting seeds as expanded keys is supported using ML-KEM private key-specific
++methods.
+ 
+ Support for ML-KEM is implemented in the module ``ml_kem``.
+ 
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber.cpp b/src/lib/pubkey/kyber/kyber_common/kyber.cpp
+index cd51b9be153..ae1b57d33db 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber.cpp
++++ b/src/lib/pubkey/kyber/kyber_common/kyber.cpp
+@@ -242,12 +242,15 @@ Kyber_PrivateKey::Kyber_PrivateKey(const AlgorithmIdentifier& alg_id, std::span<
+ Kyber_PrivateKey::Kyber_PrivateKey(std::span<const uint8_t> sk, KyberMode m) {
+    KyberConstants mode(m);
+ 
+-   if(mode.private_key_bytes() != sk.size()) {
++   if(mode.mode().is_ml_kem() && sk.size() == mode.seed_private_key_bytes()) {
++      std::tie(m_public, m_private) = Seed_Expanding_Keypair_Codec().decode_keypair(sk, std::move(mode));
++   } else if(sk.size() == mode.expanded_private_key_bytes()) {
++      std::tie(m_public, m_private) = Expanded_Keypair_Codec().decode_keypair(sk, std::move(mode));
++   } else if(!mode.mode().is_ml_kem() && sk.size() == mode.seed_private_key_bytes()) {
++      throw Invalid_Argument("Kyber round 3 private keys do not support the seed format");
++   } else {
+       throw Invalid_Argument("Private key does not have the correct byte count");
+    }
+-
+-   const auto& codec = mode.keypair_codec();
+-   std::tie(m_public, m_private) = codec.decode_keypair(sk, std::move(mode));
+ }
+ 
+ std::unique_ptr<Public_Key> Kyber_PrivateKey::public_key() const {
+@@ -259,7 +262,7 @@ secure_vector<uint8_t> Kyber_PrivateKey::raw_private_key_bits() const {
+ }
+ 
+ secure_vector<uint8_t> Kyber_PrivateKey::private_key_bits() const {
+-   return m_private->mode().keypair_codec().encode_keypair({m_public, m_private});
++   return private_key_bits_with_format(private_key_format());
+ }
+ 
+ bool Kyber_PrivateKey::check_key(RandomNumberGenerator& rng, bool strong) const {
+@@ -325,4 +328,26 @@ std::unique_ptr<PK_Ops::KEM_Decryption> Kyber_PrivateKey::create_kem_decryption_
+    throw Provider_Not_Found(algo_name(), provider);
+ }
+ 
++MlPrivateKeyFormat Kyber_PrivateKey::private_key_format() const {
++   if(mode().is_ml_kem() && m_private->seed().d.has_value()) {
++      return MlPrivateKeyFormat::Seed;
++   }
++   return MlPrivateKeyFormat::Expanded;
++}
++
++secure_vector<uint8_t> Kyber_PrivateKey::private_key_bits_with_format(MlPrivateKeyFormat format) const {
++   if(format == MlPrivateKeyFormat::Seed && private_key_format() != MlPrivateKeyFormat::Seed) {
++      throw Encoding_Error("Expanded private keys do not support the seed format");
++   }
++   const auto codec = [&]() -> std::unique_ptr<Kyber_Keypair_Codec> {
++      switch(format) {
++         case MlPrivateKeyFormat::Seed:
++            return std::make_unique<Seed_Expanding_Keypair_Codec>();
++         case MlPrivateKeyFormat::Expanded:
++            return std::make_unique<Expanded_Keypair_Codec>();
++      }
++      BOTAN_ASSERT_UNREACHABLE();
++   }();
++   return codec->encode_keypair({m_public, m_private});
++}
+ }  // namespace Botan
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber.h b/src/lib/pubkey/kyber/kyber_common/kyber.h
+index 78d1cd61293..7b295bdbeac 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber.h
++++ b/src/lib/pubkey/kyber/kyber_common/kyber.h
+@@ -77,6 +77,17 @@ class BOTAN_PUBLIC_API(3, 0) KyberMode {
+       Mode m_mode;
+ };
+ 
++/// Byte encoding format of ML-KEM and ML-DSA the private key
++enum class MlPrivateKeyFormat {
++   /// Only supported for ML-KEM/ML-DSA keys:
++   /// - ML-KEM: 64-byte seed: d || z
++   /// - ML-DSA: 32-byte seed: xi (private_key_bits_with_format not yet
++   ///   yet supported for ML-DSA)
++   Seed,
++   /// The expanded format, i.e., the format specified in FIPS-203/204.
++   Expanded,
++};
++
+ class Kyber_PublicKeyInternal;
+ class Kyber_PrivateKeyInternal;
+ 
+@@ -138,10 +149,28 @@ BOTAN_DIAGNOSTIC_IGNORE_INHERITED_VIA_DOMINANCE
+ class BOTAN_PUBLIC_API(3, 0) Kyber_PrivateKey final : public virtual Kyber_PublicKey,
+                                                       public virtual Private_Key {
+    public:
++      /**
++       * Create a new private key. The private key will be encoded as the 64 byte
++       * seed.
++       */
+       Kyber_PrivateKey(RandomNumberGenerator& rng, KyberMode mode);
+ 
++      /**
++       * Import a private key using its key bytes. Supported are key bytes as
++       * 64-byte seeds (not supported for Kyber Round 3 instances),
++       * as well as the expanded encoding specified by FIPS 203. Note that the
++       * encoding used in this constructor is reflected by the calls for
++       * private_key_bits, private_key_info, etc.
++       */
+       Kyber_PrivateKey(std::span<const uint8_t> sk, KyberMode mode);
+ 
++      /**
++       * Import a private key using its key bytes. Supported are key bytes as
++       * 64-byte seeds (not supported for Kyber Round 3 instances),
++       * as well as the expanded encoding specified by FIPS 203. Note that the
++       * encoding used in this constructor is reflected by the calls for
++       * private_key_bits, private_key_info, etc.
++       */
+       Kyber_PrivateKey(const AlgorithmIdentifier& alg_id, std::span<const uint8_t> key_bits);
+ 
+       std::unique_ptr<Public_Key> public_key() const override;
+@@ -156,6 +185,26 @@ class BOTAN_PUBLIC_API(3, 0) Kyber_PrivateKey final : public virtual Kyber_Publi
+                                                                        std::string_view params,
+                                                                        std::string_view provider) const override;
+ 
++      /**
++       * The private key format from which the key was loaded. It is the format
++       * used for the private_key_bits(), raw_private_key_bits() andFIPS
++       * private_key_info() methods.
++       *
++       * Note that keys in Seed format can be serialized to Expanded format
++       * using the method private_key_bits_with_format but NOT the other way
++       * around.
++       */
++      MlPrivateKeyFormat private_key_format() const;
++
++      /**
++       * Encode the private key in the specified format. Note that the seed
++       * format is only available for new ML-KEM keys and those loaded from
++       * seeds.
++       * @throws Encoding_Error if the private key cannot be encoded in the
++       *         requested format.
++       */
++      secure_vector<uint8_t> private_key_bits_with_format(MlPrivateKeyFormat format) const;
++
+    private:
+       friend class Kyber_KEM_Decryptor;
+ 
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber_constants.cpp b/src/lib/pubkey/kyber/kyber_common/kyber_constants.cpp
+index b1db2f626a4..53759c4dc51 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber_constants.cpp
++++ b/src/lib/pubkey/kyber/kyber_common/kyber_constants.cpp
+@@ -70,21 +70,18 @@ KyberConstants::KyberConstants(KyberMode mode) : m_mode(mode) {
+ #ifdef BOTAN_HAS_KYBER_90S
+    if(mode.is_kyber_round3() && mode.is_90s()) {
+       m_symmetric_primitives = std::make_unique<Kyber_90s_Symmetric_Primitives>();
+-      m_keypair_codec = std::make_unique<Kyber_Expanded_Keypair_Codec>();
+    }
+ #endif
+ 
+ #ifdef BOTAN_HAS_KYBER
+    if(mode.is_kyber_round3() && mode.is_modern()) {
+       m_symmetric_primitives = std::make_unique<Kyber_Modern_Symmetric_Primitives>();
+-      m_keypair_codec = std::make_unique<Kyber_Expanded_Keypair_Codec>();
+    }
+ #endif
+ 
+ #ifdef BOTAN_HAS_ML_KEM
+    if(mode.is_ml_kem()) {
+       m_symmetric_primitives = std::make_unique<ML_KEM_Symmetric_Primitives>();
+-      m_keypair_codec = std::make_unique<ML_KEM_Expanding_Keypair_Codec>();
+    }
+ #endif
+ 
+@@ -92,14 +89,9 @@ KyberConstants::KyberConstants(KyberMode mode) : m_mode(mode) {
+    m_polynomial_vector_bytes = (bitlen(Q) * (N / 8)) * k();
+    m_polynomial_vector_compressed_bytes = d_u() * k() * (N / 8);
+    m_polynomial_compressed_bytes = d_v() * (N / 8);
+-   m_private_key_bytes = static_cast<uint32_t>([this] {
+-      if(m_mode.is_ml_kem()) {
+-         // ML-KEM's private keys are simply expanded from their seeds.
+-         return 2 * SEED_BYTES;
+-      } else {
+-         return m_polynomial_vector_bytes + public_key_bytes() + PUBLIC_KEY_HASH_BYTES + SEED_BYTES;
+-      }
+-   }());
++   m_expanded_private_key_bytes =
++      static_cast<uint32_t>(m_polynomial_vector_bytes + public_key_bytes() + PUBLIC_KEY_HASH_BYTES + SEED_BYTES);
++   m_seed_private_key_bytes = 2 * SEED_BYTES;
+ 
+    if(!m_symmetric_primitives) {
+       throw Not_Implemented("requested Kyber mode is not enabled in this build");
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber_constants.h b/src/lib/pubkey/kyber/kyber_common/kyber_constants.h
+index ae2987cd576..f245974dd13 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber_constants.h
++++ b/src/lib/pubkey/kyber/kyber_common/kyber_constants.h
+@@ -110,15 +110,17 @@ class KyberConstants final {
+       /// byte length of an encoded public key
+       size_t public_key_bytes() const { return polynomial_vector_bytes() + SEED_BYTES; }
+ 
+-      /// byte length of an encoded private key
+-      size_t private_key_bytes() const { return m_private_key_bytes; }
++      /// byte length of a private key with expanded encoding as defined
++      //  in FIPS 203
++      size_t expanded_private_key_bytes() const { return m_expanded_private_key_bytes; }
++
++      /// byte length of an private key encoded as the seed: d || z
++      size_t seed_private_key_bytes() const { return m_seed_private_key_bytes; }
+ 
+       /// @}
+ 
+       Kyber_Symmetric_Primitives& symmetric_primitives() const { return *m_symmetric_primitives; }
+ 
+-      Kyber_Keypair_Codec& keypair_codec() const { return *m_keypair_codec; }
+-
+    private:
+       KyberMode m_mode;
+ 
+@@ -131,9 +133,10 @@ class KyberConstants final {
+       uint32_t m_polynomial_vector_bytes;
+       uint32_t m_polynomial_vector_compressed_bytes;
+       uint32_t m_polynomial_compressed_bytes;
+-      uint32_t m_private_key_bytes;
+ 
+-      std::unique_ptr<Kyber_Keypair_Codec> m_keypair_codec;
++      uint32_t m_expanded_private_key_bytes;
++      uint32_t m_seed_private_key_bytes;
++
+       std::unique_ptr<Kyber_Symmetric_Primitives> m_symmetric_primitives;
+ };
+ 
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber_keys.cpp b/src/lib/pubkey/kyber/kyber_common/kyber_keys.cpp
+index d6a9cfe91b8..e876840e5d9 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber_keys.cpp
++++ b/src/lib/pubkey/kyber/kyber_common/kyber_keys.cpp
+@@ -27,6 +27,80 @@ KyberSerializedPublicKey validate_public_key_length(KyberSerializedPublicKey pub
+ 
+ }  // namespace
+ 
++/**
++ * Key decoding as specified in Crystals Kyber (Version 3.01),
++ * Algorithms 4 (CPAPKE.KeyGen()), and 7 (CCAKEM.KeyGen())
++ *
++ * Public Key: pk  := (encode(t) || rho)
++ * Secret Key: sk' := encode(s)
++ *
++ * Expanded Secret Key: sk  := (sk' || pk || H(pk) || z)
++ */
++KyberInternalKeypair Expanded_Keypair_Codec::decode_keypair(std::span<const uint8_t> sk, KyberConstants mode) const {
++   auto scope = CT::scoped_poison(sk);
++   BufferSlicer s(sk);
++
++   auto skpv = Kyber_Algos::decode_polynomial_vector(s.take(mode.polynomial_vector_bytes()), mode);
++   auto pub_key = s.copy<KyberSerializedPublicKey>(mode.public_key_bytes());
++   auto puk_key_hash = s.take<KyberHashedPublicKey>(KyberConstants::PUBLIC_KEY_HASH_BYTES);
++   auto z = s.copy<KyberImplicitRejectionValue>(KyberConstants::SEED_BYTES);
++
++   BOTAN_ASSERT_NOMSG(s.empty());
++
++   CT::unpoison_all(pub_key, puk_key_hash, skpv, z);
++
++   KyberInternalKeypair keypair{
++      std::make_shared<Kyber_PublicKeyInternal>(mode, std::move(pub_key)),
++      std::make_shared<Kyber_PrivateKeyInternal>(
++         std::move(mode),
++         std::move(skpv),
++         KyberPrivateKeySeed{std::nullopt,  // Reading from an expanded and encoded
++                             // private key cannot reconstruct the
++                             // original seed from key generation.
++                             std::move(z)}),
++   };
++
++   BOTAN_ASSERT(keypair.first && keypair.second, "reading private key encoding");
++   BOTAN_ARG_CHECK(keypair.first->H_public_key_bits_raw().size() == puk_key_hash.size() &&
++                      std::equal(keypair.first->H_public_key_bits_raw().begin(),
++                                 keypair.first->H_public_key_bits_raw().end(),
++                                 puk_key_hash.begin()),
++                   "public key's hash does not match the stored hash");
++
++   return keypair;
++}
++
++secure_vector<uint8_t> Expanded_Keypair_Codec::encode_keypair(KyberInternalKeypair keypair) const {
++   BOTAN_ASSERT_NONNULL(keypair.first);
++   BOTAN_ASSERT_NONNULL(keypair.second);
++   const auto& mode = keypair.first->mode();
++   auto scope = CT::scoped_poison(*keypair.second);
++   auto result = concat(Kyber_Algos::encode_polynomial_vector(keypair.second->s().reduce(), mode),
++                        keypair.first->public_key_bits_raw(),
++                        keypair.first->H_public_key_bits_raw(),
++                        keypair.second->z());
++   CT::unpoison(result);
++   return result;
++}
++
++KyberInternalKeypair Seed_Expanding_Keypair_Codec::decode_keypair(std::span<const uint8_t> private_key,
++                                                                  KyberConstants mode) const {
++   BufferSlicer s(private_key);
++   auto seed = KyberPrivateKeySeed{
++      s.copy<KyberSeedRandomness>(KyberConstants::SEED_BYTES),
++      s.copy<KyberImplicitRejectionValue>(KyberConstants::SEED_BYTES),
++   };
++   BOTAN_ASSERT_NOMSG(s.empty());
++   return Kyber_Algos::expand_keypair(std::move(seed), std::move(mode));
++}
++
++secure_vector<uint8_t> Seed_Expanding_Keypair_Codec::encode_keypair(KyberInternalKeypair keypair) const {
++   BOTAN_ASSERT_NONNULL(keypair.second);
++   const auto& seed = keypair.second->seed();
++   BOTAN_ARG_CHECK(seed.d.has_value(), "Cannot encode keypair without the full private seed");
++   return concat<secure_vector<uint8_t>>(seed.d.value(), seed.z);
++};
++
+ Kyber_PublicKeyInternal::Kyber_PublicKeyInternal(KyberConstants mode, KyberSerializedPublicKey public_key) :
+       m_mode(std::move(mode)),
+       m_public_key_bits_raw(validate_public_key_length(std::move(public_key), m_mode.public_key_bytes())),
+diff --git a/src/lib/pubkey/kyber/kyber_common/kyber_keys.h b/src/lib/pubkey/kyber/kyber_common/kyber_keys.h
+index 925a651b93d..49f6b34f30d 100644
+--- a/src/lib/pubkey/kyber/kyber_common/kyber_keys.h
++++ b/src/lib/pubkey/kyber/kyber_common/kyber_keys.h
+@@ -26,6 +26,20 @@ class Kyber_Keypair_Codec {
+       virtual KyberInternalKeypair decode_keypair(std::span<const uint8_t> private_key, KyberConstants mode) const = 0;
+ };
+ 
++/// Codec for expanded private keys (as specified in FIPS 203)
++class Expanded_Keypair_Codec final : public Kyber_Keypair_Codec {
++   public:
++      KyberInternalKeypair decode_keypair(std::span<const uint8_t> buffer, KyberConstants mode) const override;
++      secure_vector<uint8_t> encode_keypair(KyberInternalKeypair private_key) const override;
++};
++
++/// Codec for private keys as 64-byte seeds: d || z
++class Seed_Expanding_Keypair_Codec final : public Kyber_Keypair_Codec {
++   public:
++      KyberInternalKeypair decode_keypair(std::span<const uint8_t> buffer, KyberConstants mode) const override;
++      secure_vector<uint8_t> encode_keypair(KyberInternalKeypair keypair) const override;
++};
++
+ class Kyber_PublicKeyInternal {
+    public:
+       Kyber_PublicKeyInternal(KyberConstants mode, KyberSerializedPublicKey public_key);
+diff --git a/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.cpp b/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.cpp
+index eec4e669f2c..f2cf37650c5 100644
+--- a/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.cpp
++++ b/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.cpp
+@@ -62,61 +62,4 @@ void Kyber_KEM_Decryptor::decapsulate(StrongSpan<KyberSharedSecret> out_shared_k
+    CT::unpoison(out_shared_key);
+ }
+ 
+-/**
+- * Key decoding as specified in Crystals Kyber (Version 3.01),
+- * Algorithms 4 (CPAPKE.KeyGen()), and 7 (CCAKEM.KeyGen())
+- *
+- * Public Key: pk  := (encode(t) || rho)
+- * Secret Key: sk' := encode(s)
+- *
+- * Expanded Secret Key: sk  := (sk' || pk || H(pk) || z)
+- */
+-KyberInternalKeypair Kyber_Expanded_Keypair_Codec::decode_keypair(std::span<const uint8_t> sk,
+-                                                                  KyberConstants mode) const {
+-   auto scope = CT::scoped_poison(sk);
+-   BufferSlicer s(sk);
+-
+-   auto skpv = Kyber_Algos::decode_polynomial_vector(s.take(mode.polynomial_vector_bytes()), mode);
+-   auto pub_key = s.copy<KyberSerializedPublicKey>(mode.public_key_bytes());
+-   auto puk_key_hash = s.take<KyberHashedPublicKey>(KyberConstants::PUBLIC_KEY_HASH_BYTES);
+-   auto z = s.copy<KyberImplicitRejectionValue>(KyberConstants::SEED_BYTES);
+-
+-   BOTAN_ASSERT_NOMSG(s.empty());
+-
+-   CT::unpoison_all(pub_key, puk_key_hash, skpv, z);
+-
+-   KyberInternalKeypair keypair{
+-      std::make_shared<Kyber_PublicKeyInternal>(mode, std::move(pub_key)),
+-      std::make_shared<Kyber_PrivateKeyInternal>(
+-         std::move(mode),
+-         std::move(skpv),
+-         KyberPrivateKeySeed{std::nullopt,  // Reading from an expanded and encoded
+-                                            // private key cannot reconstruct the
+-                                            // original seed from key generation.
+-                             std::move(z)}),
+-   };
+-
+-   BOTAN_ASSERT(keypair.first && keypair.second, "reading private key encoding");
+-   BOTAN_ARG_CHECK(keypair.first->H_public_key_bits_raw().size() == puk_key_hash.size() &&
+-                      std::equal(keypair.first->H_public_key_bits_raw().begin(),
+-                                 keypair.first->H_public_key_bits_raw().end(),
+-                                 puk_key_hash.begin()),
+-                   "public key's hash does not match the stored hash");
+-
+-   return keypair;
+-}
+-
+-secure_vector<uint8_t> Kyber_Expanded_Keypair_Codec::encode_keypair(KyberInternalKeypair keypair) const {
+-   BOTAN_ASSERT_NONNULL(keypair.first);
+-   BOTAN_ASSERT_NONNULL(keypair.second);
+-   const auto& mode = keypair.first->mode();
+-   auto scope = CT::scoped_poison(*keypair.second);
+-   auto result = concat(Kyber_Algos::encode_polynomial_vector(keypair.second->s().reduce(), mode),
+-                        keypair.first->public_key_bits_raw(),
+-                        keypair.first->H_public_key_bits_raw(),
+-                        keypair.second->z());
+-   CT::unpoison(result);
+-   return result;
+-}
+-
+ }  // namespace Botan
+diff --git a/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.h b/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.h
+index 5c04406acfc..03c3d3bf9de 100644
+--- a/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.h
++++ b/src/lib/pubkey/kyber/kyber_round3/kyber_round3_impl.h
+@@ -53,12 +53,6 @@ class Kyber_KEM_Decryptor final : public Kyber_KEM_Decryptor_Base {
+       std::shared_ptr<const Kyber_PrivateKeyInternal> m_private_key;
+ };
+ 
+-class Kyber_Expanded_Keypair_Codec final : public Kyber_Keypair_Codec {
+-   public:
+-      KyberInternalKeypair decode_keypair(std::span<const uint8_t> buffer, KyberConstants mode) const override;
+-      secure_vector<uint8_t> encode_keypair(KyberInternalKeypair private_key) const override;
+-};
+-
+ }  // namespace Botan
+ 
+ #endif
+diff --git a/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.cpp b/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.cpp
+index 1ff191141df..e14136b2150 100644
+--- a/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.cpp
++++ b/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.cpp
+@@ -67,23 +67,4 @@ void ML_KEM_Decryptor::decapsulate(StrongSpan<KyberSharedSecret> out_shared_key,
+ 
+    CT::unpoison(out_shared_key);
+ }
+-
+-KyberInternalKeypair ML_KEM_Expanding_Keypair_Codec::decode_keypair(std::span<const uint8_t> private_key,
+-                                                                    KyberConstants mode) const {
+-   BufferSlicer s(private_key);
+-   auto seed = KyberPrivateKeySeed{
+-      s.copy<KyberSeedRandomness>(KyberConstants::SEED_BYTES),
+-      s.copy<KyberImplicitRejectionValue>(KyberConstants::SEED_BYTES),
+-   };
+-   BOTAN_ASSERT_NOMSG(s.empty());
+-   return Kyber_Algos::expand_keypair(std::move(seed), std::move(mode));
+-}
+-
+-secure_vector<uint8_t> ML_KEM_Expanding_Keypair_Codec::encode_keypair(KyberInternalKeypair keypair) const {
+-   BOTAN_ASSERT_NONNULL(keypair.second);
+-   const auto& seed = keypair.second->seed();
+-   BOTAN_ARG_CHECK(seed.d.has_value(), "Cannot encode keypair without the full private seed");
+-   return concat<secure_vector<uint8_t>>(seed.d.value(), seed.z);
+-};
+-
+ }  // namespace Botan
+diff --git a/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.h b/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.h
+index 64cc52b9ab1..d2745b98862 100644
+--- a/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.h
++++ b/src/lib/pubkey/kyber/ml_kem/ml_kem_impl.h
+@@ -105,12 +105,6 @@ class ML_KEM_Symmetric_Primitives final : public Kyber_Symmetric_Primitives {
+       std::unique_ptr<Botan::XOF> m_shake256;
+ };
+ 
+-class ML_KEM_Expanding_Keypair_Codec final : public Kyber_Keypair_Codec {
+-   public:
+-      KyberInternalKeypair decode_keypair(std::span<const uint8_t> buffer, KyberConstants mode) const override;
+-      secure_vector<uint8_t> encode_keypair(KyberInternalKeypair keypair) const override;
+-};
+-
+ }  // namespace Botan
+ 
+ #endif

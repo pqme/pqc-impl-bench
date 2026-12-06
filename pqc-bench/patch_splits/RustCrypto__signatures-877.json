@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "instance_id": "RustCrypto__signatures-877",
+  "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+  "reason": "Reviewed separation of embedded Rust tests, test helpers, benchmarks, and Cargo test dependencies/benchmark registration. Selected integration tests are unchanged.",
+  "input_patch_sha256": "33f70eefeed0528a23458988193f67373baa45528a07ec0b987baf26b23c7de0",
+  "input_test_patch_sha256": "680f67095add40511ea961d347dc6ab810403b392803bd81f13a2059d2c9aa04",
+  "reconstructed_tree": "d6b073fe9622f4f271f94d3b2615cd986714249b",
+  "test_tree": "f78638d2de6b74913a388d40fbb483399e93ad37",
+  "files": {
+    "ml-dsa/src/crypto.rs": {
+      "sha256": "7ded7f151485b87c6427a93b31e0a5a8fda07d551eef5d18b43b0b345b2f3474",
+      "test_ranges": [
+        [
+          56,
+          93
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "6ec668d60fafa7a0b11cea7700060c6779a2df8b3fa67d6ee044c4d4674aed0e"
+      ]
+    },
+    "ml-dsa/src/encode.rs": {
+      "sha256": "bfb2fe6a22044800273aa1d04a51fd1e53384543f65154420a0075bcd3388e41",
+      "test_ranges": [
+        [
+          108,
+          286
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "c3e63b79a261afa5486c7e44b5931315f3cbf98cc61db7c6f686017d7730d296"
+      ]
+    },
+    "ml-dsa/src/module_lattice/util.rs": {
+      "sha256": "77e5df4cb728eaaf0b047385dc83278d6c806d2e418ae2e5991b59533d60d01a",
+      "test_ranges": [
+        [
+          108,
+          154
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "cf893831c87f048c33369ee8eafd0dc50ad3f5266e1f279601b7b035a15d87cf"
+      ]
+    },
+    "ml-dsa/src/ntt.rs": {
+      "sha256": "893fc64a952c292f8f2f76ce109e6ea5f078bede5b188a8ba3e8b0adefb6c773",
+      "test_ranges": [
+        [
+          142,
+          233
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "549509354832d73ff146e7f5d6c8156ad530db57ccba873825cb22080b908ce3"
+      ]
+    },
+    "ml-dsa/src/sampling.rs": {
+      "sha256": "158aa4954cfa4f5a29b628b3f4ea95e5e5e320b15329f84b7d42048c7df90d2d",
+      "test_ranges": [
+        [
+          183,
+          250
+        ]
+      ],
+      "base_content": "",
+      "test_chunks_sha256": [
+        "389a50e81e6ad3c1b0c52003dad13d7f401ef1b11a168f77d8be0ff3ccf02aa3"
+      ]
+    },
+    "ml-dsa/src/lib.rs": {
+      "sha256": "76b123c00912e7acbdcccd8745eb7fc933e0c4d459c62081be3f2463450a2765",
+      "test_ranges": [
+        [
+          610,
+          686
+        ]
+      ],
+      "base_content": "#![no_std]\n#![doc = include_str!(\"../README.md\")]\n",
+      "test_chunks_sha256": [
+        "f435ff40cb4ddd1d9f37cacf4e87d629bd6194587ab5f8c6474194e40cd21217"
+      ]
+    },
+    "ml-dsa/Cargo.toml": {
+      "sha256": "1ee6151382266b4c31c889250d074ee3585f4dc3de086c66e82def4c66a904de",
+      "test_ranges": [
+        [
+          30,
+          41
+        ]
+      ],
+      "base_content": "[package]\nname = \"ml-dsa\"\ndescription = \"\"\"\nPure Rust implementation of ML-DSA (formerly known as CRYSTALS-Dilithium) as\ndescribed in the FIPS-204 Inital Public Draft\n\"\"\"\nversion = \"0.1.0-pre\"\nedition = \"2021\"\nrust-version = \"1.75\"\nlicense = \"Apache-2.0 OR MIT\"\nhomepage = \"https://github.com/RustCrypto/signatures/tree/master/ml-dsa\"\nrepository = \"https://github.com/RustCrypto/signatures\"\nreadme = \"README.md\"\ncategories = [\"cryptography\"]\nkeywords = [\"crypto\", \"signature\"]\n\n[dependencies]\nsignature = { version = \"2.3.0-pre.4\", features = [\"rand_core\"] }\n",
+      "test_chunks_sha256": [
+        "1b5022937fac4aa7a628df62e450b11fc68c2c72911ad3b20c72a95c6d46f509"
+      ]
+    }
+  },
+  "whole_test_files": [
+    "ml-dsa/benches/ml_dsa.rs"
+  ],
+  "gold_patch_sha256": "127cfacb748c44c683b1da38e5667c9f77de0af9580bcecd190b138608123778",
+  "test_patch_sha256": "00430db5e2c44048c662ed67c9a54ce5b3464c6bf6e10870319dd1913155b65d",
+  "shared_paths": [
+    "ml-dsa/Cargo.toml",
+    "ml-dsa/src/crypto.rs",
+    "ml-dsa/src/encode.rs",
+    "ml-dsa/src/lib.rs",
+    "ml-dsa/src/module_lattice/util.rs",
+    "ml-dsa/src/ntt.rs",
+    "ml-dsa/src/sampling.rs"
+  ],
+  "upstream_commit": "1d3a1d19451fd7aff4370cabdf0f9a6ec1d153c5",
+  "reference_evidence": "test-dependencies-20261116",
+  "image": {
+    "original_id": "sha256:b05787b33ce1317449fa6747992c5da688c3d1dc6fd5ac0631aa2f6d4c676a3d",
+    "original_reference": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-dcc706bd97719847@sha256:dc8a3b4a51d12f44f90833306a714c9b7baa36e1b4ad4de1bfe4fd850b7f9863",
+    "id": "sha256:06d0b8d2abebbf379289ea8d9f4bc0c9266713cc2e30185d6cf957d175ef7186",
+    "local_tag": "pqc-bench/rustcrypto__signatures-877:manual-split-20261114",
+    "published_reference": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-manual-split-20261114-06d0b8d2abeb@sha256:80fdd306196df9a3ac27d33fe5304ca73f73ceb36c6e41794712752699def3d9"
+  },
+  "cargo_test_metadata": {
+    "ml-dsa/Cargo.toml": {
+      "dev-dependencies": {
+        "criterion": "0.5.1",
+        "hex": {
+          "version": "0.4.3",
+          "features": [
+            "serde"
+          ]
+        },
+        "hex-literal": "0.4.1",
+        "rand": "0.8.5",
+        "serde": {
+          "version": "1.0.215",
+          "features": [
+            "derive"
+          ]
+        },
+        "serde_json": "1.0.132"
+      },
+      "bench": [
+        {
+          "name": "ml_dsa",
+          "harness": false
+        }
+      ]
+    }
+  }
+}

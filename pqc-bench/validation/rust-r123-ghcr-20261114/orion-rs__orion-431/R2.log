@@ -1,0 +1,125 @@
+=== ["git", "rev-parse", "HEAD"] ===
+a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+8214c93b0ded19b957398f36155c41ebb3dee7c3437725641d957096d620bdad  /tmp/test.patch
+c97e3a4ff7b5ea2f56f2bd093596d2b9cb75cd6faef10273c4b315b7fd28a5ed  /tmp/fix.patch
+
+=== ["git", "apply", "--whitespace=nowarn", "--ignore-whitespace", "/tmp/test.patch"] ===
+
+=== ["sha256sum", "tests/kem/mlkem/nist_encap_decap.rs"] ===
+099a7278df2e93cf593656927ccee5ab98e9ebada7b1fc9c828ef1a05c50dbc0  tests/kem/mlkem/nist_encap_decap.rs
+
+=== ["sha256sum", "tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json"] ===
+1e9508626e3f36f7878dc5924153e721934bb567129cee9363d7923805987c2b  tests/test_data/third_party/nist/ML-KEM/ml_kem_encapdecap_internalProjection.json
+
+=== ["sha256sum", "tests/kem/mlkem/nist_keygen.rs"] ===
+1e5db9a20909f16c29f416805eddf651c28a9f568a6e2bef4562e4193dc726d0  tests/kem/mlkem/nist_keygen.rs
+
+=== ["sha256sum", "tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json"] ===
+3fc239bdc5e08e3413f1e0ada4b48e43fd7bc6e71a4744e80c718c8c73480d49  tests/test_data/third_party/nist/ML-KEM/ml_kem_keygen_internalProjection.json
+
+=== ["git", "apply", "--check", "/tmp/pqc-reporting.patch"] ===
+
+=== ["git", "apply", "/tmp/pqc-reporting.patch"] ===
+
+=== ["cargo", "fetch"] ===
+ Downloading crates ...
+  Downloaded windows-link v0.2.1
+  Downloaded winapi-util v0.1.11
+  Downloaded wasm-bindgen-shared v0.2.126
+  Downloaded r-efi v6.0.0
+  Downloaded wasm-bindgen-macro v0.2.126
+  Downloaded crunchy v0.2.4
+  Downloaded r-efi v5.3.0
+  Downloaded rustversion v1.0.23
+  Downloaded slab v0.4.12
+  Downloaded hermit-abi v0.5.2
+  Downloaded futures-core v0.3.33
+  Downloaded futures-task v0.3.33
+  Downloaded wit-bindgen v0.57.1
+  Downloaded wasip2 v1.0.4+wasi-0.2.12
+  Downloaded pin-project-lite v0.2.17
+  Downloaded wasm-bindgen-macro-support v0.2.126
+  Downloaded wasm-bindgen v0.2.126
+  Downloaded js-sys v0.3.103
+  Downloaded bumpalo v3.20.3
+  Downloaded futures-util v0.3.33
+  Downloaded web-sys v0.3.103
+  Downloaded windows-sys v0.61.2
+
+=== ["sha256sum", "Cargo.lock"] ===
+60c2e1f9017b83c078ba7e997a995c80e578c3e00dc8db9a525e2a0ede8c2c1c  Cargo.lock
+
+=== ["bash", "-c", "cargo test --offline --test mod 'kem::mlkem::nist_' --no-run"] ===
+   Compiling orion v0.17.8 (/repo)
+warning: `#[must_use]` attribute cannot be used on trait methods in impl blocks
+  --> src/util/u32x4.rs:34:5
+   |
+34 |     #[must_use]
+   |     ^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = help: `#[must_use]` can be applied to data types, foreign functions, functions, inherent methods, provided trait methods, required trait methods, and traits
+   = note: `#[warn(unused_attributes)]` (part of `#[warn(unused)]`) on by default
+
+warning: `#[must_use]` attribute cannot be used on trait methods in impl blocks
+  --> src/util/u64x4.rs:34:5
+   |
+34 |     #[must_use]
+   |     ^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = help: `#[must_use]` can be applied to data types, foreign functions, functions, inherent methods, provided trait methods, required trait methods, and traits
+
+warning: `orion` (lib) generated 2 warnings (run `cargo fix --lib -p orion` to apply 2 suggestions)
+error[E0432]: unresolved imports `orion::hazardous::kem::mlkem1024`, `orion::hazardous::kem::mlkem512`, `orion::hazardous::kem::mlkem768`
+ --> tests/kem/mlkem/mod.rs:2:29
+  |
+2 | use orion::hazardous::kem::{mlkem1024, mlkem512, mlkem768};
+  |                             ^^^^^^^^^  ^^^^^^^^  ^^^^^^^^ no `mlkem768` in `hazardous::kem`
+  |                             |          |
+  |                             |          no `mlkem512` in `hazardous::kem`
+  |                             no `mlkem1024` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem1024`
+ --> tests/kem/mlkem/nist_encap_decap.rs:4:5
+  |
+4 | use orion::hazardous::kem::mlkem1024;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem1024` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem512`
+ --> tests/kem/mlkem/nist_encap_decap.rs:5:5
+  |
+5 | use orion::hazardous::kem::mlkem512;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem512` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem768`
+ --> tests/kem/mlkem/nist_encap_decap.rs:6:5
+  |
+6 | use orion::hazardous::kem::mlkem768;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem768` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem1024`
+ --> tests/kem/mlkem/nist_keygen.rs:4:5
+  |
+4 | use orion::hazardous::kem::mlkem1024;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem1024` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem512`
+ --> tests/kem/mlkem/nist_keygen.rs:5:5
+  |
+5 | use orion::hazardous::kem::mlkem512;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem512` in `hazardous::kem`
+
+error[E0432]: unresolved import `orion::hazardous::kem::mlkem768`
+ --> tests/kem/mlkem/nist_keygen.rs:6:5
+  |
+6 | use orion::hazardous::kem::mlkem768;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no `mlkem768` in `hazardous::kem`
+
+For more information about this error, try `rustc --explain E0432`.
+error: could not compile `orion` (test "mod") due to 7 previous errors
+
+PQC_CASE_EVENT {"event": "run_start", "catalog_sha256": "ba2ba46fa469febab87c3dcbeaa20eff7ef18a111e53e850970b3222e7e9c8d6"}
+PQC_CASE_EVENT {"event":"run_end"}

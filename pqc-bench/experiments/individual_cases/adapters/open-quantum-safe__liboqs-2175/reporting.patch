@@ -1,0 +1,266 @@
+--- a/tests/test_helpers.c
++++ b/tests/test_helpers.c
+@@ -169,6 +169,50 @@
+ }
+ 
+ /* flip bits of the message (or signature) one at a time, and check that the verification fails */
++
++/* Reporting only. Each terminal event is emitted at an existing verdict. */
++#include <stdio.h>
++#include <string.h>
++static char pqc_active[1024];
++static void pqc_event(const char *event, const char *id, const char *status) {
++    FILE *f = fopen("/tmp/pqc-individual.events", "a");
++    if (!f) { perror("case event file"); abort(); }
++    fprintf(f, "PQC_CASE_EVENT {\"event\":\"%s\",\"id\":\"open-quantum-safe__liboqs-2175::%s\",\"status\":\"%s\"}\n", event, id, status);
++    if (fclose(f)) abort();
++}
++static void pqc_begin(const char *id) {
++    snprintf(pqc_active, sizeof(pqc_active), "%s", id);
++    pqc_event("case_start", pqc_active, "");
++}
++static void pqc_end(const char *status) {
++    if (*pqc_active) { pqc_event("case_result", pqc_active, status); *pqc_active = 0; }
++}
++
++
++/* Public, fixed test entropy. Missing or exhausted input fails closed. */
++static void pqc_input(const char *domain, unsigned char out[4096]) {
++    char path[1400]; FILE *f;
++    if (snprintf(path, sizeof(path), "/tmp/pqc-fixed-inputs/%s.bin", domain) >= (int)sizeof(path)) abort();
++    f = fopen(path, "rb");
++    if (!f || fread(out, 1, 4096, f) != 4096 || fgetc(f) != EOF) { perror(path); abort(); }
++    if (fclose(f)) abort();
++    f = fopen("/tmp/pqc-random.events", "a");
++    if (!f) abort();
++    fprintf(f, "{\"domain\":\"%s\"}\n", domain);
++    if (fclose(f)) abort();
++}
++
++static unsigned char pqc_entropy[4096];
++static size_t pqc_offset;
++static void pqc_randombytes(uint8_t *out, size_t n) {
++    if (n > sizeof(pqc_entropy) - pqc_offset) { fprintf(stderr,"fixed entropy exhausted\n"); abort(); }
++    memcpy(out, pqc_entropy + pqc_offset, n); pqc_offset += n;
++}
++static void pqc_rng(const char *domain) {
++    pqc_input(domain, pqc_entropy); pqc_offset = 0;
++    OQS_randombytes_custom_algorithm(pqc_randombytes);
++}
++
+ OQS_STATUS test_sig_bitflip(OQS_SIG *sig, uint8_t *message, size_t message_len, uint8_t *signature, size_t signature_len, uint8_t *public_key, bool bitflips_all[2], size_t bitflips[2], bool use_ctx, uint8_t *ctx, size_t ctx_i) {
+ 	OQS_STATUS rc;
+ 	/* the first test (EUF-CMA) flips bits of the message
+@@ -181,6 +225,14 @@
+ 		/* select the number of bitflips */
+ 		uint64_t bitflips_selected = bitflips_all[test] ? tampered_array_len * 8 : bitflips[test];
+ 		for (uint64_t i = 0; i < bitflips_selected; i ++) {
++char pqc_id[256], pqc_context[64];
++            if (!use_ctx) strcpy(pqc_context,"plain");
++            else if (!ctx) strcpy(pqc_context,"null_context");
++            else snprintf(pqc_context,sizeof(pqc_context),"context_%zu",ctx_i);
++            snprintf(pqc_id,sizeof(pqc_id),"%s/%s/%s_tamper/Trial_%llu",sig->method_name,pqc_context,test == 0 ? "message" : "signature",(unsigned long long)i);
++            pqc_begin(pqc_id);
++ char pqc_domain[1024]; snprintf(pqc_domain,sizeof(pqc_domain),"%s/bit",pqc_id); pqc_rng(pqc_domain);
++
+ 			uint64_t random_bit_index;
+ 			OQS_randombytes((uint8_t *)&random_bit_index, sizeof(random_bit_index));
+ 			OQS_TEST_CT_DECLASSIFY(&random_bit_index, sizeof(random_bit_index));
+@@ -189,7 +241,7 @@
+ 			/* flip the bit */
+ 			rc = flip_bit(tampered_array, tampered_array_len, bit_index);
+ 			if (rc != OQS_SUCCESS) {
+-				return OQS_ERROR;
++				pqc_end("FAILED"); return OQS_ERROR;
+ 			}
+ 			/* check that the verification fails */
+ 			if (use_ctx) {
+@@ -200,14 +252,17 @@
+ 			OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 			if (rc != OQS_ERROR) {
+ 				fprintf(stderr, "ERROR: OQS_SIG_verify should have failed after flipping bit %llu of the %s!\n", (unsigned long long)bit_index, (test == 0) ? "message" : "signature");
+-				return OQS_ERROR;
++				pqc_end("FAILED"); return OQS_ERROR;
+ 			}
+ 			/* flip back the bit */
+ 			rc = flip_bit(tampered_array, tampered_array_len, bit_index);
+ 			if (rc != OQS_SUCCESS) {
+-				return OQS_ERROR;
+-			}
+-		}
++				pqc_end("FAILED"); return OQS_ERROR;
++			}
++
++pqc_end("PASSED");
++
++}
+ 	}
+ 	return OQS_SUCCESS;
+ }
+--- a/tests/test_sig.c
++++ b/tests/test_sig.c
+@@ -20,6 +20,50 @@
+ typedef struct magic_s {
+ 	uint8_t val[31];
+ } magic_t;
++
++
++/* Reporting only. Each terminal event is emitted at an existing verdict. */
++#include <stdio.h>
++#include <string.h>
++static char pqc_active[1024];
++static void pqc_event(const char *event, const char *id, const char *status) {
++    FILE *f = fopen("/tmp/pqc-individual.events", "a");
++    if (!f) { perror("case event file"); abort(); }
++    fprintf(f, "PQC_CASE_EVENT {\"event\":\"%s\",\"id\":\"open-quantum-safe__liboqs-2175::%s\",\"status\":\"%s\"}\n", event, id, status);
++    if (fclose(f)) abort();
++}
++static void pqc_begin(const char *id) {
++    snprintf(pqc_active, sizeof(pqc_active), "%s", id);
++    pqc_event("case_start", pqc_active, "");
++}
++static void pqc_end(const char *status) {
++    if (*pqc_active) { pqc_event("case_result", pqc_active, status); *pqc_active = 0; }
++}
++
++
++/* Public, fixed test entropy. Missing or exhausted input fails closed. */
++static void pqc_input(const char *domain, unsigned char out[4096]) {
++    char path[1400]; FILE *f;
++    if (snprintf(path, sizeof(path), "/tmp/pqc-fixed-inputs/%s.bin", domain) >= (int)sizeof(path)) abort();
++    f = fopen(path, "rb");
++    if (!f || fread(out, 1, 4096, f) != 4096 || fgetc(f) != EOF) { perror(path); abort(); }
++    if (fclose(f)) abort();
++    f = fopen("/tmp/pqc-random.events", "a");
++    if (!f) abort();
++    fprintf(f, "{\"domain\":\"%s\"}\n", domain);
++    if (fclose(f)) abort();
++}
++
++static unsigned char pqc_entropy[4096];
++static size_t pqc_offset;
++static void pqc_randombytes(uint8_t *out, size_t n) {
++    if (n > sizeof(pqc_entropy) - pqc_offset) { fprintf(stderr,"fixed entropy exhausted\n"); abort(); }
++    memcpy(out, pqc_entropy + pqc_offset, n); pqc_offset += n;
++}
++static void pqc_rng(const char *domain) {
++    pqc_input(domain, pqc_entropy); pqc_offset = 0;
++    OQS_randombytes_custom_algorithm(pqc_randombytes);
++}
+ 
+ static OQS_STATUS sig_test_correctness(const char *method_name, bool bitflips_all[2], size_t bitflips[2]) {
+ 
+@@ -36,6 +80,8 @@
+ 	//The magic numbers are random values.
+ 	//The length of the magic number was chosen to be 31 to break alignment
+ 	magic_t magic;
++	char pqc_domain[1024];
++ snprintf(pqc_domain,sizeof(pqc_domain),"%s/magic",method_name); pqc_rng(pqc_domain);
+ 	OQS_randombytes(magic.val, sizeof(magic_t));
+ 
+ 	sig = OQS_SIG_new(method_name);
+@@ -91,9 +137,11 @@
+ 	memcpy(message + message_len, magic.val, sizeof(magic_t));
+ 	memcpy(signature + sig->length_signature, magic.val, sizeof(magic_t));
+ 
++	snprintf(pqc_domain,sizeof(pqc_domain),"%s/message",method_name); pqc_rng(pqc_domain);
+ 	OQS_randombytes(message, message_len);
+ 	OQS_TEST_CT_DECLASSIFY(message, message_len);
+ 
++	snprintf(pqc_domain,sizeof(pqc_domain),"%s/keygen",method_name); pqc_rng(pqc_domain);
+ 	rc = OQS_SIG_keypair(sig, public_key, secret_key);
+ 	OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 	if (rc != OQS_SUCCESS) {
+@@ -101,6 +149,9 @@
+ 		goto err;
+ 	}
+ 
++	char pqc_id[256];
++ snprintf(pqc_id, sizeof(pqc_id), "%s/plain/sign_verify", method_name); pqc_begin(pqc_id);
++ snprintf(pqc_domain,sizeof(pqc_domain),"%s/sign",pqc_id); pqc_rng(pqc_domain);
+ 	rc = OQS_SIG_sign(sig, signature, &signature_len, message, message_len, secret_key);
+ 	OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 	if (rc != OQS_SUCCESS) {
+@@ -117,7 +168,8 @@
+ 		goto err;
+ 	}
+ 
+-	rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, false, NULL, 0);
++	pqc_end("PASSED");
++ rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, false, NULL, 0);
+ 	OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 	if (rc != OQS_SUCCESS) {
+ 		goto err;
+@@ -125,6 +177,7 @@
+ 
+ 
+ 	/* testing signing with context, if supported */
++	snprintf(pqc_domain,sizeof(pqc_domain),"%s/context",method_name); pqc_rng(pqc_domain);
+ 	OQS_randombytes(ctx, 257);
+ 	if (sig->sig_with_ctx_support) {
+ 		size_t ctx_step = 1;
+@@ -134,6 +187,8 @@
+ 		}
+ 		for (size_t i = 0; i < 256; ++i) {
+ 			if (i % ctx_step == 0 || i == 255) {
++ snprintf(pqc_id,sizeof(pqc_id),"%s/context_%zu/sign_verify",method_name,i); pqc_begin(pqc_id);
++ snprintf(pqc_domain,sizeof(pqc_domain),"%s/sign",pqc_id); pqc_rng(pqc_domain);
+ 				rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, ctx, i, secret_key);
+ 				OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 				if (rc != OQS_SUCCESS) {
+@@ -150,7 +205,8 @@
+ 					goto err;
+ 				}
+ 
+-				rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, true, ctx, i);
++				pqc_end("PASSED");
++ rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, true, ctx, i);
+ 				OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 				if (rc != OQS_SUCCESS) {
+ 					goto err;
+@@ -158,12 +214,15 @@
+ 			}
+ 		}
+ 
+-		rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, ctx, 256, secret_key);
++		snprintf(pqc_id,sizeof(pqc_id),"%s/oversized_context",method_name); pqc_begin(pqc_id);
++ snprintf(pqc_domain,sizeof(pqc_domain),"%s/sign",pqc_id); pqc_rng(pqc_domain);
++rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, ctx, 256, secret_key);
+ 		OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 		if (rc != OQS_ERROR) {
+ 			fprintf(stderr, "ERROR: OQS_SIG_sign_with_ctx_str should only support up to 255 byte contexts\n");
+ 			goto err;
+ 		}
++ pqc_end("PASSED");
+ 	} else {
+ 		rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, ctx, 1, secret_key);
+ 		if (rc != OQS_ERROR) {
+@@ -172,7 +231,9 @@
+ 		}
+ 	}
+ 
+-	rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, NULL, 0, secret_key);
++	snprintf(pqc_id,sizeof(pqc_id),"%s/null_context/sign_verify",method_name); pqc_begin(pqc_id);
++ snprintf(pqc_domain,sizeof(pqc_domain),"%s/sign",pqc_id); pqc_rng(pqc_domain);
++rc = OQS_SIG_sign_with_ctx_str(sig, signature, &signature_len, message, message_len, NULL, 0, secret_key);
+ 	OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 	if (rc != OQS_SUCCESS) {
+ 		fprintf(stderr, "ERROR: OQS_SIG_sign_with_ctx_str should always succeed when providing a NULL context string\n");
+@@ -187,7 +248,8 @@
+ 		goto err;
+ 	}
+ 
+-	rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, true, NULL, 0);
++	pqc_end("PASSED");
++ rc = test_sig_bitflip(sig, message, message_len, signature, signature_len, public_key, bitflips_all, bitflips, true, NULL, 0);
+ 	OQS_TEST_CT_DECLASSIFY(&rc, sizeof rc);
+ 	if (rc != OQS_SUCCESS) {
+ 		goto err;
+@@ -214,6 +276,7 @@
+ 	goto cleanup;
+ 
+ err:
++ pqc_end("FAILED");
+ 	ret = OQS_ERROR;
+ 
+ cleanup:

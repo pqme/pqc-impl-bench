@@ -1,0 +1,34 @@
+{
+  "instances": [
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+      "test_patch_sha256": "ee5128700f472515967613931e744990a0169f3fcd63354d047c6a030aa9573f",
+      "extracted_source_files": [
+        {
+          "path": "test/ml_dsa.inc",
+          "sha256": "1b0fcdcd7d6ef352cfa29cdb155443bce6a8271c939a1cc19bba3473b633918c"
+        },
+        {
+          "path": "test/ml_dsa_test.c",
+          "sha256": "1db378b2f9fcd4303ecbfdb50927fe3cd58582b180033c12d22043fd96eb84d4"
+        }
+      ]
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "base_commit": "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba",
+      "test_patch_sha256": "65e549aa471f313eb61b3b3e3443b22c88847a39d84abc39087563ec5cce94db",
+      "extracted_source_files": [
+        {
+          "path": "test/ml_kem_evp_extra_test.c",
+          "sha256": "c72203e529a1528d53ff61798258b37455f69167e07e720ed510368ab9ba71dc"
+        },
+        {
+          "path": "test/ml_kem_internal_test.c",
+          "sha256": "bbcc20a58ed44a9a8eeb33e2c03fe4f8fcc11f6fb22c2d924b2107c3055e36f4"
+        }
+      ]
+    }
+  ]
+}

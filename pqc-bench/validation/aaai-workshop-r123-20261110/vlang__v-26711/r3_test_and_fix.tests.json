@@ -1,0 +1,15 @@
+{
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context": "PASSED",
+  "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message": "PASSED"
+}

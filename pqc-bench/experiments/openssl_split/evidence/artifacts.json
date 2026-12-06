@@ -1,0 +1,17 @@
+[
+  {
+    "path": "reference.tar.gz",
+    "bytes": 344318,
+    "sha256": "5898db7c8c1227559fe2d649cf50276cf9dc0c8312b05674238940fda4f8eca2"
+  },
+  {
+    "path": "acvp.tar.gz",
+    "bytes": 8174716,
+    "sha256": "f861527bab6269991ba9f9d470d8c61d16c2e4842390a662bbe85a1a2f00e319"
+  },
+  {
+    "path": "empty-controls.tar.gz",
+    "bytes": 139551,
+    "sha256": "9da7dc5ccca215e6ec2c549425f01f35db15850670b9d19e69d23622e0d4bea3"
+  }
+]

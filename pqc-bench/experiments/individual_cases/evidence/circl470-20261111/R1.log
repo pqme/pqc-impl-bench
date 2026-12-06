@@ -1,0 +1,12 @@
+=== ["git", "rev-parse", "HEAD"] ===
+d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc
+
+=== ["sha256sum", "/tmp/test.patch", "/tmp/fix.patch"] ===
+55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb  /tmp/test.patch
+ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec  /tmp/fix.patch
+
+=== ["env", "GOTOOLCHAIN=auto", "go", "test", "-c", "-o", "/tmp/pqc-individual.test", "./kem/mlkem"] ===
+FAIL	./kem/mlkem [setup failed]
+# ./kem/mlkem
+stat /repo/kem/mlkem: directory not found
+FAIL

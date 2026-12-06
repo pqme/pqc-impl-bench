@@ -1,0 +1,63 @@
+{
+  "instance_id": "vlang__v-26711",
+  "repo": "vlang/v",
+  "number": 26711,
+  "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 13 \u2014 the target was unavailable or execution stopped before the test ran). The 13 fix-enabled tests appear only with the fix and are the evaluation targets.",
+  "r1_count": 0,
+  "r2_count": 0,
+  "r3_count": 13,
+  "counts": {
+    "FAIL_TO_PASS": 0,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 13,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+      "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_add_sub",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_mul",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_field_to_montgomery_roundtrip",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_keygen_sign_verify",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_inverse_ntt_roundtrip",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_ntt_mul_is_polynomial_product",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_power2_round",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_prehash_sign_verify",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_private_key_roundtrip",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_public_key_roundtrip",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_bad_signature",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_context",
+    "vlib/x/crypto/mldsa/mldsa_test.v::x.crypto.mldsa.test_verify_rejects_wrong_message"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

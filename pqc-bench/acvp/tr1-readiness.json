@@ -1,0 +1,238 @@
+{
+  "status": "READY_AWAITING_APPROVAL",
+  "instances": [
+    {
+      "instance_id": "cloudflare__circl-480",
+      "branch": "acvp-tr1-circl-480",
+      "commit": "e636c3e43aad7ee6b662be64347d13ccc7e738bc",
+      "pr_targets": 135,
+      "correctness_pr_passed": 135,
+      "conformance_pr_passed": 135,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:cloudflare__circl-480-30968c722c9e-e94125ae",
+        "image_id": "sha256:63984c53b925cede2d528aa608b381168eb105403b473e761362a6acdf58085f",
+        "source_id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:cloudflare__circl-480-30968c722c9e-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:cb25887ba16da29a6fa921c2e24c6f556765108ac6add40d1cf234e1e7b660c3",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/cloudflare__circl-480/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "8480962ca29cafb072aac462bdee1d676da526dc80d298f83d8c5befc70e4db7",
+        "conformance-acvp.json": "b20c682ba7d8d531472d3e12b74791c152a32a40ce93c4504e102302c885ad1f",
+        "correctness-pr.json": "9ce3ba369f064b076c0605c32dd5feae1edf04cfc9460a4bb4b3805c3416c973",
+        "conformance-pr.json": "8c20db14d985a1b92dcd75bfd053586cfec9b33165e1ebe1ef241c6daafe3a84"
+      }
+    },
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "branch": "acvp-tr1-rustcrypto-877",
+      "commit": "ce651a69f8f192757c9e4fa46d25d684f725a218",
+      "pr_targets": 180,
+      "correctness_pr_passed": 180,
+      "conformance_pr_passed": 180,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:rustcrypto__signatures-877-06d0b8d2abeb-e94125ae",
+        "image_id": "sha256:973731c9970db3a267bdf8b7251c4759df39d7cc4f73b46484afb3fe6d07df8b",
+        "source_id": "sha256:06d0b8d2abebbf379289ea8d9f4bc0c9266713cc2e30185d6cf957d175ef7186"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:rustcrypto__signatures-877-06d0b8d2abeb-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:fdf91c15593e1188a5fe475c0e17fab099ecf8932af6c0ea2e860498cb341feb",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/RustCrypto__signatures-877/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "95a9b133113753ead877237c75590ed74243388decb157683fad8705bbb33052",
+        "conformance-acvp.json": "1a3556ba1cf336d1d7744fca08c3640a11cd90f682b374ee7430f1a49746c83b",
+        "correctness-pr.json": "de02785357f5adb2d9fd0a425319ad450ac18c2c83bfe00353fe34e28b8e37be",
+        "conformance-pr.json": "01168d9707794549281bb0ed1b48bab28388cfa08cf6c68145456f469922af48"
+      }
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "branch": "acvp-tr1-pascal-115",
+      "commit": "861b7a4e77bc190f572948923ac2f0bb8107b0f6",
+      "pr_targets": 4158,
+      "correctness_pr_passed": 4158,
+      "conformance_pr_passed": 4158,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:xor-el__cryptolib4pascal-115-af9ed8c9054e-e94125ae",
+        "image_id": "sha256:1dca3a66bd9dd452f0e868c587111921b6f4731ea7a9de5914dcedf08a9b291a",
+        "source_id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:xor-el__cryptolib4pascal-115-af9ed8c9054e-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:ae72e73c8250afbabf1f8e2fe42aa41eb15651f0dd440a0d92fbd80e13f720b4",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/Xor-el__CryptoLib4Pascal-115/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "c163e6579ecc7ced0a97ccc6fbcd74a0fadbfc3af08ac91aa2fed1bc7400d846",
+        "conformance-acvp.json": "9dd129d90d07c3c67ba9a759f8fb773a18de32809eecbc4e695815cbd5f9d14c",
+        "correctness-pr.json": "5c0893e52a290d80d6f62c1023e9a022dc419de60d4a3d9001a032da56b7e415",
+        "conformance-pr.json": "cddd83af1767fc4937b82440b34d230ba8a7d23faa9ff43530d2fa741eab20ac"
+      }
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "branch": "acvp-tr1-liboqs-1919",
+      "commit": "24e72e6d7aa6d7ee71c4b27374d503864a2bc4d1",
+      "pr_targets": 180,
+      "correctness_pr_passed": 180,
+      "conformance_pr_passed": 180,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:open-quantum-safe__liboqs-1919-1fb7c17bdd12-e94125ae",
+        "image_id": "sha256:1a53e4b15d57142e4ab1b4dec74600cbd871fb1430f74170f1b1d748fba69037",
+        "source_id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:open-quantum-safe__liboqs-1919-1fb7c17bdd12-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:343dd8414f00cf7e4705fa8bee12f2f071132c422bedf54253b3bb06b1d1daad",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/open-quantum-safe__liboqs-1919/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "7f23bedee5df6d498671b254ce7259b390b2a278d56b8400a0f7b2bdbd3c2b52",
+        "conformance-acvp.json": "35958d45aef34d41ee5f46f103e64ffeb33ebf6e319d47da835c34b72d1cb297",
+        "correctness-pr.json": "ee30d160ef43e2f2402f3692d08af4db850be127c4fc722f111392e01b1ad045",
+        "conformance-pr.json": "32e5fecd27198c8f2a2dc28a098be54f668c797aa6b1dd609760345ac925da48"
+      }
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "branch": "acvp-tr1-jdk-21364",
+      "commit": "e2a6fabf0c3470faf56037c3f0354427376628cb",
+      "pr_targets": 180,
+      "correctness_pr_passed": 180,
+      "conformance_pr_passed": 180,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:openjdk__jdk-21364-4dcbc99dcb4e-e94125ae",
+        "image_id": "sha256:bf2d9233952cac18131cf9ce67d7e5881315dfae086936e0cc3ded6640b7eb7d",
+        "source_id": "sha256:4dcbc99dcb4e1ce779832e5c30d88195cf0fac923536f49fe29a6e04beb1e2d7"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:openjdk__jdk-21364-4dcbc99dcb4e-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:ce06b80b5fb60982a8be56e12a47649055ea08f994709d14890c20b47b185922",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/openjdk__jdk-21364/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "bbf52cf48427b18f8a4c89f53d00813b983f0d3817512f2adb7d1fa2f6459175",
+        "conformance-acvp.json": "9c0d5d359670ee44e44c51ebb9fab790ecd62059eca685a5333788b6cde87785",
+        "correctness-pr.json": "96b84e7cc96172d722d185aee6bee80f1c8fa83dfa3789228fe1d25c7a34d5ba",
+        "conformance-pr.json": "187cf9009611455fb07d9bb1f5fc39f3aa2337d2f22a27d168a1a30a0247060b"
+      }
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "branch": "acvp-tr1-openssl-26715-a",
+      "commit": "7a8b6fd8b45d4305177abb8a6a185f441379861d",
+      "pr_targets": 47,
+      "correctness_pr_passed": 47,
+      "conformance_pr_passed": 47,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:openssl__openssl-26715-a-96757c820002-e94125ae",
+        "image_id": "sha256:3f427592dee01d5984f659fc80e6e477a0ae88ed2e1856301b34dbccfe582a52",
+        "source_id": "sha256:96757c820002aab492e16b64cb05c98860f94e9069068e3dfdfb6a2e6bdf9ee9"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:openssl__openssl-26715-a-96757c820002-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:2b6e88353cd9e70207203670029f7f322a7f7bcbd11a83f6dde60c98bd011790",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/openssl__openssl-26715-a/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "db9e044cfb5f9d9a00b9ea05f2f19cb9751dd8231a694fc019c95abb87513985",
+        "conformance-acvp.json": "c2b7c3808af88477ca806d7ddd02f5c34ecba9c1eb7b315353b88cf38d5f72cf",
+        "correctness-pr.json": "2e1d597237b4f109a6c8307aa50aecbe9376d7cf6a9610a2be0c6c739ec1bb8f",
+        "conformance-pr.json": "d9b11fa5b495bbf1970800acc94459608c31b3b41cca0517530544a30cc20256"
+      }
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "branch": "acvp-tr1-orion-654",
+      "commit": "a038634542509d803a591e869dca788f0af535c9",
+      "pr_targets": 336,
+      "correctness_pr_passed": 336,
+      "conformance_pr_passed": 336,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:orion-rs__orion-654-2849f1bec2a7-e94125ae",
+        "image_id": "sha256:7f1922f64a379321ad12dccb5dbd3661028f2d008acc4bee6f828bbda5e47ccf",
+        "source_id": "sha256:2849f1bec2a7bdccbe0966c6767ab0a8ce0f059c17a4a6eb9092ecda3c558d4e"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:orion-rs__orion-654-2849f1bec2a7-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:aa12a1d63e741b0caaf95af4071654c8833773b8e636270aa5c2923312f9bde5",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/orion-rs__orion-654/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "0e5a4ada43b27dade573a4c5364d671b5b5ceef07bd5ba2ce5bfd1ec5b68d305",
+        "conformance-acvp.json": "0716534478b07802c9eaa998b5ff0f210cb5c33d66c4a34db0f0c1f04516bad5",
+        "correctness-pr.json": "98bb965993452adb0e8a62bc22590a804766ab560e6964da5d2e62904d4c56dc",
+        "conformance-pr.json": "a6ffb1b148d099fe61a8cf42ce77c0d114556ed222a9ad693ad73ac4ce9359bf"
+      }
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "branch": "acvp-tr1-vlang-26711",
+      "commit": "c0349374fc282d88cdaf34aa9346f27e38f743b0",
+      "pr_targets": 64,
+      "correctness_pr_passed": 64,
+      "conformance_pr_passed": 64,
+      "acvp_passed": 1335,
+      "acvp_total": 1335,
+      "task_image": {
+        "ref": "pqcbench/task:vlang__v-26711-60587c76bbee-e94125ae",
+        "image_id": "sha256:7af682c0edc32fd35a1651dde6a7d5c6f1ffc9846fb7adf61185f69d4469ab06",
+        "source_id": "sha256:60587c76bbeee591088bdecd6622fa0a668a743b002a05b26292045eaa85e8c1"
+      },
+      "agent_image": {
+        "ref": "pqcbench/agent:vlang__v-26711-60587c76bbee-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+        "image_id": "sha256:2437f636d50e613db25adcbb56dcfc38bfca4a4502a6c25f0aff8926a610e2ab",
+        "workdir": "/repo"
+      },
+      "evidence_path": "pqc-bench/acvp/findings/evidence/vlang__v-26711/tr1/harness/readiness.json",
+      "per_case_records_verified": true,
+      "report_sha256": {
+        "reference-acvp.json": "1e6e365e608048b59078db8954b10b95f92ef7ed3a94233bcf8f97a59b920870",
+        "conformance-acvp.json": "7c96ef533d20221528badd3b90506aeb62f3b72856d55ed458948dd86c9a7a36",
+        "correctness-pr.json": "cb4c554a22eb8a141675191cdb416c28fad83f2b45811b4038169cbbfffecc0a",
+        "conformance-pr.json": "0258b561ec5568c5dce7a7e23b5714baf3ee1f6346c6d3600a90c466e5ecfa97"
+      }
+    }
+  ],
+  "pr_grading_targets": 5280,
+  "acvp_cases": 10680,
+  "model_attempts_started_by_this_validation": 0,
+  "prepared_main_attempts": 64,
+  "aaai_workshop_changed_by_this_task": false,
+  "approval_required": [
+    "start model inference",
+    "integrate into aaai_workshop"
+  ]
+}

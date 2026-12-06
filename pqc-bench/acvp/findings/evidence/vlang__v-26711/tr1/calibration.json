@@ -1,0 +1,35 @@
+{
+  "instance_id": "vlang__v-26711",
+  "branch": "acvp-tr1-vlang-26711",
+  "vectors_commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "reference": {
+    "passed": 1335,
+    "published": 1335,
+    "not_run": 0,
+    "errored": 0,
+    "report": "gold.json"
+  },
+  "tr1": {
+    "seed": 360,
+    "expanded": 360,
+    "passed": 720
+  },
+  "negative_control": {
+    "mutation": "flip the first bit of every seed input; retain original expected signatures",
+    "seed_failed": 360,
+    "expanded_passed": 360,
+    "report": "seed-bit-flip.json"
+  },
+  "checks": {
+    "focused_tests": 46,
+    "focused_subtests": 44,
+    "harness_import": true,
+    "harness_published_cases": 1335,
+    "other_manifest_fields_unchanged": true,
+    "staged_driver_digests_match_calibration": true
+  },
+  "adapter": "pqc_bench/acvp/seed_adapters/vlang.py",
+  "adapter_sha256": "70bd25d00b2e95e634c1de5064c5961fb3def063f28052db67dc1c62448cd12d",
+  "raw_gold_artifacts": "/tmp/pqc-tr1-evidence/vlang-26711-gold",
+  "raw_control_artifacts": "/tmp/pqc-tr1-evidence/vlang-26711-seed-control"
+}

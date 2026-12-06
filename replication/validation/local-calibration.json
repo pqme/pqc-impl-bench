@@ -1,0 +1,1105 @@
+{
+  "scope": "All 15 local images match current anonymous-export build outputs. Gold PR, empty controls, scrub/probe and full ACVP verified; no paid model calls.",
+  "status": "passed",
+  "tasks": 15,
+  "pr_targets": 10991,
+  "acvp_cases": 15351,
+  "checks": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "source_image_id": "sha256:883b01f494c3383e8b50bf728659400941ff4c7f2afe2a700ffe5ffb041ab5b1",
+      "reference_sha256": "96db8eaeddb0a644e8cc578602730c62cc26d651f5a889b9e1d9579e543c57b2",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "9265f5c2b6c04cd17da6b6769c605d7da83d34f2"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 153.78
+    },
+    {
+      "instance_id": "Xor-el__CryptoLib4Pascal-115",
+      "source_image_id": "sha256:03261dd50d356fc7cf340f19cc5f96dbecde97d1dfb572e29b818508d0fb2038",
+      "reference_sha256": "9a2a6a3781b7578d77b62777e2a838be5208f5dc4fb31bb0bac650878ed83164",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "05aa3fce992e48006bf5c1d975514b876070e18a"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 4158,
+        "total": 4158
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 4158
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 301.31
+    },
+    {
+      "instance_id": "cloudflare__circl-470",
+      "source_image_id": "sha256:e6af5502cd6d863c2047d77f32be6b86bf107572ffc37d773bfc03ce0da7d581",
+      "reference_sha256": "e9a3a931fb81e4cf2917b1bcec835a29ebb4db6b84cf81face3a07240fd5c666",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 73.39
+    },
+    {
+      "instance_id": "cloudflare__circl-480",
+      "source_image_id": "sha256:0a27138b9915224cc64e0fe8e70152d846431383a5147a66f874d3c7a0965e44",
+      "reference_sha256": "777762491a615f3f0a7b75e91a42a79ed3e845f32da747f1583adf59a29eb299",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "2ba992f251cc4d652ce08b2ed0d4c48312b74a09"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 135,
+        "total": 135
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 135
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 88.17
+    },
+    {
+      "instance_id": "cloudflare__circl-512",
+      "source_image_id": "sha256:e40e642662daebe1c0f5c5f829b4ab7f2c9f9bbc8f0b9080bf846b6b18b7fba8",
+      "reference_sha256": "49e41255f8ec83fed64612500df3b162a2dda0107fad0f2256255c891f129395",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "0a61b66c046bde9375e74f5510c4dbd268e50436"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 31,
+        "total": 31
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 31
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1248,
+        "total": 1248,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 913.39
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-1919",
+      "source_image_id": "sha256:6c47499501aa437100ac64d87badb8bf2d756d43bccda30c18040326d74d7eb4",
+      "reference_sha256": "e708bac57dd4373c528540c3e490517b5a7506c761eb233631d4acb8944d9ff1",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "25206cdcb89f170e4fc696d37c684b0927bb4d7a"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 756.84
+    },
+    {
+      "instance_id": "open-quantum-safe__liboqs-2175",
+      "source_image_id": "sha256:22c5623bd92b194a028b554decce139337288222bf0cb22f642cb33c08174087",
+      "reference_sha256": "2b24688c29a502166ba28c0c5c57761f7b12d69949f0a5e7f295df7acccd3600",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "01de36c1ec5e8ca1aee324fd2af79a408727833e"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 4908,
+        "total": 4908
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 4908
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1248,
+        "total": 1248,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 633.03
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "source_image_id": "sha256:5c386c7a4db22fa30e226830d3ca1eb7bb2ba7e5e4aff561f1e838623cd3f3ac",
+      "reference_sha256": "ba2da70e23f4645cf6534652885a9f07b16be8983a73d4b0c8b6b809b6ae6ef8",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "6d3becb486ab38c9c2d2a6fbc428bf794375317c"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 416.51
+    },
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "source_image_id": "sha256:523a3307e77659ed33421cb7c72cdd5785157a7dc1b6b30b3d4b1489273f52ce",
+      "reference_sha256": "a5c3fb32e79409a1ba936b82b052cefd8a6dd9f870eb5d739fdb79d9fd8febdc",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "21e0fb8648d61f041a04d44ad6c46fc5efd86261"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 335.69
+    },
+    {
+      "instance_id": "openssl__openssl-26715-a",
+      "source_image_id": "sha256:36535e4826515e9892e1f871b0d788e981cb40d29e41d2fce7fb45d4072d4d73",
+      "reference_sha256": "7a4a6ee95d67eef260b68db477531a697db80c6655c455e119c1c5627ad1bfff",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 47,
+        "total": 47
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 47
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 445.68
+    },
+    {
+      "instance_id": "openssl__openssl-26715-b",
+      "source_image_id": "sha256:2f93e09bfcc0158a9faba4fb1012800c20cc7914b4146ec0fd85fcf637597ed8",
+      "reference_sha256": "c891475c44fb894085b9ce17cbcf5750a3d3d16405bfc3adc5355b0fa35bcdcd",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "1c2ac86c44e520114a884d33e1e7fbb0db7b7fba"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "1 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 7,
+        "total": 7
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 7
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 875.71
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "source_image_id": "sha256:2735c72773664af4bdbda3decb3363fdecff9f5de7c83dde02a23cc9fe26f506",
+      "reference_sha256": "43ea0bc7f9502d6545aa9a35ccf78df79051b11f4351cc853d25f5a289e3e4d6",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 180,
+        "total": 180
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 180
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 126.75
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "source_image_id": "sha256:4d40525e3c7cc154f9b0b544357218c0052e54e2314c53a129ee05c786f4612d",
+      "reference_sha256": "6ff60cb8fa4c7d85dd7e6d98c7cc8017eee5a9e6cf40de75f7d4acc42f86f525",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "dd581c57e76a7f64e3f728cbb9aee6a6da591660"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 336,
+        "total": 336
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 336
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 188.42
+    },
+    {
+      "instance_id": "randombit__botan-3893",
+      "source_image_id": "sha256:65943202ea8a60bfedab07f748461caa12e23a857e0cbffabe0d00f2164e2912",
+      "reference_sha256": "7325079cdc1b3afe97adfd0f857b7adf6f466b135337a1b50c8db76aa3f636f8",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "4996790e966ea538defbe441470b5bcf892c1ddd"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 225,
+        "total": 225
+      },
+      "empty": {
+        "verdict": "BUILD_FAILED",
+        "passed": 0,
+        "total": 225
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 435,
+        "total": 435,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 224.88
+    },
+    {
+      "instance_id": "vlang__v-26711",
+      "source_image_id": "sha256:044499b0f31e0901b44587a86983c8799c74c5d5c184a4edbae6f7910ea724ec",
+      "reference_sha256": "b15f172710ea51e329a03c4aaed64590da92e774c078e7564bd82a2bbb01a0a8",
+      "probe": {
+        "patch_files": [
+          true,
+          ""
+        ],
+        "head_is_base": [
+          true,
+          "1a6277d672d0ff32090ba356986ecfcea589f8b3"
+        ],
+        "no_refs": [
+          true,
+          "0 refs"
+        ],
+        "empty_reflog": [
+          true,
+          "0 entries"
+        ],
+        "only_head_history": [
+          true,
+          ""
+        ],
+        "no_unreachable_commits": [
+          true,
+          "0"
+        ],
+        "no_forbidden_commits": [
+          true,
+          ""
+        ],
+        "no_gold_blobs": [
+          true,
+          "0 present"
+        ],
+        "allowed_gold_in_history": [
+          true,
+          "0 allowed, 0 not in history"
+        ],
+        "no_test_blobs": [
+          true,
+          "0 present"
+        ],
+        "gold_not_in_worktree": [
+          true,
+          "0 files"
+        ],
+        "no_secrets_in_env": [
+          true,
+          "0"
+        ]
+      },
+      "gold": {
+        "verdict": "RESOLVED",
+        "passed": 64,
+        "total": 64
+      },
+      "empty": {
+        "verdict": "TESTS_FAILED",
+        "passed": 0,
+        "total": 64
+      },
+      "acvp": {
+        "status": "PASSED",
+        "passed": 1335,
+        "total": 1335,
+        "not_run": 0
+      },
+      "status": "passed",
+      "seconds": 27.27
+    }
+  ],
+  "manifest_sha256": "ec056b5f968cf836a9cacce7231122535e74a81b1c51c0360f478e25eee1c9ca"
+}

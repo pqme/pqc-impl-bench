@@ -1,0 +1,12 @@
+# Recipe for randombit/botan. Rationale and per-instance notes: botan.md
+base_image = "debian:bookworm"
+system_packages = ["git", "ca-certificates", "g++", "python3", "make"]
+build_commands = []
+parser = "botan"
+language = "generic"
+test_command = "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap"
+full_test_command = "python3 ./configure.py --without-documentation && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test"
+
+[instances.randombit__botan-3893]
+test_command = "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap"
+parser = "botan"

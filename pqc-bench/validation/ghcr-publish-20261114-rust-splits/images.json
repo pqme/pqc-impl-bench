@@ -1,0 +1,74 @@
+{
+  "registry": "historical.invalid/pqc-bench",
+  "images": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "image_id": "sha256:06d0b8d2abebbf379289ea8d9f4bc0c9266713cc2e30185d6cf957d175ef7186",
+      "local_tag": "pqc-bench/rustcrypto__signatures-877:manual-split-20261114",
+      "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+      "size_bytes": 2231443127,
+      "test_patch_sha256": "76db47d736cd7db4e7c2ea47a0f79dc1e19a0ccc1bc36192dcc90078572e5469",
+      "fix_patch_sha256": "8ca21d792f8231190b47d6cf5d1fe660bfd4e877071e21b5828e572c94bb9413",
+      "base_and_patches_verified": true,
+      "original_image_layers_preserved": true,
+      "tags": [
+        "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-manual-split-20261114-06d0b8d2abeb",
+        "historical.invalid/pqc-bench:rustcrypto__signatures-877-latest"
+      ],
+      "status": "verified",
+      "verified_tags": [
+        "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-manual-split-20261114-06d0b8d2abeb",
+        "historical.invalid/pqc-bench:rustcrypto__signatures-877-latest"
+      ],
+      "registry_digest": "sha256:80fdd306196df9a3ac27d33fe5304ca73f73ceb36c6e41794712752699def3d9",
+      "published_reference": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-manual-split-20261114-06d0b8d2abeb@sha256:80fdd306196df9a3ac27d33fe5304ca73f73ceb36c6e41794712752699def3d9"
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "image_id": "sha256:0c9089653dbb56af1c89f9eebf82a9e0822135ee719912ec18c6a44a65408feb",
+      "local_tag": "pqc-bench/orion-rs__orion-431:manual-split-20261114",
+      "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+      "size_bytes": 1763874922,
+      "test_patch_sha256": "8214c93b0ded19b957398f36155c41ebb3dee7c3437725641d957096d620bdad",
+      "fix_patch_sha256": "c97e3a4ff7b5ea2f56f2bd093596d2b9cb75cd6faef10273c4b315b7fd28a5ed",
+      "base_and_patches_verified": true,
+      "original_image_layers_preserved": true,
+      "tags": [
+        "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-manual-split-20261114-0c9089653dbb",
+        "historical.invalid/pqc-bench:orion-rs__orion-431-latest"
+      ],
+      "status": "verified",
+      "verified_tags": [
+        "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-manual-split-20261114-0c9089653dbb",
+        "historical.invalid/pqc-bench:orion-rs__orion-431-latest"
+      ],
+      "registry_digest": "sha256:49187c8ed5adb287fb4442efe1446d2a7ef6827d5345e1e859394c2c4b21f52f",
+      "published_reference": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-manual-split-20261114-0c9089653dbb@sha256:49187c8ed5adb287fb4442efe1446d2a7ef6827d5345e1e859394c2c4b21f52f"
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "image_id": "sha256:2849f1bec2a7bdccbe0966c6767ab0a8ce0f059c17a4a6eb9092ecda3c558d4e",
+      "local_tag": "pqc-bench/orion-rs__orion-654:manual-split-20261114",
+      "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+      "size_bytes": 1947551676,
+      "test_patch_sha256": "7a70641a8e139a1ae1cfebc3d7ef387da94d88a723b579d58bfdf67ba5f36036",
+      "fix_patch_sha256": "a3e5e0129e41b9ddc498b75cc551f5b2184c71c39c44d1dc82791aa12599e23e",
+      "base_and_patches_verified": true,
+      "original_image_layers_preserved": true,
+      "tags": [
+        "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-manual-split-20261114-2849f1bec2a7",
+        "historical.invalid/pqc-bench:orion-rs__orion-654-latest"
+      ],
+      "status": "verified",
+      "verified_tags": [
+        "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-manual-split-20261114-2849f1bec2a7",
+        "historical.invalid/pqc-bench:orion-rs__orion-654-latest"
+      ],
+      "registry_digest": "sha256:1698a9159bce9c9a353f123777345e437469f426ec8564915a767fad2d429128",
+      "published_reference": "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-manual-split-20261114-2849f1bec2a7@sha256:1698a9159bce9c9a353f123777345e437469f426ec8564915a767fad2d429128"
+    }
+  ],
+  "status": "complete",
+  "started_at": "2026-11-14T23:27:46.010876+00:00",
+  "completed_at": "2026-11-14T23:28:18.700632+00:00"
+}

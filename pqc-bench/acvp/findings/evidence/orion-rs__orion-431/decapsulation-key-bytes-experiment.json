@@ -1,0 +1,49 @@
+{
+  "instance_id": "orion-rs__orion-431",
+  "experimental": true,
+  "scope": "Modified build with the patched key handling; NOT frozen gold conformance.",
+  "checked_at": "2026-11-03T06:52:48.159022+00:00",
+  "image": "pqc-bench/orion-rs__orion-431:v0",
+  "image_id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+  "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+  "gold_patch_sha256": "45d4c4c829429084830090c84ae71ace2c64cae0b5bf454eccf31a3b333a6a9e",
+  "acvp_patch": "acvp/patches/orion-rs__orion-431/decapsulation-key-bytes.patch",
+  "patch_sha256": "e08c102dca15dd9a6b768e7519d1cd96936ad24677ec34174222d64f8d42934b",
+  "injected_drivers": {
+    "orion-rs/orion/driver/src/main.rs": "02364f67bea10eb1ecf379fc0d3587a3ad367b902694604246f198e1e930fe2f"
+  },
+  "registry_overrides": {
+    "ML-KEM-keyGen-FIPS203": {
+      "source": "orion-rs/orion/ml_kem_acvp.sh",
+      "dest": "/repo/acvpdriver.sh",
+      "build": "",
+      "run": "sh /repo/acvpdriver.sh keygen {prompt}"
+    }
+  },
+  "runner_sha256": "b4dfbfc7e66688e241fe94cd277a5c485385289c95dee3bd76c0ff93dfbb8fc6",
+  "experiment_script_sha256": "bebca7d481b7492a89b7566f473bcf62e6c9da93ba6b09146c525b97f8a585ae",
+  "vectors_commits": {
+    "ML-KEM-keyGen-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "ML-KEM-encapDecap-FIPS203-tr1": "975de31eb83d87039ec88934fdc47d8c312b892d"
+  },
+  "counts": {
+    "changed_seed_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "changed_z_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "enabled_keyGen": {
+      "total": 75,
+      "passed": 75
+    },
+    "registered_scope_encapDecap": {
+      "total": 360,
+      "passed": 360
+    }
+  },
+  "failures": []
+}

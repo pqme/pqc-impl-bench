@@ -1,0 +1,62 @@
+# ACVP drivers for Xor-el/CryptoLib4Pascal.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-DSA-keyGen-FIPS204"]
+source = "Xor-el/CryptoLib4Pascal/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "Xor-el__CryptoLib4Pascal-115"
+interface_note = "Uses TMlDsaPrivateKeyParameters.FromSeed and the key encodings declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigGen-FIPS204"]
+source = "Xor-el/CryptoLib4Pascal/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "Xor-el__CryptoLib4Pascal-115"
+interface_note = "Uses TMlDsaSigner with TParameterUtilities.WithContext, and SignRaw for the internal interface; both are declared in the enforced issue Interface."
+scope_note = "Grades external pure, adapter-prepared pre-hash and internal message-input signing, deterministic and hedged. Precomputed mu has no entry point. Evidence in findings/"
+
+# "<missing>" matches a group that does not carry the attribute at all, which is
+# what lets one filter keep two differently shaped group types: the external
+# groups carry preHash and no externalMu, the internal groups the reverse.
+[vector_sets."ML-DSA-sigGen-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+[vector_sets."ML-DSA-sigVer-FIPS204"]
+source = "Xor-el/CryptoLib4Pascal/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "Xor-el__CryptoLib4Pascal-115"
+interface_note = "Uses TMlDsaSigner verification with TParameterUtilities.WithContext, and VerifyRaw for the internal interface; both are declared in the enforced issue Interface."
+scope_note = "Grades external pure, adapter-prepared pre-hash and internal message-input verification. Precomputed mu has no entry point. Evidence in findings/"
+
+[vector_sets."ML-DSA-sigVer-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+# TR1 seed keys are expanded by the full-scope candidate adapter.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1"]
+source = "Xor-el/CryptoLib4Pascal/ml_dsa_acvp.sh"
+dest = "/repo/acvpdsadriver.sh"
+build = ""
+run = "sh /repo/acvpdsadriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "Xor-el__CryptoLib4Pascal-115"
+interface_note = "Uses TMlDsaSigner with TParameterUtilities.WithContext, and SignRaw for the internal interface; both are declared in the enforced issue Interface."
+scope_note = "Same scope as ML-DSA-sigGen-FIPS204, restricted to expanded keys. Seed-format cases need the full-scope candidate adapter; see TR1.md."
+
+# "<missing>" matches a group that does not carry the attribute at all, which is
+# what lets one filter keep two differently shaped group types: the external
+# groups carry preHash and no externalMu, the internal groups the reverse.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1".group_filter]
+keyFormat = ["expanded"]
+externalMu = [false, "<missing>"]

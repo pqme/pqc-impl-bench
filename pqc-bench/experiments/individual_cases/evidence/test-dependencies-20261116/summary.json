@@ -1,0 +1,133 @@
+{
+  "instance_id": "RustCrypto__signatures-877",
+  "upstream_tree": "d6b073fe9622f4f271f94d3b2615cd986714249b",
+  "historical_split_replay_verified": true,
+  "original_gpt_run": "20261116-rag-411c2c9d",
+  "model_patch_sha256": "d044ad401ec41823c485133e76de5d5f13f9015ff04115cdde69e618c9c35c70",
+  "old_result": "BUILD_FAILED (hidden test dependencies missing)",
+  "runs": {
+    "R1": {
+      "state": "BUILD_ERROR",
+      "counts": {
+        "NOT_RUN": 180
+      }
+    },
+    "R2": {
+      "state": "BUILD_ERROR",
+      "counts": {
+        "NOT_RUN": 180
+      }
+    },
+    "R3": {
+      "state": "COMPLETE",
+      "counts": {
+        "PASSED": 180
+      }
+    },
+    "base-candidate": {
+      "resolved": true,
+      "state": "COMPLETE",
+      "targets": {
+        "FAIL_TO_PASS": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": 1.0
+        },
+        "PASS_TO_PASS": {
+          "total": 0,
+          "PASSED": 0,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": null
+        }
+      }
+    },
+    "empty-candidate": {
+      "resolved": false,
+      "state": "BUILD_ERROR",
+      "targets": {
+        "FAIL_TO_PASS": {
+          "total": 180,
+          "PASSED": 0,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 180,
+          "pass_rate": 0.0
+        },
+        "PASS_TO_PASS": {
+          "total": 0,
+          "PASSED": 0,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": null
+        }
+      }
+    },
+    "fault-candidate": {
+      "resolved": false,
+      "state": "INCOMPLETE",
+      "targets": {
+        "FAIL_TO_PASS": {
+          "total": 180,
+          "PASSED": 0,
+          "FAILED": 3,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 177,
+          "pass_rate": 0.0
+        },
+        "PASS_TO_PASS": {
+          "total": 0,
+          "PASSED": 0,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": null
+        }
+      }
+    },
+    "exact-gold-candidate": {
+      "resolved": true,
+      "state": "COMPLETE",
+      "targets": {
+        "FAIL_TO_PASS": {
+          "total": 180,
+          "PASSED": 180,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": 1.0
+        },
+        "PASS_TO_PASS": {
+          "total": 0,
+          "PASSED": 0,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0,
+          "NOT_RUN": 0,
+          "pass_rate": null
+        }
+      }
+    }
+  },
+  "validation": {
+    "benchmark_regression_tests_passed": 150,
+    "benchmark_subtests_passed": 50,
+    "harness_regression_tests_passed": 53,
+    "manifests_identical": true,
+    "all_14_references_valid": true,
+    "grading_target_count": 10991,
+    "full_experiment_restarted": false
+  }
+}

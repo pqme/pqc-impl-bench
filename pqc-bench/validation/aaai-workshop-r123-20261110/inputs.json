@@ -1,0 +1,128 @@
+[
+  {
+    "instance_id": "cloudflare__circl-470",
+    "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+    "files": {
+      "Dockerfile": "2f87107f0409efc9f5ade6e60a485d86cacdbcd04a51e6c32886847e72fb00de",
+      "fix.patch": "ec6dea3f6051e834570467ee30cc66d2e8716158d30ff6da77f4ea77c906fdec",
+      "test.patch": "55e4778abf45d7b7f08f7d2ee26c09d2048542fff7d34ff697a8123d82f848bb"
+    }
+  },
+  {
+    "instance_id": "cloudflare__circl-480",
+    "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+    "files": {
+      "Dockerfile": "4965e1fb46e8843c76b672648c1e76c28ab1cb076da8825fd9325ab943fd3fd2",
+      "fix.patch": "c3dd44f9470b992ca3a7219f54cacded8cc56bafcf0ac4d0acae4cbdd80fb9d2",
+      "test.patch": "88fe7edd905add4b3adf7e14af4423097a6287a7ca573ffc008335135afad518"
+    }
+  },
+  {
+    "instance_id": "cloudflare__circl-512",
+    "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "files": {
+      "Dockerfile": "1d5ed71675c5b41689c305669c0a612f9c63eaca94ffa9c3008c909361f04a7d",
+      "fix.patch": "5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8",
+      "test.patch": "cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb"
+    }
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+    "files": {
+      "Dockerfile": "f7224429674a7d3be5ab06534d6b10f3da91c8f3697d6cca674cf3b399d2f7c7",
+      "fix.patch": "2c69d1d0cb5551fa5c7ddea9dbbf5c0ae4e3767b22a358a4d495b63c2fd8b3bf",
+      "test.patch": "779c3fa45f5f6f0ea2067f50c09dc4efddc69f66338dd145f15a7d620ca6736d"
+    }
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-2175",
+    "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+    "files": {
+      "Dockerfile": "8bf9aaa4463e5ab86b772d6e707014788db121edc248c94425a26330f0d97e8b",
+      "fix.patch": "b674ffc9e61efd15d8a2b94cb5d5f853a5ff7c61fd88998dba4533571d056e60",
+      "test.patch": "0681e59b19988fecfa1a5135e7b223b946894ef9128bd09bf2e2b5f15a043cda"
+    }
+  },
+  {
+    "instance_id": "openjdk__jdk-13987b42",
+    "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+    "files": {
+      "Dockerfile": "4b13f97945304cd9c788ceaeb4153e187b1d8e9e6d3cb3f4add634f20222192d",
+      "fix.patch": "0e6cf142732eae0914aa2f3aaa2bf17eb03916999709db5acf4032a8124b978a",
+      "test.patch": "14cb29bf031bdf8b2ad2b4bf655f32553d75ff14abe242726d59a6d7f82497bf"
+    }
+  },
+  {
+    "instance_id": "openjdk__jdk-21364",
+    "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+    "files": {
+      "Dockerfile": "96a2dde04392eeb0b9e420a2208756e74400473466efa14e969e0edab408ebe8",
+      "fix.patch": "4728e867a0aaab727e351fcf5b2c51bed501903ae72a8c2e12d1afa39622bc30",
+      "test.patch": "5c32699a6672f5b722a472c1ca7f46ad11b42e02e5bd4df21f659b546d887e84"
+    }
+  },
+  {
+    "instance_id": "openssl__openssl-26715",
+    "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+    "files": {
+      "Dockerfile": "f514513f2d7dd395ba5ffc9f2e95c572cf7ce82ab610aafc2df6e4c2740ca29e",
+      "fix.patch": "ee4ae83276e4858f17c796abb6b4f141f2a5f21fc81ad0c7f3e64413a6dec309",
+      "test.patch": "c9046eba9202d9946fc39f0f7633576e3b5a1544e8a41d26983e9e26d2040495"
+    }
+  },
+  {
+    "instance_id": "orion-rs__orion-431",
+    "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+    "files": {
+      "Dockerfile": "e16056b0cedf9ac916c9c506e6ea4de9a8c00c607d496076228aa606fa57bfc9",
+      "fix.patch": "45d4c4c829429084830090c84ae71ace2c64cae0b5bf454eccf31a3b333a6a9e",
+      "test.patch": "452446a4a19ede50004046377d48e352f6ee6baf1df63839992aa387a52b3f41"
+    }
+  },
+  {
+    "instance_id": "orion-rs__orion-654",
+    "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+    "files": {
+      "Dockerfile": "718090f83a7d32a60b7e204ebda917e845a19083e326804dd787357b8a5275a4",
+      "fix.patch": "9ad19dae5f059465578f4878ebbc12198005dabfc6c2caeee4d4035dd99a9fa0",
+      "test.patch": "3cded54912a1761dc6e0a7cc88eb13bcc7fdab8a3c9f3e30bf6e2fdcfbb84f08"
+    }
+  },
+  {
+    "instance_id": "randombit__botan-3893",
+    "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+    "files": {
+      "Dockerfile": "b2963ddb1a1352d87f1b042e9a3de8cb77a6c2e7fcc4a27b5b0faff4bda4b567",
+      "fix.patch": "ace856504046380908671d4b8a6bb7f9df365c5e8262412b9692f0441e4f525a",
+      "test.patch": "0a00f60a86e9e846f9671b57b757d9f87250c176d5e4f5416a6a5f402e796698"
+    }
+  },
+  {
+    "instance_id": "RustCrypto__signatures-877",
+    "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "files": {
+      "Dockerfile": "7f2bce2b370e1db4815f6b275f3a0c826b3024887d6f62de8a557cf6eaf5ceef",
+      "fix.patch": "33f70eefeed0528a23458988193f67373baa45528a07ec0b987baf26b23c7de0",
+      "test.patch": "680f67095add40511ea961d347dc6ab810403b392803bd81f13a2059d2c9aa04"
+    }
+  },
+  {
+    "instance_id": "vlang__v-26711",
+    "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+    "files": {
+      "Dockerfile": "96bd40e54d022ec3220bc1cdf3113057810b7fc66bb76a1b35e65c7b70cc431f",
+      "fix.patch": "91a9d3782042123880ce01210996cd51128bb1ff974b57d704f3faf5c9638cf2",
+      "test.patch": "c3b147b09063664ac46522d66e9d461e5248305e5542f43b9b3810dee9a89d2a"
+    }
+  },
+  {
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+    "files": {
+      "Dockerfile": "26a66a34fd139416c580d0c9bab1b6f4ed515a6910dbd84d546612f0fd473d88",
+      "fix.patch": "d0a71a61a0fa85272ede0b62fac32471d82704779e158ff35b18d6a3482ab73a",
+      "test.patch": "cd9eec73e218d2375684d206e067a7ececd78ea8615153645ebf80583a98b124"
+    }
+  }
+]

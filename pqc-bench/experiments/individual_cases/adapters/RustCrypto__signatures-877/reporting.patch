@@ -1,0 +1,135 @@
+--- a/ml-dsa/tests/key-gen.rs
++++ b/ml-dsa/tests/key-gen.rs
+@@ -16,12 +16,17 @@
+     // Verify the test vectors
+     for tg in tv.test_groups {
+         for tc in tg.tests {
++let mut pqc_case = PqcCase::new(format!("keyGen/TgID_{}/TcID_{}", tg.id, tc.id));
++
+             match tg.parameter_set {
+                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc),
+                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc),
+                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc),
+             }
+-        }
++
++pqc_case.passed = true;
++
++}
+     }
+ }
+ 
+@@ -91,3 +96,23 @@
+         pub sk: Vec<u8>,
+     }
+ }
++
++// Reporting only: the original checks and their panic behavior are preserved.
++struct PqcCase { id: String, passed: bool }
++impl PqcCase {
++    fn event(&self, event: &str, status: &str) {
++        use std::io::Write;
++        let mut file = std::fs::OpenOptions::new().create(true).append(true)
++            .open("/tmp/pqc-individual.events").expect("case event file");
++        writeln!(file, "PQC_CASE_EVENT {{\"event\":\"{}\",\"id\":\"RustCrypto__signatures-877::{}\",\"status\":\"{}\"}}", event, self.id, status).expect("case event write");
++    }
++    fn new(id: String) -> Self {
++        let case = Self { id, passed: false }; case.event("case_start", ""); case
++    }
++}
++impl Drop for PqcCase {
++    fn drop(&mut self) {
++        self.event("case_result", if std::thread::panicking() { "FAILED" }
++                   else if self.passed { "PASSED" } else { "SKIPPED" });
++    }
++}
+--- a/ml-dsa/tests/sig-gen.rs
++++ b/ml-dsa/tests/sig-gen.rs
+@@ -15,12 +15,17 @@
+     // Verify the test vectors
+     for tg in tv.test_groups {
+         for tc in tg.tests {
++let mut pqc_case = PqcCase::new(format!("sigGen/TgID_{}/TcID_{}", tg.id, tc.id));
++
+             match tg.parameter_set {
+                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tc, tg.deterministic),
+                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tc, tg.deterministic),
+                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tc, tg.deterministic),
+             }
+-        }
++
++pqc_case.passed = true;
++
++}
+     }
+ }
+ 
+@@ -93,3 +98,23 @@
+         pub rnd: Vec<u8>,
+     }
+ }
++
++// Reporting only: the original checks and their panic behavior are preserved.
++struct PqcCase { id: String, passed: bool }
++impl PqcCase {
++    fn event(&self, event: &str, status: &str) {
++        use std::io::Write;
++        let mut file = std::fs::OpenOptions::new().create(true).append(true)
++            .open("/tmp/pqc-individual.events").expect("case event file");
++        writeln!(file, "PQC_CASE_EVENT {{\"event\":\"{}\",\"id\":\"RustCrypto__signatures-877::{}\",\"status\":\"{}\"}}", event, self.id, status).expect("case event write");
++    }
++    fn new(id: String) -> Self {
++        let case = Self { id, passed: false }; case.event("case_start", ""); case
++    }
++}
++impl Drop for PqcCase {
++    fn drop(&mut self) {
++        self.event("case_result", if std::thread::panicking() { "FAILED" }
++                   else if self.passed { "PASSED" } else { "SKIPPED" });
++    }
++}
+--- a/ml-dsa/tests/sig-ver.rs
++++ b/ml-dsa/tests/sig-ver.rs
+@@ -15,12 +15,17 @@
+     // Verify the test vectors
+     for tg in tv.test_groups {
+         for tc in tg.tests.iter() {
++let mut pqc_case = PqcCase::new(format!("sigVer/TgID_{}/TcID_{}", tg.id, tc.id));
++
+             match tg.parameter_set {
+                 acvp::ParameterSet::MlDsa44 => verify::<MlDsa44>(&tg, tc),
+                 acvp::ParameterSet::MlDsa65 => verify::<MlDsa65>(&tg, tc),
+                 acvp::ParameterSet::MlDsa87 => verify::<MlDsa87>(&tg, tc),
+             }
+-        }
++
++pqc_case.passed = true;
++
++}
+     }
+ }
+ 
+@@ -92,3 +97,23 @@
+         pub signature: Vec<u8>,
+     }
+ }
++
++// Reporting only: the original checks and their panic behavior are preserved.
++struct PqcCase { id: String, passed: bool }
++impl PqcCase {
++    fn event(&self, event: &str, status: &str) {
++        use std::io::Write;
++        let mut file = std::fs::OpenOptions::new().create(true).append(true)
++            .open("/tmp/pqc-individual.events").expect("case event file");
++        writeln!(file, "PQC_CASE_EVENT {{\"event\":\"{}\",\"id\":\"RustCrypto__signatures-877::{}\",\"status\":\"{}\"}}", event, self.id, status).expect("case event write");
++    }
++    fn new(id: String) -> Self {
++        let case = Self { id, passed: false }; case.event("case_start", ""); case
++    }
++}
++impl Drop for PqcCase {
++    fn drop(&mut self) {
++        self.event("case_result", if std::thread::panicking() { "FAILED" }
++                   else if self.passed { "PASSED" } else { "SKIPPED" });
++    }
++}

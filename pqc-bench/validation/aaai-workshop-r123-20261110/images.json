@@ -1,0 +1,218 @@
+[
+  {
+    "instance_id": "cloudflare__circl-470",
+    "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+    "recipe_digest": "sha256:8263a62561322afb",
+    "local_image": "pqc-bench/cloudflare__circl-470:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-470-d26845f0a83c-8263a62561322afb-aaai-20261110",
+    "image": {
+      "created": "2026-07-21T12:45:30.531625574-05:00",
+      "id": "sha256:fb1d129a13946cf31a6aadd63edb80fffab7e615cab2448ac67b90609891ddcd",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8e03260b4e579ff2a282cb427d9028c857259f9523da4be29cc6a079cc8abb55"
+      ],
+      "size": 1010836402
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "cloudflare__circl-480",
+    "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+    "recipe_digest": "sha256:a43f785d7f25f1ac",
+    "local_image": "pqc-bench/cloudflare__circl-480:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-480-2ba992f251cc-a43f785d7f25f1ac-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:29:04.147566035-05:00",
+      "id": "sha256:30968c722c9e289d1f088bf99895e00ae6649ad6b07a95b13e97e093dbb93c64",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:649cb279f3eed167ad7bf4763376d27eafedcef933ea076e4cba682d44c325fd"
+      ],
+      "size": 1012283290
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "cloudflare__circl-512",
+    "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "recipe_digest": "sha256:b6a1da668bf9d158",
+    "local_image": "pqc-bench/cloudflare__circl-512:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:cloudflare__circl-512-0a61b66c046b-b6a1da668bf9d158-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:25:47.576764557-05:00",
+      "id": "sha256:d4e3f4a72dfceb76a0e8dd36a040e01a3e2ad15de752d6c1f79c71951175779a",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8f6fcd4393e057f168f4de56ffed7f9ad80b7f4cba3a3f94542c158139fb8556"
+      ],
+      "size": 1060480448
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+    "recipe_digest": "sha256:6ef97661aa10ae20",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-1919-25206cdcb89f-6ef97661aa10ae20-aaai-20261110",
+    "image": {
+      "created": "2026-10-26T14:09:43.368492947-05:00",
+      "id": "sha256:1fb7c17bdd12c32692936d2b7bda94d3bd6fab138ddf059ee27e5aaa8d342a90",
+      "repo_digests": [],
+      "size": 820513710
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "open-quantum-safe__liboqs-2175",
+    "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+    "recipe_digest": "sha256:96c39f99e96f5a18",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-2175:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:open-quantum-safe__liboqs-2175-01de36c1ec5e-96c39f99e96f5a18-aaai-20261110",
+    "image": {
+      "created": "2026-08-31T11:47:20.223042946-05:00",
+      "id": "sha256:55dc4ae77c48bed60e5e86fc26a1a2dbd6057031688cbc9ec1e452cdb9956641",
+      "repo_digests": [],
+      "size": 796120705
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "openjdk__jdk-13987b42",
+    "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+    "recipe_digest": "sha256:c452cf3e3e855f73",
+    "local_image": "pqc-bench/openjdk__jdk-13987b42:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:openjdk__jdk-13987b42-6d3becb486ab-c452cf3e3e855f73-aaai-20261110",
+    "image": {
+      "created": "2026-07-24T12:05:39.614018521-05:00",
+      "id": "sha256:0b14e7959c5acc62fe63f70a058b0802115f562a958925b5cf331129fde47403",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:3b2840e1c1f8c5e331941b04dfb39d1c6d960919797dd970d34cb75d4d370b19"
+      ],
+      "size": 4463625268
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "openjdk__jdk-21364",
+    "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+    "recipe_digest": "sha256:7b3fb0b1d1fb6c65",
+    "local_image": "pqc-bench/openjdk__jdk-21364:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7b3fb0b1d1fb6c65-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T15:21:19.658556279-05:00",
+      "id": "sha256:f62f15e98407db33237864d7456d1660c607fa4404b96575dc024bd3655a78ac",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8d20c431414863f49d767c4728b5e5b6bf213ce55f20467eba2dbf7ac3e8fd59"
+      ],
+      "size": 4468546648
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "openssl__openssl-26715",
+    "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+    "recipe_digest": "sha256:8d0bda3749a014f6",
+    "local_image": "pqc-bench/openssl__openssl-26715:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:openssl__openssl-26715-c8932aa94f86-8d0bda3749a014f6-aaai-20261110",
+    "image": {
+      "created": "2026-07-21T09:05:04.111523707-05:00",
+      "id": "sha256:96757c820002aab492e16b64cb05c98860f94e9069068e3dfdfb6a2e6bdf9ee9",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:b855e358059cdddddc466514da5412bc21bf13ef99dcfad855815cf1e1583575"
+      ],
+      "size": 2637252578
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "orion-rs__orion-431",
+    "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+    "recipe_digest": "sha256:527b66886fbb38fd",
+    "local_image": "pqc-bench/orion-rs__orion-431:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-527b66886fbb38fd-aaai-20261110",
+    "image": {
+      "created": "2026-07-28T10:05:27.409072722-05:00",
+      "id": "sha256:5d43a380da0019bbc9b917272bd645c1f02072f1e392dd6b8ccdc1753765bbca",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:8e4a38cbc0d8d6e4ca7beed516e352ba9e6ea719d5f79826a039361532fb4402"
+      ],
+      "size": 1755970666
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "orion-rs__orion-654",
+    "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+    "recipe_digest": "sha256:92a8cac91dbbdd3e",
+    "local_image": "pqc-bench/orion-rs__orion-654:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-92a8cac91dbbdd3e-aaai-20261110",
+    "image": {
+      "created": "2026-10-26T22:05:31.655434334-05:00",
+      "id": "sha256:5be321f9284ec9a97ce55af4d293187e7e7f26712b94868006b44488f5a1383e",
+      "repo_digests": [],
+      "size": 1922731376
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "randombit__botan-3893",
+    "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+    "recipe_digest": "sha256:fdbee0370ea701ec",
+    "local_image": "pqc-bench/randombit__botan-3893:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:randombit__botan-3893-4996790e966e-fdbee0370ea701ec-aaai-20261110",
+    "image": {
+      "created": "2026-07-27T14:05:24.510837017-05:00",
+      "id": "sha256:df19ee84dd748e092b72d9fe33e00307992ff6afbadadab6a0bf1dfcfbb020a1",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:9b6bae8a3dcf6cfa2c211c7d701efb1c6dec302db3f72af4b715088a757ce0b7"
+      ],
+      "size": 717123584
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "RustCrypto__signatures-877",
+    "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "recipe_digest": "sha256:dcc706bd97719847",
+    "local_image": "pqc-bench/rustcrypto__signatures-877:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-dcc706bd97719847-aaai-20261110",
+    "image": {
+      "created": "2026-07-23T12:10:45.95420841-05:00",
+      "id": "sha256:b05787b33ce1317449fa6747992c5da688c3d1dc6fd5ac0631aa2f6d4c676a3d",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:dc8a3b4a51d12f44f90833306a714c9b7baa36e1b4ad4de1bfe4fd850b7f9863"
+      ],
+      "size": 2228692294
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "vlang__v-26711",
+    "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+    "recipe_digest": "sha256:7efe9b5cc09a8983",
+    "local_image": "pqc-bench/vlang__v-26711:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:vlang__v-26711-1a6277d672d0-7efe9b5cc09a8983-aaai-20261110",
+    "image": {
+      "created": "2026-07-27T14:28:15.06078363-05:00",
+      "id": "sha256:60587c76bbeee591088bdecd6622fa0a668a743b002a05b26292045eaa85e8c1",
+      "repo_digests": [
+        "historical.invalid/pqc-bench@sha256:4a2050d56823b4671e71c746ebfa4196f18c5a92fcacdcfc6b0a01d8f98040f4"
+      ],
+      "size": 765333659
+    },
+    "base_verified": true
+  },
+  {
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+    "recipe_digest": "sha256:3ba96be8d1e7664c",
+    "local_image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+    "ghcr_tag": "historical.invalid/pqc-bench:xor-el__cryptolib4pascal-115-05aa3fce992e-3ba96be8d1e7664c-aaai-20261110",
+    "image": {
+      "created": "2026-10-27T07:55:30.345564555-05:00",
+      "id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d",
+      "repo_digests": [],
+      "size": 2434007857
+    },
+    "base_verified": true
+  }
+]

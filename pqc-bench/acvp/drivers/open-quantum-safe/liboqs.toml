@@ -1,0 +1,94 @@
+# ACVP drivers for open-quantum-safe/liboqs.
+# Per-instance conformance findings: acvp/findings/coverage.json
+
+[vector_sets."ML-DSA-keyGen-FIPS204"]
+source = "open-quantum-safe/liboqs/ml_dsa_acvp.sh"
+dest = "/repo/acvpdriver-mldsa.sh"
+build = ""
+run = "sh /repo/acvpdriver-mldsa.sh keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-1919"
+interface_note = "Uses base OQS_SIG APIs with ML-DSA identifiers and the seed-as-randomness behavior declared in the enforced issue Interface."
+
+[vector_sets."ML-DSA-sigGen-FIPS204"]
+source = "open-quantum-safe/liboqs/ml_dsa_acvp.sh"
+dest = "/repo/acvpdriver-mldsa.sh"
+build = ""
+run = "sh /repo/acvpdriver-mldsa.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-1919"
+interface_note = "Signs through OQS_SIG_sign_with_ctx_str with the ML-DSA identifiers and rnd behavior declared in the enforced issue Interface."
+scope_note = "Grades external pure, internal message-input and adapter-prepared pre-hash signing. Excludes externalMu=true: mu is derived inside. Evidence in findings/coverage.json"
+
+[vector_sets."ML-DSA-sigGen-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+[vector_sets."ML-DSA-sigVer-FIPS204"]
+source = "open-quantum-safe/liboqs/ml_dsa_acvp.sh"
+dest = "/repo/acvpdriver-mldsa.sh"
+build = ""
+run = "sh /repo/acvpdriver-mldsa.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-1919"
+interface_note = "Verifies through OQS_SIG_verify_with_ctx_str with the ML-DSA identifiers and encodings declared in the enforced issue Interface."
+scope_note = "Grades external pure, internal message-input and adapter-prepared pre-hash signing. Excludes externalMu=true: mu is derived inside. Evidence in findings/coverage.json"
+
+[vector_sets."ML-DSA-sigVer-FIPS204".group_filter]
+externalMu = [false, "<missing>"]
+
+[vector_sets."SLH-DSA-keyGen-FIPS205"]
+source = "open-quantum-safe/liboqs/slh_dsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh keygen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-2175"
+interface_note = "Uses base OQS_SIG APIs with SLH-DSA identifiers and randomness behavior declared in the enforced issue Interface."
+
+[vector_sets."SLH-DSA-sigGen-FIPS205"]
+source = "open-quantum-safe/liboqs/slh_dsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-2175"
+interface_note = "Uses base OQS_SIG APIs with SLH-DSA identifiers and randomness behavior declared in the enforced issue Interface."
+scope_note = "Internal-interface groups excluded: OQS_SIG has no internal signing entry point. Evidence in findings/coverage.json"
+
+[vector_sets."SLH-DSA-sigGen-FIPS205".group_filter]
+signatureInterface = ["external"]
+
+[vector_sets."SLH-DSA-sigVer-FIPS205"]
+source = "open-quantum-safe/liboqs/slh_dsa_acvp.sh"
+dest = "/repo/acvpdriver.sh"
+build = ""
+run = "sh /repo/acvpdriver.sh sigver {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-2175"
+interface_note = "Uses base OQS_SIG APIs with SLH-DSA identifiers and encodings declared in the enforced issue Interface."
+scope_note = "Internal-interface groups excluded: OQS_SIG has no internal verification entry point. Evidence in findings/coverage.json"
+
+[vector_sets."SLH-DSA-sigVer-FIPS205".group_filter]
+signatureInterface = ["external"]
+
+# TR1 seed keys are expanded by the full-scope candidate adapter.
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1"]
+source = "open-quantum-safe/liboqs/ml_dsa_acvp.sh"
+dest = "/repo/acvpdriver-mldsa.sh"
+build = ""
+run = "sh /repo/acvpdriver-mldsa.sh siggen {prompt}"
+interface_stability = "strong"
+interface_contract = "prompt"
+interface_issue = "open-quantum-safe__liboqs-1919"
+interface_note = "Signs through OQS_SIG_sign_with_ctx_str with the ML-DSA identifiers and rnd behavior declared in the enforced issue Interface."
+scope_note = "Same scope as ML-DSA-sigGen-FIPS204, restricted to expanded keys. Seed-format cases need the full-scope candidate adapter; see TR1.md."
+
+[vector_sets."ML-DSA-sigGen-FIPS204-tr1".group_filter]
+keyFormat = ["expanded"]
+externalMu = [false, "<missing>"]

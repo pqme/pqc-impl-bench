@@ -1,0 +1,10 @@
+--- a/kem/mlkem/acvp_test.go
++++ b/kem/mlkem/acvp_test.go
+@@ -137,6 +137,7 @@
+ 
+ 			for _, test := range group.Tests {
+ 				t.Run(fmt.Sprintf("TgID_%d/TcID_%d", group.TgID, test.TcID), func(t *testing.T) {
++					if sub == "keyGen" && group.TgID == 1 && test.TcID == 1 { t.Fatal("individual-case collector negative control") }
+ 					var result struct {
+ 						Ek HexBytes `json:"ek"`
+ 						Dk HexBytes `json:"dk"`

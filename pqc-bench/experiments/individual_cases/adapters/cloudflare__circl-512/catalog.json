@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "cloudflare__circl-512",
+  "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+  "test_patch_sha256": "cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb",
+  "adapter_revision": "workshop-pr-cases-v1",
+  "adapter": "go",
+  "adapter_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_files": {
+    "sign/slhdsa/testdata/keyGen_prompt.json.zip": "21952c13cdf0cb438d51226d741cdfe89e172c91f0a0be3f9bd5a8e107af4a29",
+    "sign/slhdsa/testdata/keyGen_results.json.zip": "ca0b1390bb0b9d461d6197a7a4411972f45ec33e477f50170fc0bfb17a528af9",
+    "sign/slhdsa/testdata/sigGen_prompt.json.zip": "05396c408e92f7097eec82aec401dc1f81b3883377d744bd4e4f3ca1abc2f763",
+    "sign/slhdsa/testdata/sigGen_results.json.zip": "574b93596f445645816e5e9c5dee01c7225f835f3a9948d52fd3f16591e9eaa6",
+    "sign/slhdsa/testdata/verify_prompt.json.zip": "3b466eb52adda64293ce4169eb83ba35c35d5772b5930cacc301bd608f2cef03",
+    "sign/slhdsa/testdata/verify_results.json.zip": "618e542187a14c27bb54830f2562779cb6101fccbbe6b38c13cd10cb79395cc4",
+    "sign/slhdsa/acvp_test.go": "d3e631b8154dfe72f4275433f14afcfa59c39d820d65e5002c38f35f7ec1056e"
+  },
+  "selection_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa",
+  "cases": [
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_21",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "b0d73232fde4f904f71e231ed7f1f4d6ebe1cd2bd1a9cb20e9915b6620666c23",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 21,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_22",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9f874ac34e830ac2a59b8994b7bb8c04147e7712ed04b472b70c00f0acce767f",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 22,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_23",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "bd8a55b85d64ee4107e24d010bd7954eb72c5680ac42a61a655478e6c8b997df",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 23,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_24",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7038f51c94b34fec74bcc31d81d1e92c2b0e7e62b9179066cf6e3f0d3df84ed4",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 24,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_25",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8083807d6348c2d4fe6806f923272282d7fd1d9127d44570230ca14c63a97c11",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 25,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_26",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d8739475880060ef39cb9d6ff115682cfe371c1368a8c9e4f8cfa9dca49bbde9",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 26,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_27",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_27",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "9b934128df22071093a200ab43b7c7d542c424fc19793efc15dea4ae7ca59fdf",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 27,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_28",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_28",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d1f738b33389a76750d6b04a3829dbad061c15199864ad44dbf1d8a026df5878",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 28,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_29",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "58c23f2587de93de5bae206227f5a4c7012760e6d295b99bc3452cbca0f60145",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 29,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Keygen/TgID_3/TcID_30",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d8849345718c492732909b71d197133f82af481f379b5bd6cf6cdd87af0e6dc1",
+      "operation": "keyGen",
+      "mode": "keyGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-128f"
+      },
+      "tcId": 30,
+      "fixture": "sign/slhdsa/testdata/keyGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_20",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_20",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "97ff74dd496136e3565620cc43deda762a1f4691ddbda2e8342169f873eb3800",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 20,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_21",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_21",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0396639523e81dfc6fd1c92ec0bf1f434476dc13036b6ea22106c5a92eef5286",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 21,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_22",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_22",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "e3dd31475df4d0600cee887a8f7603d6799bc5f9918338797987978252b75a98",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 22,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_23",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_23",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "3cd806ebdceb302efa28badb19b38eac6da9f6792322d4df10360ab3e6fac95c",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 23,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_24",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_24",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "c26a2309cd04dbf944aaa391972c3cb9b5a95dbd3d142ce9c4d157285cb9ac9c",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 24,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_25",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_25",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "1b23167dd7567461627dced1795c83b4b76c87c2736d0dc2cbcaf30ba4735857",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 25,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_26",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Sign/TgID_3/TcID_26",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2de0634a49afeb03e360a5996b4c70aebcad9a6a675abb4156842d4b232d52e9",
+      "operation": "sigGen",
+      "mode": "sigGen",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "deterministic": true,
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 26,
+      "fixture": "sign/slhdsa/testdata/sigGen_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_29",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_29",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "464f0094f6fec782dd34548e2b12efc5016fde68d47025b5b9136603930efe19",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 29,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_30",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_30",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "765d94d0073b529d1cf632c5f4577bb59df9713bd09006cd8260e407a364cd2e",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 30,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_31",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_31",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "854ebc6c1410711a0f692fad7f10b6201183b39432ac8577bca68e049a2ed87c",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 31,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_32",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_32",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ae4b03524a7bba98a4c891afec11f73d1696c759b8ea8de095a2fb4b1f2f97b8",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 32,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_33",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_33",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "d424eecd1288a3a9bd32216bf6fb8df02256138d120f5607b339bf5c23b67e00",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 33,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_34",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_34",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "f50c48c765e8f8969d67f4629ebe493757eafc56bfbf2131a744bb2274104915",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 34,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_35",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_35",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7bc680abccbbbd142887ee3e0a0a0da257190348af5ec659e53e9ea534c0e598",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 35,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_36",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_36",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "0e516cceb6126345cee02bc781289ae5096d89641320bd516c4f45cf18c96606",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 36,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_37",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_37",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "8ef6e308f41a0859d5ff0b840a8cf8175db823ed16c0f7c1d5885d0ae922b607",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 37,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_38",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_38",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "ea2d343b030d8301e8e41d54bca523d8e11de038ed659e92e736d79ca412eb15",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 38,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_39",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_39",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "2dfdc27adb0077db00519b44f24719a97b7bc760500b0b492f28386014f1cb58",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 39,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_40",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_40",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "51563ff84c17ba0462124f190ecb06097777535a90393f0d646901014dc0f3c0",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 40,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_41",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_41",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "89868d36dcd374d0b5758368b4dc445bf549cd9205302aa4bdee0093494be3e0",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 41,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    },
+    {
+      "id": "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_42",
+      "parent_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3",
+      "native_id": "github.com/cloudflare/circl/sign/slhdsa::TestACVP/Verify/TgID_3/TcID_42",
+      "unit": "vector",
+      "reproducibility": "deterministic",
+      "input_fingerprint": "7e9a6461f8261e387cc01fa6d20f79c5a1990375ae561bdc74ae7b0c75297909",
+      "operation": "sigVer",
+      "mode": "sigVer",
+      "algorithm": "SLH-DSA",
+      "group": {
+        "tgId": 3,
+        "testType": "AFT",
+        "parameterSet": "SLH-DSA-SHA2-192f",
+        "signatureInterface": "external",
+        "preHash": "pure"
+      },
+      "tcId": 42,
+      "fixture": "sign/slhdsa/testdata/verify_prompt.json.zip"
+    }
+  ]
+}

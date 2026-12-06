@@ -1,0 +1,5 @@
+{
+  "github.com/cloudflare/circl/kem/mlkem::TestACVP": "PASSED",
+  "github.com/cloudflare/circl/kem/mlkem::TestACVP/encapDecap": "PASSED",
+  "github.com/cloudflare/circl/kem/mlkem::TestACVP/keyGen": "PASSED"
+}

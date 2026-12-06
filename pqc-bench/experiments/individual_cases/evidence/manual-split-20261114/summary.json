@@ -1,0 +1,93 @@
+[
+  {
+    "instance_id": "RustCrypto__signatures-877",
+    "upstream_tree": "d6b073fe9622f4f271f94d3b2615cd986714249b",
+    "runs": {
+      "reference": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 180
+        },
+        "resolved": true
+      },
+      "base-candidate": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 180
+        },
+        "resolved": true
+      },
+      "empty-candidate": {
+        "state": "BUILD_ERROR",
+        "counts": {
+          "NOT_RUN": 180
+        },
+        "resolved": false
+      },
+      "fault-candidate": {
+        "state": "INCOMPLETE",
+        "counts": {
+          "FAILED": 3,
+          "NOT_RUN": 177
+        },
+        "resolved": false
+      }
+    }
+  },
+  {
+    "instance_id": "orion-rs__orion-431",
+    "upstream_tree": "235dcab46c93d5b8b91f8fb99831eda9589bbb84",
+    "runs": {
+      "reference": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 180
+        },
+        "resolved": true
+      },
+      "base-candidate": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 180
+        },
+        "resolved": true
+      },
+      "empty-candidate": {
+        "state": "BUILD_ERROR",
+        "counts": {
+          "NOT_RUN": 180
+        },
+        "resolved": false
+      }
+    }
+  },
+  {
+    "instance_id": "orion-rs__orion-654",
+    "upstream_tree": "3f45afc9b31e47000fc3ced3ad4ba226b51355f3",
+    "runs": {
+      "reference": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 336,
+          "SKIPPED": 279
+        },
+        "resolved": true
+      },
+      "base-candidate": {
+        "state": "COMPLETE",
+        "counts": {
+          "PASSED": 336,
+          "SKIPPED": 279
+        },
+        "resolved": true
+      },
+      "empty-candidate": {
+        "state": "BUILD_ERROR",
+        "counts": {
+          "NOT_RUN": 615
+        },
+        "resolved": false
+      }
+    }
+  }
+]

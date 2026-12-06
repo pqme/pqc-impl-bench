@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "scope": "pr_individual_cases",
+  "instance_id": "cloudflare__circl-512",
+  "catalog_sha256": "5bb2690dd9c9b48f7d668940763e643b448e6bf5be72f7c851cd0a3965b5fc48",
+  "phase": "R1",
+  "state": "BUILD_ERROR",
+  "exit_code": 1,
+  "log_sha256": "0ffe3b86febd228749f493d07c64695f8033333b72397610c0a4593bab13672b",
+  "adapter": "go",
+  "recorded_at": "2026-11-11T19:53:05.656067+00:00",
+  "provenance": {
+    "image_id": "sha256:d4e3f4a72dfceb76a0e8dd36a040e01a3e2ad15de752d6c1f79c71951175779a",
+    "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "test_patch_sha256": "cfa47c1c855e79e2ee41257e90de41c664f15c91855d69c920ed1ed7166105fb",
+    "fix_patch_sha256": "5a7c76087779a478c0e97995a59bdbfe6e5c5dfde3ed478651b343f5c3fbafd8",
+    "selection_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa",
+    "network": "none"
+  },
+  "errors": [],
+  "counts": {
+    "NOT_RUN": 31
+  },
+  "cases": {
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_21": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_22": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_23": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_24": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_25": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_26": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_27": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_28": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_29": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Keygen/TgID_3/TcID_30": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_20": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_21": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_22": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_23": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_24": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_25": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Sign/TgID_3/TcID_26": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_29": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_30": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_31": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_32": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_33": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_34": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_35": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_36": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_37": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_38": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_39": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_40": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_41": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    },
+    "cloudflare__circl-512::TestACVP/Verify/TgID_3/TcID_42": {
+      "status": "NOT_RUN",
+      "reason": "build did not complete"
+    }
+  }
+}

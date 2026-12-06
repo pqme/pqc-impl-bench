@@ -1,0 +1,30 @@
+{
+  "complete_count": 14,
+  "finished_at": "2026-11-11T00:55:48+00:00",
+  "instances": [
+    "cloudflare__circl-470",
+    "cloudflare__circl-480",
+    "cloudflare__circl-512",
+    "open-quantum-safe__liboqs-1919",
+    "open-quantum-safe__liboqs-2175",
+    "openjdk__jdk-13987b42",
+    "openjdk__jdk-21364",
+    "openssl__openssl-26715",
+    "orion-rs__orion-431",
+    "orion-rs__orion-654",
+    "randombit__botan-3893",
+    "RustCrypto__signatures-877",
+    "vlang__v-26711",
+    "Xor-el__CryptoLib4Pascal-115"
+  ],
+  "manifest": "/home/reviewer/workstation/replication-package/pqc-bench/instances.jsonl",
+  "manifest_sha256": "3f896f4fabf997f3bd67849bffb3bc9b4c7ac63e1c82daa4c5e628252161f9f7",
+  "phases": [
+    "r1_base",
+    "r2_test_patch",
+    "r3_test_and_fix"
+  ],
+  "push": false,
+  "scope": "focused PR tests",
+  "started_at": "2026-11-11T00:38:35+00:00"
+}

@@ -1,0 +1,44 @@
+Task test cd .. && deno test --config scraper/deno.json -A scraper/lib/
+Download https://esm.sh/@octokit/webhooks@13.9.1/dist-types/event-handler/index.ts.d.ts
+Download https://esm.sh/@octokit/webhooks@13.9.1/dist-types/types.ts.d.ts
+Download https://esm.sh/@octokit/webhooks@13.9.1/dist-types/middleware/node/index.ts.d.ts
+Download https://esm.sh/@octokit/webhooks@13.9.1/dist-types/middleware/web/index.ts.d.ts
+Download https://esm.sh/@octokit/webhooks@13.9.1/dist-types/generated/webhook-names.ts.d.ts
+running 1 test from ./scraper/lib/github_pacing_test.ts
+GraphQL search alternates actual clients with exactly two tokens ...
+------- output -------
+  [token] using GITHUB_TOKEN_2 (search + graphql quota available)
+  [token] using GITHUB_TOKEN_1 (search + graphql quota available)
+  [token] using GITHUB_TOKEN_2 (search + graphql quota available)
+  [token] using GITHUB_TOKEN_1 (search + graphql quota available)
+  [token] using GITHUB_TOKEN_2 (search + graphql quota available)
+----- output end -----
+GraphQL search alternates actual clients with exactly two tokens ... ok (5ms)
+running 3 tests from ./scraper/lib/keyword_profile_test.ts
+NIST profile searches only the three final workshop standards ... ok (2ms)
+keyword profile is explicit and rejects misspellings ... ok (1ms)
+closed scope uses closure dates through subdivision and resume ... ok (6ms)
+running 7 tests from ./scraper/lib/refactor_workflows_test.ts
+search options validate limits and request pacing ... ok (1ms)
+search rows retain base-commit derivation and previously fetched detail ... ok (9ms)
+patch bundles retain implementation/test routing and missing-file evidence ... ok (7ms)
+patches resume uses the latest complete partial row and excludes unrelated input ... ok (77ms)
+issues resume uses the latest complete partial row and excludes unrelated input ... ok (4ms)
+analytics separates duplicate rows from unique PRs and preserves empty summaries ... ok (54ms)
+GitHub quota and error helpers preserve cooldown and retry decisions ... ok (0ms)
+running 2 tests from ./scraper/lib/resume_store_test.ts
+resume limits input, retains raw data on request, and creates output directories ... ok (6ms)
+failed consolidation never replaces the existing final output ... ok (4ms)
+running 3 tests from ./scraper/lib/search_retry_test.ts
+502 and timeout fall back without advancing the request cursor ... ok (0ms)
+authentication and rate limits are not treated as page-size failures ... ok (3ms)
+a failing single-result request remains an error for later retry ... ok (0ms)
+running 2 tests from ./scraper/lib/search_store_test.ts
+disk search commits rows and cursors together and discards uncommitted work ... ok (441ms)
+restore daily windows omitted by legacy checkpoints, including their cursors ... ok (1ms)
+running 2 tests from ./scraper/lib/split_hunks_test.ts
+Cargo metadata is fix-side in the generic classifier ... ok (1ms)
+Rust resplitting corrects a manifest previously placed test-side ... ok (0ms)
+
+ok | 20 passed | 0 failed (1s)
+

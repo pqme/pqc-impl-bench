@@ -1,0 +1,11 @@
+{
+  "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/keyGen": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa44::TestACVP/sigGen": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/keyGen": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa65::TestACVP/sigGen": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/keyGen": "PASSED",
+  "github.com/cloudflare/circl/sign/mldsa/mldsa87::TestACVP/sigGen": "PASSED"
+}

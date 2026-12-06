@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "closed_pr_records": 111996,
+    "github_recorded_merges": 58646
+  },
+  "original_sha256": "3a052ff22546ed5beacb15b5ee7a78fd180f864f52b2b5081d80819484ef310c",
+  "original_run_sha256": "790755488a55d06844ff151ad269419ca6a9f96e5335541b93dbda71665efa31",
+  "selected_prs": 14,
+  "files": {
+    "candidates.jsonl.gz": "fa51ae3fd7b3675653d2e132e1f03fe08e25586fd99e992425d5e53eaf104161",
+    "candidate-membership.jsonl.gz": "a984b2d814a448ab539347db8519f74491e41492cd7eff991b5a897a6915a5a5",
+    "search-config.json": "cfa442cbef661f9279685f1d536b8d1f4d257896009663bcbc0ef848aea445c6"
+  }
+}

@@ -1,0 +1,128 @@
+--- a/tests/test_acvp_vectors.py
++++ b/tests/test_acvp_vectors.py
+@@ -117,13 +117,14 @@
+             if variant["parameterSet"] == sig_name:
+                 variantFound = True
+                 for testCase in variant["tests"]:
+-                    seed = testCase["seed"]
+-                    pk = testCase["pk"]
+-                    sk = testCase["sk"]
+-                    
+-                    helpers.run_subprocess(
+-                        ['build/tests/vectors_sig', sig_name, "keyGen", seed, pk, sk]
+-                    )
++                    with _pqc_case("keyGen", variant["tgId"], testCase["tcId"]):
++                        seed = testCase["seed"]
++                        pk = testCase["pk"]
++                        sk = testCase["sk"]
++
++                        helpers.run_subprocess(
++                            ['build/tests/vectors_sig', sig_name, "keyGen", seed, pk, sk]
++                        )
+ 
+         assert(variantFound == True)
+ 
+@@ -131,7 +132,7 @@
+ @pytest.mark.skipif(sys.platform.startswith("win"), reason="Not needed on Windows")
+ @pytest.mark.parametrize('sig_name', helpers.available_sigs_by_name())
+ def test_acvp_vec_sig_gen_deterministic(sig_name):
+-    
++
+     if not(helpers.is_sig_enabled_by_name(sig_name)): pytest.skip('Not enabled')
+     if not(sig_name in fips_sig): pytest.skip("Not supported")
+ 
+@@ -143,12 +144,13 @@
+             if variant["parameterSet"] == sig_name and variant["deterministic"] == True:
+                 variantFound = True
+                 for testCase in variant["tests"]:
+-                    sk = testCase["sk"]
+-                    message = testCase["message"]
+-                    signature = testCase["signature"]
+-                    helpers.run_subprocess(
+-                        ['build/tests/vectors_sig', sig_name, "sigGen_det", sk, message, signature]
+-                    )
++                    with _pqc_case("sigGen", variant["tgId"], testCase["tcId"]):
++                        sk = testCase["sk"]
++                        message = testCase["message"]
++                        signature = testCase["signature"]
++                        helpers.run_subprocess(
++                            ['build/tests/vectors_sig', sig_name, "sigGen_det", sk, message, signature]
++                        )
+ 
+         assert(variantFound == True)
+ 
+@@ -156,7 +158,7 @@
+ @pytest.mark.skipif(sys.platform.startswith("win"), reason="Not needed on Windows")
+ @pytest.mark.parametrize('sig_name', helpers.available_sigs_by_name())
+ def test_acvp_vec_sig_gen_randomized(sig_name):
+-    
++
+     if not(helpers.is_sig_enabled_by_name(sig_name)): pytest.skip('Not enabled')
+     if not(sig_name in fips_sig): pytest.skip("Not supported")
+ 
+@@ -168,14 +170,15 @@
+             if variant["parameterSet"] == sig_name and variant["deterministic"] == False:
+                 variantFound = True
+                 for testCase in variant["tests"]:
+-                    sk = testCase["sk"]
+-                    message = testCase["message"]
+-                    signature = testCase["signature"]
+-                    rnd = testCase["rnd"]
+-                    
+-                    helpers.run_subprocess(
+-                        ['build/tests/vectors_sig', sig_name, "sigGen_rnd", sk, message, signature, rnd]
+-                    )
++                    with _pqc_case("sigGen", variant["tgId"], testCase["tcId"]):
++                        sk = testCase["sk"]
++                        message = testCase["message"]
++                        signature = testCase["signature"]
++                        rnd = testCase["rnd"]
++
++                        helpers.run_subprocess(
++                            ['build/tests/vectors_sig', sig_name, "sigGen_rnd", sk, message, signature, rnd]
++                        )
+ 
+         assert(variantFound == True)
+ 
+@@ -196,16 +199,34 @@
+                 variantFound = True
+                 pk = variant["pk"]
+                 for testCase in variant["tests"]:
+-                    message = testCase["message"]
+-                    signature = testCase["signature"]
+-                    testPassed = "1" if testCase["testPassed"] else "0"
+-                    
+-                    helpers.run_subprocess(
+-                        ['build/tests/vectors_sig', sig_name, "sigVer", pk, message, signature, testPassed]
+-                    )
++                    with _pqc_case("sigVer", variant["tgId"], testCase["tcId"]):
++                        message = testCase["message"]
++                        signature = testCase["signature"]
++                        testPassed = "1" if testCase["testPassed"] else "0"
++
++                        helpers.run_subprocess(
++                            ['build/tests/vectors_sig', sig_name, "sigVer", pk, message, signature, testPassed]
++                        )
+ 
+         assert(variantFound == True)
+ 
+ if __name__ == "__main__":
+     import sys
+     pytest.main(sys.argv)
++
++from contextlib import contextmanager
++
++@contextmanager
++def _pqc_case(mode, tg, tc):
++    case_id = "open-quantum-safe__liboqs-1919::" + f"{mode}/TgID_{tg}/TcID_{tc}"
++    def emit(event, status=""):
++        with open("/tmp/pqc-individual.events", "a") as out:
++            out.write("PQC_CASE_EVENT " + json.dumps(dict(event=event, id=case_id, status=status)) + "\n")
++    emit("case_start")
++    try:
++        yield
++    except (AssertionError, Exception):
++        emit("case_result", "FAILED")
++        raise
++    else:
++        emit("case_result", "PASSED")

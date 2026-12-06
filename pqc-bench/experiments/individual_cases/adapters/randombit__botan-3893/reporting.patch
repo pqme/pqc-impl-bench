@@ -1,0 +1,151 @@
+--- a/src/tests/test_pubkey_pqc.h
++++ b/src/tests/test_pubkey_pqc.h
+@@ -9,6 +9,8 @@
+ #define BOTAN_TEST_PUBKEY_PQC_H_
+ 
+ #include "test_pubkey.h"
++#include <map>
++#include <cstdlib>
+ 
+ #if defined(BOTAN_HAS_PUBLIC_KEY_CRYPTO)
+ 
+@@ -19,6 +21,25 @@
+    #include <botan/internal/fmt.h>
+ 
+ namespace Botan_Tests {
++
++/* Reporting only. Each terminal event is emitted at an existing verdict. */
++#include <stdio.h>
++#include <string.h>
++static thread_local char pqc_active[1024];
++static void pqc_event(const char *event, const char *id, const char *status) {
++    FILE *f = fopen("/tmp/pqc-individual.events", "a");
++    if (!f) { perror("case event file"); abort(); }
++    fprintf(f, "PQC_CASE_EVENT {\"event\":\"%s\",\"id\":\"randombit__botan-3893::%s\",\"status\":\"%s\"}\n", event, id, status);
++    if (fclose(f)) abort();
++}
++static void pqc_begin(const char *id) {
++    snprintf(pqc_active, sizeof(pqc_active), "%s", id);
++    pqc_event("case_start", pqc_active, "");
++}
++static void pqc_end(const char *status) {
++    if (*pqc_active) { pqc_event("case_result", pqc_active, status); *pqc_active = 0; }
++}
++
+ 
+ /**
+  * This is an abstraction over the Known Answer Tests used by the KEM candidates
+@@ -95,6 +116,11 @@
+       }
+ 
+       Test::Result run_one_test(const std::string& params, const VarMap& vars) final {
++static thread_local std::map<std::string, size_t> pqc_counts;
++            auto pqc_id = std::string("roundtrip/") + params + "/Record_" + std::to_string(++pqc_counts[params]);
++            pqc_begin(pqc_id.c_str());
++            try {
++
+          Test::Result result(Botan::fmt("PQC KAT for {} with parameters {}", algo_name(), params));
+ 
+          // Most PQC algorithms use this DRBG in their KAT tests to generate
+@@ -108,7 +134,7 @@
+          // Key Generation
+          auto sk = Botan::create_private_key(algo_name(), rng_keygen, params);
+          if(!result.test_not_null("Successfully generated private key", sk)) {
+-            return result;
++            pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
+          }
+          result.test_is_eq("Generated private key",
+                            map_value(params, sk->raw_private_key_bits(), VarType::PrivateKey),
+@@ -131,7 +157,7 @@
+          // Serialize/Deserialize the Public Key
+          auto pk2 = Botan::load_public_key(pk->algorithm_identifier(), pk->public_key_bits());
+          if(!result.test_not_null("Successfully deserialized public key", pk2)) {
+-            return result;
++            pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
+          }
+ 
+          // Encapsulation
+@@ -147,7 +173,7 @@
+          // Decapsulation
+          auto sk2 = Botan::load_private_key(sk->algorithm_identifier(), sk->private_key_bits());
+          if(!result.test_not_null("Successfully deserialized private key", sk2)) {
+-            return result;
++            pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
+          }
+ 
+          Botan::Null_RNG null_rng;
+@@ -162,8 +188,11 @@
+                "Decaps. Shared Secret Invalid", shared_key_invalid, Botan::lock(vars.get_req_bin("SS_N")));
+          }
+ 
+-         return result;
+-      }
++         pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
++
++} catch (...) { pqc_end("FAILED"); throw; }
++
++}
+ };
+ 
+ /**
+@@ -195,6 +224,11 @@
+       bool skip_this_test(const std::string& params, const VarMap&) final { return !is_available(params); }
+ 
+       Test::Result run_one_test(const std::string& params, const VarMap& vars) final {
++static thread_local std::map<std::string, size_t> pqc_counts;
++            auto pqc_id = std::string("keyGen/") + params + "/Record_" + std::to_string(++pqc_counts[params]);
++            pqc_begin(pqc_id.c_str());
++            try {
++
+          Test::Result result(Botan::fmt("PQC ACVP KAT for {} KeyGen with parameters {}", algo_name(), params));
+ 
+          auto rng_keygen = rng_for_keygen(vars);
+@@ -202,7 +236,7 @@
+          // Key Generation
+          auto sk = Botan::create_private_key(algo_name(), rng_keygen, params);
+          if(!result.test_not_null("Successfully generated private key", sk)) {
+-            return result;
++            pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
+          }
+          result.test_is_eq("Generated private key", compress_value(sk->raw_private_key_bits()), vars.get_req_bin("DK"));
+ 
+@@ -219,8 +253,11 @@
+ 
+          result.confirm("All prepared random bits used for key generation", rng_keygen.empty());
+ 
+-         return result;
+-      }
++         pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
++
++} catch (...) { pqc_end("FAILED"); throw; }
++
++}
+ };
+ 
+ class PK_PQC_KEM_ACVP_KAT_Encap_Test : public PK_Test {
+@@ -250,6 +287,11 @@
+       }
+ 
+       Test::Result run_one_test(const std::string& params, const VarMap& vars) final {
++static thread_local std::map<std::string, size_t> pqc_counts;
++            auto pqc_id = std::string("encapsulation/") + params + "/Record_" + std::to_string(++pqc_counts[params]);
++            pqc_begin(pqc_id.c_str());
++            try {
++
+          Test::Result result(Botan::fmt("PQC ACVP KAT for {} Encap with parameters {}", algo_name(), params));
+ 
+          auto rng_encap = rng_for_encap(vars);
+@@ -262,8 +304,11 @@
+ 
+          result.confirm("All prepared random bits used for key generation", rng_encap.empty());
+ 
+-         return result;
+-      }
++         pqc_end(result.tests_failed() == 0 ? "PASSED" : "FAILED"); return result;
++
++} catch (...) { pqc_end("FAILED"); throw; }
++
++}
+ };
+ 
+ class PK_PQC_KEM_ACVP_KAT_Decap_Test : public PK_Test {

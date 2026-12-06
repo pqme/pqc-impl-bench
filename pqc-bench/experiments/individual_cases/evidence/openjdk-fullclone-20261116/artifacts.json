@@ -1,0 +1,12 @@
+[
+  {
+    "path": "reference.tar.gz",
+    "sha256": "b1ae3dca6ea95e3821a0db69280cbfd10636b6c9ee9bcf62528f4be80f5bd7a7",
+    "bytes": 152385
+  },
+  {
+    "path": "negative-controls.tar.gz",
+    "sha256": "954c3a1226ddf824e97044b9738d403f4a53ae3d3152f4599e008077729721a1",
+    "bytes": 65934
+  }
+]

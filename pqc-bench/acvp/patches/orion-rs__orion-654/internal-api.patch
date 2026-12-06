@@ -1,0 +1,57 @@
+diff --git a/src/hazardous/dsa/mod.rs b/src/hazardous/dsa/mod.rs
+--- a/src/hazardous/dsa/mod.rs
++++ b/src/hazardous/dsa/mod.rs
+@@ -24,3 +24,53 @@
+ pub(crate) mod ml_dsa;
+ 
++/// Byte-oriented access to FIPS 204 internal-message operations.
++pub mod ml_dsa_internal {
++    use crate::errors::UnknownCryptoError;
++    use super::ml_dsa::internal::{
++        InternalSignature, InternalSigningKey, InternalVerifyingKey,
++        MlDsa44, MlDsa65, MlDsa87, MlDsaParameters,
++    };
++
++    macro_rules! byte_api {
++        ($module:ident, $params:ident) => {
++            /// Internal-message operations for this ML-DSA parameter set.
++            pub mod $module {
++                use super::*;
++
++                /// Sign an encoded internal message with an encoded key and explicit randomness.
++                pub fn sign_internal(
++                    sk: &[u8], mprime: &[u8], rnd: &[u8; 32],
++                ) -> Result<[u8; $params::SIGNATURE_SIZE], UnknownCryptoError> {
++                    type SK = InternalSigningKey<
++                        { $params::PRIVATE_KEY_SIZE }, { $params::SIGNATURE_SIZE },
++                        { $params::CLEN }, { $params::COMMITMENT_HASH_LEN },
++                        { $params::W1_BITPACK_SIZE * $params::DIM_K },
++                        { $params::DIM_K }, { $params::DIM_L }, $params>;
++                    let key = SK::try_from(sk)?;
++                    let signature = key.sign_internal(&[mprime], rnd)?;
++                    signature.as_ref().try_into().map_err(|_| UnknownCryptoError)
++                }
++
++                /// Verify an encoded internal message, key, and signature.
++                pub fn verify_internal(
++                    pk: &[u8], mprime: &[u8], signature: &[u8],
++                ) -> Result<(), UnknownCryptoError> {
++                    type VK = InternalVerifyingKey<
++                        { $params::PUBLIC_KEY_SIZE }, { $params::SIGNATURE_SIZE },
++                        { $params::CLEN }, { $params::COMMITMENT_HASH_LEN },
++                        { $params::W1_BITPACK_SIZE * $params::DIM_K },
++                        { $params::DIM_K }, { $params::DIM_L }, $params>;
++                    let key = VK::try_from(pk)?;
++                    let signature = InternalSignature::try_from(signature)?;
++                    key.verify_internal(&[mprime], &signature)
++                }
++            }
++        };
++    }
++
++    byte_api!(mldsa44, MlDsa44);
++    byte_api!(mldsa65, MlDsa65);
++    byte_api!(mldsa87, MlDsa87);
++}
++
+ pub use ml_dsa::mldsa44;

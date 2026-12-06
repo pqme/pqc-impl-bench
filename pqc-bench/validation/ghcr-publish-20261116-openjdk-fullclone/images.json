@@ -1,0 +1,48 @@
+{
+  "registry": "historical.invalid/pqc-bench",
+  "note": "OpenJDK base images rebuilt as full clones (no --filter=blob:none); openjdk__jdk-21478 was formerly openjdk__jdk-13987b42. Registry config digests equal image_id and the frozen grading references.",
+  "images": [
+    {
+      "instance_id": "openjdk__jdk-21364",
+      "image_id": "sha256:4dcbc99dcb4e1ce779832e5c30d88195cf0fac923536f49fe29a6e04beb1e2d7",
+      "local_tag": "pqc-bench/openjdk__jdk-21364:v0",
+      "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+      "size_bytes": 5673247478,
+      "test_patch_sha256": "5c32699a6672f5b722a472c1ca7f46ad11b42e02e5bd4df21f659b546d887e84",
+      "fix_patch_sha256": "4728e867a0aaab727e351fcf5b2c51bed501903ae72a8c2e12d1afa39622bc30",
+      "full_clone": true,
+      "tags": [
+        "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7117fa53287a483c",
+        "historical.invalid/pqc-bench:openjdk__jdk-21364-latest"
+      ],
+      "status": "verified",
+      "verified_tags": [
+        "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7117fa53287a483c",
+        "historical.invalid/pqc-bench:openjdk__jdk-21364-latest"
+      ],
+      "registry_digest": "sha256:95ddb054c9209bf3b805aa5297ff5d069ed0d311adcf4b22a45012017cb917e6",
+      "published_reference": "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7117fa53287a483c@sha256:95ddb054c9209bf3b805aa5297ff5d069ed0d311adcf4b22a45012017cb917e6"
+    },
+    {
+      "instance_id": "openjdk__jdk-21478",
+      "image_id": "sha256:8578134e4354b10b81c007f5b6098715fc4a69cf149fca331ed6f9889c58b935",
+      "local_tag": "pqc-bench/openjdk__jdk-21478:v0",
+      "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+      "size_bytes": 5669084441,
+      "test_patch_sha256": "14cb29bf031bdf8b2ad2b4bf655f32553d75ff14abe242726d59a6d7f82497bf",
+      "fix_patch_sha256": "0e6cf142732eae0914aa2f3aaa2bf17eb03916999709db5acf4032a8124b978a",
+      "full_clone": true,
+      "tags": [
+        "historical.invalid/pqc-bench:openjdk__jdk-21478-6d3becb486ab-a72ac9611719ad7c",
+        "historical.invalid/pqc-bench:openjdk__jdk-21478-latest"
+      ],
+      "status": "verified",
+      "verified_tags": [
+        "historical.invalid/pqc-bench:openjdk__jdk-21478-6d3becb486ab-a72ac9611719ad7c",
+        "historical.invalid/pqc-bench:openjdk__jdk-21478-latest"
+      ],
+      "registry_digest": "sha256:01e3e76da3c2764e5ce674565cf3d642cbcbed96cf6dfe5ce1cfd15f0ee99f62",
+      "published_reference": "historical.invalid/pqc-bench:openjdk__jdk-21478-6d3becb486ab-a72ac9611719ad7c@sha256:01e3e76da3c2764e5ce674565cf3d642cbcbed96cf6dfe5ce1cfd15f0ee99f62"
+    }
+  ]
+}

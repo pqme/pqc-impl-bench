@@ -1,0 +1,122 @@
+{
+  "instance_id": "Xor-el__CryptoLib4Pascal-115",
+  "branch": "acvp-tr1-pascal-115",
+  "started": 1794961701.1977782,
+  "stage": "complete",
+  "task_image": {
+    "ref": "pqcbench/task:xor-el__cryptolib4pascal-115-af9ed8c9054e-e94125ae",
+    "image_id": "sha256:1dca3a66bd9dd452f0e868c587111921b6f4731ea7a9de5914dcedf08a9b291a",
+    "source_id": "sha256:af9ed8c9054e5805078859a5099f2ae95f59d403603a144e0928d6dab2c88b1d"
+  },
+  "leak_probe": {
+    "patch_files": [
+      true,
+      ""
+    ],
+    "head_is_base": [
+      true,
+      "05aa3fce992e48006bf5c1d975514b876070e18a"
+    ],
+    "no_refs": [
+      true,
+      "0 refs"
+    ],
+    "empty_reflog": [
+      true,
+      "0 entries"
+    ],
+    "only_head_history": [
+      true,
+      ""
+    ],
+    "no_unreachable_commits": [
+      true,
+      "0"
+    ],
+    "no_forbidden_commits": [
+      true,
+      ""
+    ],
+    "no_gold_blobs": [
+      true,
+      "0 present"
+    ],
+    "allowed_gold_in_history": [
+      true,
+      "0 allowed, 0 not in history"
+    ],
+    "no_test_blobs": [
+      true,
+      "0 present"
+    ],
+    "gold_not_in_worktree": [
+      true,
+      "0 files"
+    ],
+    "no_secrets_in_env": [
+      true,
+      "0"
+    ]
+  },
+  "agent_image": {
+    "ref": "pqcbench/agent:xor-el__cryptolib4pascal-115-af9ed8c9054e-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+    "image_id": "sha256:ae72e73c8250afbabf1f8e2fe42aa41eb15651f0dd440a0d92fbd80e13f720b4",
+    "workdir": "/repo"
+  },
+  "pr": {
+    "returncode": 0,
+    "verdict": "RESOLVED",
+    "resolved": true,
+    "f2p": {
+      "total": 4158,
+      "passed": 4158
+    },
+    "p2p": {
+      "total": 0,
+      "passed": 0
+    },
+    "state": "COMPLETE",
+    "detail": ""
+  },
+  "acvp": {
+    "status": "PASSED",
+    "passed": 1335,
+    "total": 1335,
+    "not_run": 0
+  },
+  "ready": true,
+  "finished": 1794961850.5928257,
+  "candidate_path": {
+    "started": 1794961855.3532345,
+    "patch_sha256": "64ebbbe4fe4433f4d7e4303d3e9a275a7f72277c665776a008fa4443639b4e26",
+    "pr": {
+      "returncode": 0,
+      "verdict": "RESOLVED",
+      "resolved": true,
+      "f2p": {
+        "total": 4158,
+        "passed": 4158
+      },
+      "p2p": {
+        "total": 0,
+        "passed": 0
+      },
+      "state": "COMPLETE",
+      "detail": ""
+    },
+    "acvp": {
+      "status": "PASSED",
+      "passed": 1335,
+      "total": 1335,
+      "not_run": 0
+    },
+    "ready": true,
+    "finished": 1794962036.1101012
+  },
+  "implementation_commit": "5db98c233cb5e1a01585a868f7d749aa893ca2e9",
+  "model_inference_started_by_this_validation": false,
+  "approval_required_for_inference": true,
+  "approval_required_for_aaai_workshop_merge": true,
+  "base_image_update_required": false,
+  "reference_patch_note": "Conformance reference is a base-relative implementation diff over gold plus acvp_patch; pure test files and reviewed Cargo test metadata are excluded. PR grading overlays its own frozen tests."
+}

@@ -1,0 +1,5 @@
+{
+  "03-test_evp_extra_ml_kem.t": "PASSED",
+  "03-test_internal_ml_kem.t": "PASSED",
+  "30-test_ml_dsa.t": "PASSED"
+}

@@ -1,0 +1,122 @@
+{
+  "instance_id": "openjdk__jdk-21364",
+  "branch": "acvp-tr1-jdk-21364",
+  "started": 1794962231.3927772,
+  "stage": "complete",
+  "task_image": {
+    "ref": "pqcbench/task:openjdk__jdk-21364-4dcbc99dcb4e-e94125ae",
+    "image_id": "sha256:bf2d9233952cac18131cf9ce67d7e5881315dfae086936e0cc3ded6640b7eb7d",
+    "source_id": "sha256:4dcbc99dcb4e1ce779832e5c30d88195cf0fac923536f49fe29a6e04beb1e2d7"
+  },
+  "leak_probe": {
+    "patch_files": [
+      true,
+      ""
+    ],
+    "head_is_base": [
+      true,
+      "21e0fb8648d61f041a04d44ad6c46fc5efd86261"
+    ],
+    "no_refs": [
+      true,
+      "0 refs"
+    ],
+    "empty_reflog": [
+      true,
+      "0 entries"
+    ],
+    "only_head_history": [
+      true,
+      ""
+    ],
+    "no_unreachable_commits": [
+      true,
+      "0"
+    ],
+    "no_forbidden_commits": [
+      true,
+      ""
+    ],
+    "no_gold_blobs": [
+      true,
+      "0 present"
+    ],
+    "allowed_gold_in_history": [
+      true,
+      "0 allowed, 0 not in history"
+    ],
+    "no_test_blobs": [
+      true,
+      "0 present"
+    ],
+    "gold_not_in_worktree": [
+      true,
+      "0 files"
+    ],
+    "no_secrets_in_env": [
+      true,
+      "0"
+    ]
+  },
+  "agent_image": {
+    "ref": "pqcbench/agent:openjdk__jdk-21364-4dcbc99dcb4e-e94125ae-oh1.62.0-e52cd14d-b4dd7d42-611058ba",
+    "image_id": "sha256:ce06b80b5fb60982a8be56e12a47649055ea08f994709d14890c20b47b185922",
+    "workdir": "/repo"
+  },
+  "pr": {
+    "returncode": 0,
+    "verdict": "RESOLVED",
+    "resolved": true,
+    "f2p": {
+      "total": 180,
+      "passed": 180
+    },
+    "p2p": {
+      "total": 0,
+      "passed": 0
+    },
+    "state": "COMPLETE",
+    "detail": ""
+  },
+  "acvp": {
+    "status": "PASSED",
+    "passed": 1335,
+    "total": 1335,
+    "not_run": 0
+  },
+  "ready": true,
+  "finished": 1794962844.097422,
+  "candidate_path": {
+    "started": 1794962856.4717472,
+    "patch_sha256": "e1e60ccf69ab3ec9d941d081c9012157bfd8387be1f7d4a1955410334578b3de",
+    "pr": {
+      "returncode": 0,
+      "verdict": "RESOLVED",
+      "resolved": true,
+      "f2p": {
+        "total": 180,
+        "passed": 180
+      },
+      "p2p": {
+        "total": 0,
+        "passed": 0
+      },
+      "state": "COMPLETE",
+      "detail": ""
+    },
+    "acvp": {
+      "status": "PASSED",
+      "passed": 1335,
+      "total": 1335,
+      "not_run": 0
+    },
+    "ready": true,
+    "finished": 1794963254.3559089
+  },
+  "implementation_commit": "2951b3a3013d436285616e7791c3a47d1ca23a33",
+  "model_inference_started_by_this_validation": false,
+  "approval_required_for_inference": true,
+  "approval_required_for_aaai_workshop_merge": true,
+  "base_image_update_required": false,
+  "reference_patch_note": "Conformance reference is a base-relative implementation diff over gold plus acvp_patch; pure test files and reviewed Cargo test metadata are excluded. PR grading overlays its own frozen tests."
+}

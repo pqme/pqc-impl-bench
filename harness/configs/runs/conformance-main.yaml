@@ -1,0 +1,12 @@
+# Conformance-setting run. Needs data/issues_conformance/<id>.md (not written yet) and a
+# conformance oracle plug-in for grading.
+run_name: conformance-main
+setting: conformance
+model: gpt-6.1-sol   # default when loaded alone; experiments set the model
+samples: 1
+spec_access: rag
+limits:
+  max_iterations: 150
+  cost_per_instance_usd: 4.0
+global_cost_cap_usd: null
+allow_pending_audit: false

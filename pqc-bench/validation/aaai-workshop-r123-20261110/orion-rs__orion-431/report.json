@@ -1,0 +1,41 @@
+{
+  "instance_id": "orion-rs__orion-431",
+  "repo": "orion-rs/orion",
+  "number": 431,
+  "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+  "valid": true,
+  "error_msg": "",
+  "target_review_required": false,
+  "remark": "fix-enabled instance: base+test_patch produced no runnable result for these tests (R2 has 0 tests vs R3 2 \u2014 the target was unavailable or execution stopped before the test ran). The 2 fix-enabled tests appear only with the fix and are the evaluation targets.",
+  "r1_count": 0,
+  "r2_count": 0,
+  "r3_count": 2,
+  "counts": {
+    "FAIL_TO_PASS": 0,
+    "PASS_TO_PASS": 0,
+    "FAIL_TO_FAIL": 0,
+    "PASS_TO_FAIL": 0,
+    "ONLY_IN_R3": 2,
+    "ONLY_IN_R3_FAILED": 0,
+    "ONLY_IN_R2": 0,
+    "ONLY_IN_R3_COLLATERAL": 0
+  },
+  "categories": {
+    "FAIL_TO_PASS": [],
+    "PASS_TO_PASS": [],
+    "FAIL_TO_FAIL": [],
+    "PASS_TO_FAIL": [],
+    "ONLY_IN_R3": [
+      "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+      "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+    ],
+    "ONLY_IN_R3_FAILED": [],
+    "ONLY_IN_R2": [],
+    "ONLY_IN_R3_COLLATERAL": []
+  },
+  "scraper_FAIL_TO_PASS": [
+    "kem::mlkem::nist_encap_decap::test_acvp_mlkem_encapdecap",
+    "kem::mlkem::nist_keygen::test_acvp_mlkem_encapdecap"
+  ],
+  "scraper_PASS_TO_PASS": []
+}

@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "instances": [
+    {
+      "instance_id": "RustCrypto__signatures-877",
+      "phase_counts_match_reference": true,
+      "every_transition_and_target_matches_reference": true,
+      "exactly_one_start_and_result_per_r3_case": true,
+      "case_count": 180,
+      "gold_resolved": true,
+      "operations": [
+        {
+          "algorithm": "ML-DSA",
+          "operation": "keyGen",
+          "counts": {
+            "total": 75,
+            "PASSED": 75,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-DSA",
+          "operation": "sigGen",
+          "counts": {
+            "total": 60,
+            "PASSED": 60,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-DSA",
+          "operation": "sigVer",
+          "counts": {
+            "total": 45,
+            "PASSED": 45,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "orion-rs__orion-431",
+      "phase_counts_match_reference": true,
+      "every_transition_and_target_matches_reference": true,
+      "exactly_one_start_and_result_per_r3_case": true,
+      "case_count": 180,
+      "gold_resolved": true,
+      "operations": [
+        {
+          "algorithm": "ML-KEM",
+          "operation": "decapsulation",
+          "counts": {
+            "total": 30,
+            "PASSED": 30,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-KEM",
+          "operation": "encapsulation",
+          "counts": {
+            "total": 75,
+            "PASSED": 75,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-KEM",
+          "operation": "keyGen",
+          "counts": {
+            "total": 75,
+            "PASSED": 75,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "orion-rs__orion-654",
+      "phase_counts_match_reference": true,
+      "every_transition_and_target_matches_reference": true,
+      "exactly_one_start_and_result_per_r3_case": true,
+      "case_count": 615,
+      "gold_resolved": true,
+      "operations": [
+        {
+          "algorithm": "ML-DSA",
+          "operation": "keyGen",
+          "counts": {
+            "total": 75,
+            "PASSED": 75,
+            "FAILED": 0,
+            "SKIPPED": 0,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-DSA",
+          "operation": "sigGen",
+          "counts": {
+            "total": 360,
+            "PASSED": 161,
+            "FAILED": 0,
+            "SKIPPED": 199,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        },
+        {
+          "algorithm": "ML-DSA",
+          "operation": "sigVer",
+          "counts": {
+            "total": 180,
+            "PASSED": 100,
+            "FAILED": 0,
+            "SKIPPED": 80,
+            "ERROR": 0,
+            "NOT_RUN": 0
+          }
+        }
+      ],
+      "skip_analysis": [
+        {
+          "operation": "sigGen",
+          "reason": "hash algorithm skipped by the original PR test",
+          "count": 19
+        },
+        {
+          "operation": "sigGen",
+          "reason": "missing message/context: original PR test has no matching signing/verification branch",
+          "count": 180
+        },
+        {
+          "operation": "sigVer",
+          "reason": "hash algorithm skipped by the original PR test",
+          "count": 11
+        },
+        {
+          "operation": "sigVer",
+          "reason": "missing message/context: original PR test has no matching signing/verification branch",
+          "count": 69
+        }
+      ],
+      "reporting_limitation": "Per-case SKIPPED statuses are accurate; the adapter does not populate individual skip-reason strings. Reasons above were checked against the original test code and hash-verified fixtures."
+    }
+  ]
+}

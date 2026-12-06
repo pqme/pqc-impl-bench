@@ -1,0 +1,13 @@
+# Recipe for RustCrypto/signatures. Rationale and per-instance notes: signatures.md
+base_image = "rust:slim"
+system_packages = ["git", "ca-certificates"]
+build_commands = [
+  "cargo build --workspace --tests || true",
+]
+test_command = "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1"
+parser = "cargo"
+language = "rust"
+
+[instances.RustCrypto__signatures-877]
+test_command = "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1"
+full_test_command = "cargo test --workspace --exclude ml-dsa --all-features --no-fail-fast -- --test-threads=1 && cargo test -p ml-dsa --all-features --no-fail-fast -- --test-threads=1"

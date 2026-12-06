@@ -1,0 +1,212 @@
+[
+  {
+    "base_commit": "d26845f0a83cf075c866a9d0e13c2a2d5a8e60dc",
+    "broad_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s ./...",
+    "focused_command": "GOTOOLCHAIN=auto go test -json -timeout 600s -run TestACVP ./kem/mlkem",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:cloudflare__circl-470-d26845f0a83c-8263a62561322afb",
+      "historical.invalid/pqc-bench:cloudflare__circl-470-latest"
+    ],
+    "instance_id": "cloudflare__circl-470",
+    "local_image": "pqc-bench/cloudflare__circl-470:v0",
+    "number": 470,
+    "recipe_digest": "sha256:8263a62561322afb",
+    "repo": "cloudflare/circl",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "2ba992f251cc4d652ce08b2ed0d4c48312b74a09",
+    "broad_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s ./...",
+    "focused_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run TestACVP ./sign/mldsa/...",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:cloudflare__circl-480-2ba992f251cc-a43f785d7f25f1ac",
+      "historical.invalid/pqc-bench:cloudflare__circl-480-latest"
+    ],
+    "instance_id": "cloudflare__circl-480",
+    "local_image": "pqc-bench/cloudflare__circl-480:v0",
+    "number": 480,
+    "recipe_digest": "sha256:a43f785d7f25f1ac",
+    "repo": "cloudflare/circl",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "0a61b66c046bde9375e74f5510c4dbd268e50436",
+    "broad_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s ./...",
+    "focused_command": "GOTOOLCHAIN=auto go test -json -timeout 1800s -run '^TestACVP$/(Keygen|Sign|Verify)/TgID_3$' ./sign/slhdsa",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:cloudflare__circl-512-0a61b66c046b-b6a1da668bf9d158",
+      "historical.invalid/pqc-bench:cloudflare__circl-512-latest"
+    ],
+    "instance_id": "cloudflare__circl-512",
+    "local_image": "pqc-bench/cloudflare__circl-512:v0",
+    "number": 512,
+    "recipe_digest": "sha256:b6a1da668bf9d158",
+    "repo": "cloudflare/circl",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "25206cdcb89f170e4fc696d37c684b0927bb4d7a",
+    "broad_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_kem vectors_sig kat_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q -k 'ML-DSA' tests/test_acvp_vectors.py tests/test_kat.py",
+    "focused_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1 && ninja -C build vectors_sig >/dev/null 2>&1 && OQS_BUILD_DIR=$PWD/build python3 -m pytest -rA -q \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_keygen[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_deterministic[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_gen_randomized[ML-DSA-87]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-44]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-65]' \\\n  'tests/test_acvp_vectors.py::test_acvp_vec_sig_ver[ML-DSA-87]'",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:open-quantum-safe__liboqs-1919-25206cdcb89f-6ef97661aa10ae20",
+      "historical.invalid/pqc-bench:open-quantum-safe__liboqs-1919-latest"
+    ],
+    "instance_id": "open-quantum-safe__liboqs-1919",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-1919:v0",
+    "number": 1919,
+    "recipe_digest": "sha256:6ef97661aa10ae20",
+    "repo": "open-quantum-safe/liboqs",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "01de36c1ec5e8ca1aee324fd2af79a408727833e",
+    "broad_command": "cmake -GNinja -B build-full -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa' >/dev/null 2>&1 &&\nninja -C build-full test_sig >/dev/null 2>&1 &&\nfor m in $(./build-full/tests/test_sig 2>&1 | grep -o 'algname:.*' | sed 's/algname://' | tr ',' '\\n' | sed 's/ //g' | grep '^SLH_DSA_'); do\n  if ./build-full/tests/test_sig \"$m\" >/dev/null 2>&1; then echo \"PASSED test_sig::$m\"; else echo \"FAILED test_sig::$m\"; fi\ndone",
+    "focused_command": "cmake -GNinja -B build -DCMAKE_BUILD_TYPE=Release -DOQS_MINIMAL_BUILD='SIG_slh_dsa_pure_sha2_128s;SIG_slh_dsa_pure_sha2_128f;SIG_slh_dsa_pure_sha2_192s;SIG_slh_dsa_pure_sha2_192f;SIG_slh_dsa_pure_sha2_256s;SIG_slh_dsa_pure_sha2_256f;SIG_slh_dsa_pure_shake_128s;SIG_slh_dsa_pure_shake_128f;SIG_slh_dsa_pure_shake_192s;SIG_slh_dsa_pure_shake_192f;SIG_slh_dsa_pure_shake_256s;SIG_slh_dsa_pure_shake_256f' >/dev/null 2>&1 &&\nninja -C build test_sig >/dev/null 2>&1 &&\nfor m in SLH_DSA_PURE_SHA2_128S SLH_DSA_PURE_SHA2_128F SLH_DSA_PURE_SHA2_192S SLH_DSA_PURE_SHA2_192F SLH_DSA_PURE_SHA2_256S SLH_DSA_PURE_SHA2_256F SLH_DSA_PURE_SHAKE_128S SLH_DSA_PURE_SHAKE_128F SLH_DSA_PURE_SHAKE_192S SLH_DSA_PURE_SHAKE_192F SLH_DSA_PURE_SHAKE_256S SLH_DSA_PURE_SHAKE_256F; do\n  if ./build/tests/test_sig \"$m\" >/dev/null 2>&1; then echo \"PASSED test_sig::$m\"; else echo \"FAILED test_sig::$m\"; fi\ndone",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:open-quantum-safe__liboqs-2175-01de36c1ec5e-96c39f99e96f5a18",
+      "historical.invalid/pqc-bench:open-quantum-safe__liboqs-2175-latest"
+    ],
+    "instance_id": "open-quantum-safe__liboqs-2175",
+    "local_image": "pqc-bench/open-quantum-safe__liboqs-2175:v0",
+    "number": 2175,
+    "recipe_digest": "sha256:96c39f99e96f5a18",
+    "repo": "open-quantum-safe/liboqs",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "6d3becb486ab38c9c2d2a6fbc428bf794375317c",
+    "broad_command": "make test TEST='test/jdk/sun/security/provider' JTREG='JOBS=4'",
+    "focused_command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-KEM'",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:openjdk__jdk-13987b42-6d3becb486ab-c452cf3e3e855f73",
+      "historical.invalid/pqc-bench:openjdk__jdk-13987b42-latest"
+    ],
+    "instance_id": "openjdk__jdk-13987b42",
+    "local_image": "pqc-bench/openjdk__jdk-13987b42:v0",
+    "number": "13987b42",
+    "recipe_digest": "sha256:c452cf3e3e855f73",
+    "repo": "openjdk/jdk",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "21e0fb8648d61f041a04d44ad6c46fc5efd86261",
+    "broad_command": "make test TEST='test/jdk/sun/security/provider' JTREG='JOBS=4'",
+    "focused_command": "make test TEST='test/jdk/sun/security/provider/acvp/Launcher.java' JTREG='JOBS=1;JAVA_OPTIONS=-Dtest.acvp.alg=ML-DSA'",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:openjdk__jdk-21364-21e0fb8648d6-7b3fb0b1d1fb6c65",
+      "historical.invalid/pqc-bench:openjdk__jdk-21364-latest"
+    ],
+    "instance_id": "openjdk__jdk-21364",
+    "local_image": "pqc-bench/openjdk__jdk-21364:v0",
+    "number": 21364,
+    "recipe_digest": "sha256:7b3fb0b1d1fb6c65",
+    "repo": "openjdk/jdk",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "c8932aa94f8600cc6b11df1784f53e3ca6c2bdcc",
+    "broad_command": "./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test",
+    "focused_command": "test -f test/recipes/30-test_ml_dsa.t && ./Configure no-shared no-docs && make -j$(nproc) && HARNESS_JOBS=$(nproc) make test TESTS='test_internal_ml_kem test_evp_extra_ml_kem test_ml_dsa'",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:openssl__openssl-26715-c8932aa94f86-8d0bda3749a014f6",
+      "historical.invalid/pqc-bench:openssl__openssl-26715-latest"
+    ],
+    "instance_id": "openssl__openssl-26715",
+    "local_image": "pqc-bench/openssl__openssl-26715:v0",
+    "number": 26715,
+    "recipe_digest": "sha256:8d0bda3749a014f6",
+    "repo": "openssl/openssl",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "a126c81f3dad9a2c3f74d79864af6d7bc5baf0dd",
+    "broad_command": "cargo test --all-features --no-fail-fast -- --test-threads=1",
+    "focused_command": "cargo test --test mod 'kem::mlkem::nist_' -- --test-threads=1",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:orion-rs__orion-431-a126c81f3dad-527b66886fbb38fd",
+      "historical.invalid/pqc-bench:orion-rs__orion-431-latest"
+    ],
+    "instance_id": "orion-rs__orion-431",
+    "local_image": "pqc-bench/orion-rs__orion-431:v0",
+    "number": 431,
+    "recipe_digest": "sha256:527b66886fbb38fd",
+    "repo": "orion-rs/orion",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "dd581c57e76a7f64e3f728cbb9aee6a6da591660",
+    "broad_command": "cargo test --test mod 'dsa::mldsa' -- --test-threads=1",
+    "focused_command": "cargo test --test mod 'dsa::mldsa::nist_' -- --test-threads=1",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:orion-rs__orion-654-dd581c57e76a-92a8cac91dbbdd3e",
+      "historical.invalid/pqc-bench:orion-rs__orion-654-latest"
+    ],
+    "instance_id": "orion-rs__orion-654",
+    "local_image": "pqc-bench/orion-rs__orion-654:v0",
+    "number": 654,
+    "recipe_digest": "sha256:92a8cac91dbbdd3e",
+    "repo": "orion-rs/orion",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "4996790e966ea538defbe441470b5bcf892c1ddd",
+    "broad_command": "python3 ./configure.py --without-documentation && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test",
+    "focused_command": "python3 ./configure.py --minimized-build --enable-modules=ml_kem,aes && make -j$(nproc) botan-test && LD_LIBRARY_PATH=. ./botan-test ml_kem_kat ml_kem_acvp_kat_keygen ml_kem_acvp_kat_encap",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:randombit__botan-3893-4996790e966e-fdbee0370ea701ec",
+      "historical.invalid/pqc-bench:randombit__botan-3893-latest"
+    ],
+    "instance_id": "randombit__botan-3893",
+    "local_image": "pqc-bench/randombit__botan-3893:v0",
+    "number": 3893,
+    "recipe_digest": "sha256:fdbee0370ea701ec",
+    "repo": "randombit/botan",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "9265f5c2b6c04cd17da6b6769c605d7da83d34f2",
+    "broad_command": "cargo test --workspace --exclude ml-dsa --all-features --no-fail-fast -- --test-threads=1 && cargo test -p ml-dsa --all-features --no-fail-fast -- --test-threads=1",
+    "focused_command": "cargo test -p ml-dsa --test key-gen --test sig-gen --test sig-ver --no-fail-fast -- --test-threads=1",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:rustcrypto__signatures-877-9265f5c2b6c0-dcc706bd97719847",
+      "historical.invalid/pqc-bench:rustcrypto__signatures-877-latest"
+    ],
+    "instance_id": "RustCrypto__signatures-877",
+    "local_image": "pqc-bench/rustcrypto__signatures-877:v0",
+    "number": 877,
+    "recipe_digest": "sha256:dcc706bd97719847",
+    "repo": "RustCrypto/signatures",
+    "scope_note": ""
+  },
+  {
+    "base_commit": "1a6277d672d0ff32090ba356986ecfcea589f8b3",
+    "broad_command": "{ status=0;\n./v -stats test vlib/crypto || status=$?;\n./v -stats test vlib/x/crypto || { next_status=$?; [ \"$status\" -gt 1 ] || status=$next_status; };\nexit \"$status\"; }",
+    "focused_command": "./v -stats test vlib/x/crypto/mldsa/mldsa_test.v",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:vlang__v-26711-1a6277d672d0-7efe9b5cc09a8983",
+      "historical.invalid/pqc-bench:vlang__v-26711-latest"
+    ],
+    "instance_id": "vlang__v-26711",
+    "local_image": "pqc-bench/vlang__v-26711:v0",
+    "number": 26711,
+    "recipe_digest": "sha256:7efe9b5cc09a8983",
+    "repo": "vlang/v",
+    "scope_note": "Broad coverage runs the complete vlib/crypto and vlib/x/crypto trees. The repository-wide V compiler/library suite is unrelated to ML-DSA."
+  },
+  {
+    "base_commit": "05aa3fce992e48006bf5c1d975514b876070e18a",
+    "broad_command": "lazbuild --pcp=/lazarus-config CryptoLib.Tests/FreePascal.Tests/CryptoLibConsole.lpi &&\ncd CryptoLib.Tests/FreePascal.Tests/bin && { status=0;\nfor suite in TTestMlDsa TTestMlKem TTestSlhDsaFast; do\n  ./CryptoLib --suite=$suite --format=plain > /tmp/$suite.out 2>&1 || { next_status=$?; [ \"$status\" -gt 1 ] || status=$next_status; };\n  cat /tmp/$suite.out;\n  if grep -q \"No tests selected\" /tmp/$suite.out; then\n    echo \"ERROR: --suite=$suite selected no tests\" >&2;\n    [ \"$status\" -gt 1 ] || status=1;\n  fi;\ndone;\nexit \"$status\"; }",
+    "focused_command": "lazbuild --pcp=/lazarus-config CryptoLib.Tests/FreePascal.Tests/CryptoLibConsole.lpi &&\ncd CryptoLib.Tests/FreePascal.Tests/bin &&\n./CryptoLib --suite=TTestMlDsa --format=plain",
+    "ghcr_tags": [
+      "historical.invalid/pqc-bench:xor-el__cryptolib4pascal-115-05aa3fce992e-3ba96be8d1e7664c",
+      "historical.invalid/pqc-bench:xor-el__cryptolib4pascal-115-latest"
+    ],
+    "instance_id": "Xor-el__CryptoLib4Pascal-115",
+    "local_image": "pqc-bench/xor-el__cryptolib4pascal-115:v0",
+    "number": 115,
+    "recipe_digest": "sha256:3ba96be8d1e7664c",
+    "repo": "Xor-el/CryptoLib4Pascal",
+    "scope_note": ""
+  }
+]
